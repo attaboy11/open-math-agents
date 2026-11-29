@@ -25,7 +25,7 @@
 
 ## Run records and contributor techniques
 
-[29 November assignment log](RUN-2026-11-29.md) · [Techniques in the top five contributors’ merged proofs](CONTRIBUTOR-METHODS.md)
+[29 November assignment log](RUN-2026-11-29.md) · [Top-five proof techniques and X workflow checks, 29 November 2026](CONTRIBUTOR-METHODS.md#proof-workflows-documented-on-x)
 
 ## Updating the log
 
