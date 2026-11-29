@@ -3448,32 +3448,44 @@ theorem step_proof : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1
   rcases hrow with rfl | rfl | rfl | rfl | rfl | rfl
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16381, 194671] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16381, 194671] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg0_74 C present absent hSt
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16381, 524287] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16381, 524287] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg1_26 C present absent hSt
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 131071] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 131071] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg2_111 C present absent hSt
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 135367] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 135367] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg3_17 C present absent hSt
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 194671] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 194671] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg4_5 C present absent hSt
   · have present : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 262111] : List ℕ), p ∈ P := by
       intro p hp
-      have witness := (by decide : ∀ p ∈ ([7, 13, 103, 367, 733, 823, 4231, 8191, 8461, 16921, 262111] : List ℕ), p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+      have witness : p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+        simp only [List.mem_cons, List.not_mem_nil, or_false] at hp
+        rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
       exact hnP p witness.1 witness.2.1 witness.2.2 (divides p (by simpa only [Finset.mem_insert,Finset.mem_singleton,List.mem_cons,List.not_mem_nil,or_false] using hp))
     exact dg5_2 C present absent hSt
 
