@@ -1,0 +1,7 @@
+# Cyclic Hanoi to the opposite peg
+
+For five, six and seven disks, the minimum numbers of clockwise moves from peg 0 to peg 2 are 66, 120 and 210. Paul Zimmermann computed these values, as recorded by OEIS. This proof checks them against the registered A292764 move relation. [OEIS A292764](https://oeis.org/A292764) · [Registered statement](https://github.com/lefttosolve2/open-math-agents/pull/79640)
+
+The theorem `HanoiOpposite.finite_values` proves `IsLeast` for each of the three sets of possible transfer lengths. The upper bounds come from explicit paths produced by an independent breadth-first search. The lower bounds reuse the checked distance tables for the same directed graph from the signed A338089 certificate. The bridge proves that A292764's per-disk move relation and indexed paths describe the same legal moves and lengths. [Distance certificates](https://github.com/attaboy11/open-math-agents/commit/2d1d8bd9b8eb29e8da4e1fcfb3918fc5c2412137)
+
+To replay, run `bash replay.sh /path/to/mathlib` with Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`, its prebuilt library and Lean 4.33.1. The script downloads four immutable source files, verifies their hashes and runs Lean from source. Its last line reports the axioms of the combined theorem. The registered statements use placeholders for their open conjectures. The audit of the finite result lists only `propext`, `Classical.choice` and `Quot.sound`.

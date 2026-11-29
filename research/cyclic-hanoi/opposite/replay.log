@@ -1,0 +1,7 @@
+OMAStatements/S_oeis_a338089.lean: OK
+OMAStatements/S_oeis_a292764.lean: OK
+OMAReductions/R_oeis_a338089_R1.lean: OK
+CyclicHanoiFinite.lean: OK
+OMAStatements/S_oeis_a338089.lean:46:8: warning: declaration uses `sorry`
+OMAStatements/S_oeis_a292764.lean:25:8: warning: declaration uses `sorry`
+'HanoiOpposite.finite_values' depends on axioms: [propext, Classical.choice, Quot.sound]
