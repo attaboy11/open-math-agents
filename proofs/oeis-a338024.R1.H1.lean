@@ -354,47 +354,23 @@ def dist5 (x : Nat) : Nat :=
 
 set_option maxRecDepth 32768 in
 set_option maxHeartbeats 0 in
-private theorem c5_0 : Holds (HanoiCert.edgeOK 5 dist5) 0 (0 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 0) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_1 : Holds (HanoiCert.edgeOK 5 dist5) 128 (128 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 128) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_2 : Holds (HanoiCert.edgeOK 5 dist5) 256 (256 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 256) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_3 : Holds (HanoiCert.edgeOK 5 dist5) 384 (384 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 384) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_4 : Holds (HanoiCert.edgeOK 5 dist5) 512 (512 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 512) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_5 : Holds (HanoiCert.edgeOK 5 dist5) 640 (640 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 640) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_6 : Holds (HanoiCert.edgeOK 5 dist5) 768 (768 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 768) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c5_7 : Holds (HanoiCert.edgeOK 5 dist5) 896 (896 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 896) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
 theorem check5 : ∀ x < 4^5, HanoiCert.edgeOK 5 dist5 x = true := by
+  have c5_0 : Holds (HanoiCert.edgeOK 5 dist5) 0 (0 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 0) (m := 128) (by decide +kernel)
+  have c5_1 : Holds (HanoiCert.edgeOK 5 dist5) 128 (128 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 128) (m := 128) (by decide +kernel)
+  have c5_2 : Holds (HanoiCert.edgeOK 5 dist5) 256 (256 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 256) (m := 128) (by decide +kernel)
+  have c5_3 : Holds (HanoiCert.edgeOK 5 dist5) 384 (384 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 384) (m := 128) (by decide +kernel)
+  have c5_4 : Holds (HanoiCert.edgeOK 5 dist5) 512 (512 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 512) (m := 128) (by decide +kernel)
+  have c5_5 : Holds (HanoiCert.edgeOK 5 dist5) 640 (640 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 640) (m := 128) (by decide +kernel)
+  have c5_6 : Holds (HanoiCert.edgeOK 5 dist5) 768 (768 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 768) (m := 128) (by decide +kernel)
+  have c5_7 : Holds (HanoiCert.edgeOK 5 dist5) 896 (896 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 5 dist5)) (s := 896) (m := 128) (by decide +kernel)
   have table : Holds (HanoiCert.edgeOK 5 dist5) 0 1024 := (glue (m := 512) (glue (m := 256) (glue (m := 128) c5_0 c5_1) (glue (m := 384) c5_2 c5_3)) (glue (m := 768) (glue (m := 640) c5_4 c5_5) (glue (m := 896) c5_6 c5_7)))
   intro x hx
   exact table x (Nat.zero_le _) hx
@@ -505,167 +481,71 @@ def dist6 (x : Nat) : Nat :=
 
 set_option maxRecDepth 32768 in
 set_option maxHeartbeats 0 in
-private theorem c6_0 : Holds (HanoiCert.edgeOK 6 dist6) 0 (0 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 0) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_1 : Holds (HanoiCert.edgeOK 6 dist6) 128 (128 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 128) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_2 : Holds (HanoiCert.edgeOK 6 dist6) 256 (256 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 256) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_3 : Holds (HanoiCert.edgeOK 6 dist6) 384 (384 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 384) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_4 : Holds (HanoiCert.edgeOK 6 dist6) 512 (512 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 512) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_5 : Holds (HanoiCert.edgeOK 6 dist6) 640 (640 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 640) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_6 : Holds (HanoiCert.edgeOK 6 dist6) 768 (768 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 768) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_7 : Holds (HanoiCert.edgeOK 6 dist6) 896 (896 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 896) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_8 : Holds (HanoiCert.edgeOK 6 dist6) 1024 (1024 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1024) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_9 : Holds (HanoiCert.edgeOK 6 dist6) 1152 (1152 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1152) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_10 : Holds (HanoiCert.edgeOK 6 dist6) 1280 (1280 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1280) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_11 : Holds (HanoiCert.edgeOK 6 dist6) 1408 (1408 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1408) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_12 : Holds (HanoiCert.edgeOK 6 dist6) 1536 (1536 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1536) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_13 : Holds (HanoiCert.edgeOK 6 dist6) 1664 (1664 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1664) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_14 : Holds (HanoiCert.edgeOK 6 dist6) 1792 (1792 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1792) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_15 : Holds (HanoiCert.edgeOK 6 dist6) 1920 (1920 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1920) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_16 : Holds (HanoiCert.edgeOK 6 dist6) 2048 (2048 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2048) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_17 : Holds (HanoiCert.edgeOK 6 dist6) 2176 (2176 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2176) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_18 : Holds (HanoiCert.edgeOK 6 dist6) 2304 (2304 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2304) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_19 : Holds (HanoiCert.edgeOK 6 dist6) 2432 (2432 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2432) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_20 : Holds (HanoiCert.edgeOK 6 dist6) 2560 (2560 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2560) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_21 : Holds (HanoiCert.edgeOK 6 dist6) 2688 (2688 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2688) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_22 : Holds (HanoiCert.edgeOK 6 dist6) 2816 (2816 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2816) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_23 : Holds (HanoiCert.edgeOK 6 dist6) 2944 (2944 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2944) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_24 : Holds (HanoiCert.edgeOK 6 dist6) 3072 (3072 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3072) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_25 : Holds (HanoiCert.edgeOK 6 dist6) 3200 (3200 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3200) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_26 : Holds (HanoiCert.edgeOK 6 dist6) 3328 (3328 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3328) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_27 : Holds (HanoiCert.edgeOK 6 dist6) 3456 (3456 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3456) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_28 : Holds (HanoiCert.edgeOK 6 dist6) 3584 (3584 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3584) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_29 : Holds (HanoiCert.edgeOK 6 dist6) 3712 (3712 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3712) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_30 : Holds (HanoiCert.edgeOK 6 dist6) 3840 (3840 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3840) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c6_31 : Holds (HanoiCert.edgeOK 6 dist6) 3968 (3968 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3968) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
 theorem check6 : ∀ x < 4^6, HanoiCert.edgeOK 6 dist6 x = true := by
+  have c6_0 : Holds (HanoiCert.edgeOK 6 dist6) 0 (0 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 0) (m := 128) (by decide +kernel)
+  have c6_1 : Holds (HanoiCert.edgeOK 6 dist6) 128 (128 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 128) (m := 128) (by decide +kernel)
+  have c6_2 : Holds (HanoiCert.edgeOK 6 dist6) 256 (256 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 256) (m := 128) (by decide +kernel)
+  have c6_3 : Holds (HanoiCert.edgeOK 6 dist6) 384 (384 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 384) (m := 128) (by decide +kernel)
+  have c6_4 : Holds (HanoiCert.edgeOK 6 dist6) 512 (512 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 512) (m := 128) (by decide +kernel)
+  have c6_5 : Holds (HanoiCert.edgeOK 6 dist6) 640 (640 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 640) (m := 128) (by decide +kernel)
+  have c6_6 : Holds (HanoiCert.edgeOK 6 dist6) 768 (768 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 768) (m := 128) (by decide +kernel)
+  have c6_7 : Holds (HanoiCert.edgeOK 6 dist6) 896 (896 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 896) (m := 128) (by decide +kernel)
+  have c6_8 : Holds (HanoiCert.edgeOK 6 dist6) 1024 (1024 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1024) (m := 128) (by decide +kernel)
+  have c6_9 : Holds (HanoiCert.edgeOK 6 dist6) 1152 (1152 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1152) (m := 128) (by decide +kernel)
+  have c6_10 : Holds (HanoiCert.edgeOK 6 dist6) 1280 (1280 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1280) (m := 128) (by decide +kernel)
+  have c6_11 : Holds (HanoiCert.edgeOK 6 dist6) 1408 (1408 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1408) (m := 128) (by decide +kernel)
+  have c6_12 : Holds (HanoiCert.edgeOK 6 dist6) 1536 (1536 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1536) (m := 128) (by decide +kernel)
+  have c6_13 : Holds (HanoiCert.edgeOK 6 dist6) 1664 (1664 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1664) (m := 128) (by decide +kernel)
+  have c6_14 : Holds (HanoiCert.edgeOK 6 dist6) 1792 (1792 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1792) (m := 128) (by decide +kernel)
+  have c6_15 : Holds (HanoiCert.edgeOK 6 dist6) 1920 (1920 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 1920) (m := 128) (by decide +kernel)
+  have c6_16 : Holds (HanoiCert.edgeOK 6 dist6) 2048 (2048 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2048) (m := 128) (by decide +kernel)
+  have c6_17 : Holds (HanoiCert.edgeOK 6 dist6) 2176 (2176 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2176) (m := 128) (by decide +kernel)
+  have c6_18 : Holds (HanoiCert.edgeOK 6 dist6) 2304 (2304 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2304) (m := 128) (by decide +kernel)
+  have c6_19 : Holds (HanoiCert.edgeOK 6 dist6) 2432 (2432 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2432) (m := 128) (by decide +kernel)
+  have c6_20 : Holds (HanoiCert.edgeOK 6 dist6) 2560 (2560 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2560) (m := 128) (by decide +kernel)
+  have c6_21 : Holds (HanoiCert.edgeOK 6 dist6) 2688 (2688 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2688) (m := 128) (by decide +kernel)
+  have c6_22 : Holds (HanoiCert.edgeOK 6 dist6) 2816 (2816 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2816) (m := 128) (by decide +kernel)
+  have c6_23 : Holds (HanoiCert.edgeOK 6 dist6) 2944 (2944 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 2944) (m := 128) (by decide +kernel)
+  have c6_24 : Holds (HanoiCert.edgeOK 6 dist6) 3072 (3072 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3072) (m := 128) (by decide +kernel)
+  have c6_25 : Holds (HanoiCert.edgeOK 6 dist6) 3200 (3200 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3200) (m := 128) (by decide +kernel)
+  have c6_26 : Holds (HanoiCert.edgeOK 6 dist6) 3328 (3328 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3328) (m := 128) (by decide +kernel)
+  have c6_27 : Holds (HanoiCert.edgeOK 6 dist6) 3456 (3456 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3456) (m := 128) (by decide +kernel)
+  have c6_28 : Holds (HanoiCert.edgeOK 6 dist6) 3584 (3584 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3584) (m := 128) (by decide +kernel)
+  have c6_29 : Holds (HanoiCert.edgeOK 6 dist6) 3712 (3712 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3712) (m := 128) (by decide +kernel)
+  have c6_30 : Holds (HanoiCert.edgeOK 6 dist6) 3840 (3840 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3840) (m := 128) (by decide +kernel)
+  have c6_31 : Holds (HanoiCert.edgeOK 6 dist6) 3968 (3968 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 6 dist6)) (s := 3968) (m := 128) (by decide +kernel)
   have table : Holds (HanoiCert.edgeOK 6 dist6) 0 4096 := (glue (m := 2048) (glue (m := 1024) (glue (m := 512) (glue (m := 256) (glue (m := 128) c6_0 c6_1) (glue (m := 384) c6_2 c6_3)) (glue (m := 768) (glue (m := 640) c6_4 c6_5) (glue (m := 896) c6_6 c6_7))) (glue (m := 1536) (glue (m := 1280) (glue (m := 1152) c6_8 c6_9) (glue (m := 1408) c6_10 c6_11)) (glue (m := 1792) (glue (m := 1664) c6_12 c6_13) (glue (m := 1920) c6_14 c6_15)))) (glue (m := 3072) (glue (m := 2560) (glue (m := 2304) (glue (m := 2176) c6_16 c6_17) (glue (m := 2432) c6_18 c6_19)) (glue (m := 2816) (glue (m := 2688) c6_20 c6_21) (glue (m := 2944) c6_22 c6_23))) (glue (m := 3584) (glue (m := 3328) (glue (m := 3200) c6_24 c6_25) (glue (m := 3456) c6_26 c6_27)) (glue (m := 3840) (glue (m := 3712) c6_28 c6_29) (glue (m := 3968) c6_30 c6_31)))))
   intro x hx
   exact table x (Nat.zero_le _) hx
@@ -1064,647 +944,263 @@ def dist7 (x : Nat) : Nat :=
 
 set_option maxRecDepth 32768 in
 set_option maxHeartbeats 0 in
-private theorem c7_0 : Holds (HanoiCert.edgeOK 7 dist7) 0 (0 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 0) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_1 : Holds (HanoiCert.edgeOK 7 dist7) 128 (128 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 128) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_2 : Holds (HanoiCert.edgeOK 7 dist7) 256 (256 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 256) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_3 : Holds (HanoiCert.edgeOK 7 dist7) 384 (384 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 384) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_4 : Holds (HanoiCert.edgeOK 7 dist7) 512 (512 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 512) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_5 : Holds (HanoiCert.edgeOK 7 dist7) 640 (640 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 640) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_6 : Holds (HanoiCert.edgeOK 7 dist7) 768 (768 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 768) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_7 : Holds (HanoiCert.edgeOK 7 dist7) 896 (896 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 896) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_8 : Holds (HanoiCert.edgeOK 7 dist7) 1024 (1024 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1024) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_9 : Holds (HanoiCert.edgeOK 7 dist7) 1152 (1152 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1152) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_10 : Holds (HanoiCert.edgeOK 7 dist7) 1280 (1280 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1280) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_11 : Holds (HanoiCert.edgeOK 7 dist7) 1408 (1408 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1408) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_12 : Holds (HanoiCert.edgeOK 7 dist7) 1536 (1536 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1536) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_13 : Holds (HanoiCert.edgeOK 7 dist7) 1664 (1664 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1664) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_14 : Holds (HanoiCert.edgeOK 7 dist7) 1792 (1792 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1792) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_15 : Holds (HanoiCert.edgeOK 7 dist7) 1920 (1920 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1920) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_16 : Holds (HanoiCert.edgeOK 7 dist7) 2048 (2048 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2048) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_17 : Holds (HanoiCert.edgeOK 7 dist7) 2176 (2176 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2176) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_18 : Holds (HanoiCert.edgeOK 7 dist7) 2304 (2304 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2304) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_19 : Holds (HanoiCert.edgeOK 7 dist7) 2432 (2432 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2432) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_20 : Holds (HanoiCert.edgeOK 7 dist7) 2560 (2560 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2560) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_21 : Holds (HanoiCert.edgeOK 7 dist7) 2688 (2688 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2688) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_22 : Holds (HanoiCert.edgeOK 7 dist7) 2816 (2816 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2816) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_23 : Holds (HanoiCert.edgeOK 7 dist7) 2944 (2944 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2944) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_24 : Holds (HanoiCert.edgeOK 7 dist7) 3072 (3072 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3072) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_25 : Holds (HanoiCert.edgeOK 7 dist7) 3200 (3200 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3200) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_26 : Holds (HanoiCert.edgeOK 7 dist7) 3328 (3328 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3328) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_27 : Holds (HanoiCert.edgeOK 7 dist7) 3456 (3456 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3456) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_28 : Holds (HanoiCert.edgeOK 7 dist7) 3584 (3584 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3584) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_29 : Holds (HanoiCert.edgeOK 7 dist7) 3712 (3712 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3712) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_30 : Holds (HanoiCert.edgeOK 7 dist7) 3840 (3840 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3840) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_31 : Holds (HanoiCert.edgeOK 7 dist7) 3968 (3968 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3968) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_32 : Holds (HanoiCert.edgeOK 7 dist7) 4096 (4096 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4096) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_33 : Holds (HanoiCert.edgeOK 7 dist7) 4224 (4224 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4224) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_34 : Holds (HanoiCert.edgeOK 7 dist7) 4352 (4352 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4352) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_35 : Holds (HanoiCert.edgeOK 7 dist7) 4480 (4480 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4480) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_36 : Holds (HanoiCert.edgeOK 7 dist7) 4608 (4608 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4608) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_37 : Holds (HanoiCert.edgeOK 7 dist7) 4736 (4736 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4736) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_38 : Holds (HanoiCert.edgeOK 7 dist7) 4864 (4864 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4864) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_39 : Holds (HanoiCert.edgeOK 7 dist7) 4992 (4992 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4992) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_40 : Holds (HanoiCert.edgeOK 7 dist7) 5120 (5120 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5120) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_41 : Holds (HanoiCert.edgeOK 7 dist7) 5248 (5248 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5248) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_42 : Holds (HanoiCert.edgeOK 7 dist7) 5376 (5376 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5376) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_43 : Holds (HanoiCert.edgeOK 7 dist7) 5504 (5504 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5504) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_44 : Holds (HanoiCert.edgeOK 7 dist7) 5632 (5632 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5632) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_45 : Holds (HanoiCert.edgeOK 7 dist7) 5760 (5760 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5760) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_46 : Holds (HanoiCert.edgeOK 7 dist7) 5888 (5888 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5888) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_47 : Holds (HanoiCert.edgeOK 7 dist7) 6016 (6016 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6016) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_48 : Holds (HanoiCert.edgeOK 7 dist7) 6144 (6144 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6144) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_49 : Holds (HanoiCert.edgeOK 7 dist7) 6272 (6272 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6272) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_50 : Holds (HanoiCert.edgeOK 7 dist7) 6400 (6400 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6400) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_51 : Holds (HanoiCert.edgeOK 7 dist7) 6528 (6528 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6528) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_52 : Holds (HanoiCert.edgeOK 7 dist7) 6656 (6656 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6656) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_53 : Holds (HanoiCert.edgeOK 7 dist7) 6784 (6784 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6784) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_54 : Holds (HanoiCert.edgeOK 7 dist7) 6912 (6912 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6912) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_55 : Holds (HanoiCert.edgeOK 7 dist7) 7040 (7040 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7040) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_56 : Holds (HanoiCert.edgeOK 7 dist7) 7168 (7168 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7168) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_57 : Holds (HanoiCert.edgeOK 7 dist7) 7296 (7296 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7296) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_58 : Holds (HanoiCert.edgeOK 7 dist7) 7424 (7424 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7424) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_59 : Holds (HanoiCert.edgeOK 7 dist7) 7552 (7552 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7552) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_60 : Holds (HanoiCert.edgeOK 7 dist7) 7680 (7680 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7680) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_61 : Holds (HanoiCert.edgeOK 7 dist7) 7808 (7808 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7808) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_62 : Holds (HanoiCert.edgeOK 7 dist7) 7936 (7936 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7936) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_63 : Holds (HanoiCert.edgeOK 7 dist7) 8064 (8064 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8064) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_64 : Holds (HanoiCert.edgeOK 7 dist7) 8192 (8192 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8192) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_65 : Holds (HanoiCert.edgeOK 7 dist7) 8320 (8320 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8320) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_66 : Holds (HanoiCert.edgeOK 7 dist7) 8448 (8448 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8448) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_67 : Holds (HanoiCert.edgeOK 7 dist7) 8576 (8576 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8576) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_68 : Holds (HanoiCert.edgeOK 7 dist7) 8704 (8704 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8704) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_69 : Holds (HanoiCert.edgeOK 7 dist7) 8832 (8832 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8832) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_70 : Holds (HanoiCert.edgeOK 7 dist7) 8960 (8960 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8960) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_71 : Holds (HanoiCert.edgeOK 7 dist7) 9088 (9088 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9088) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_72 : Holds (HanoiCert.edgeOK 7 dist7) 9216 (9216 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9216) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_73 : Holds (HanoiCert.edgeOK 7 dist7) 9344 (9344 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9344) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_74 : Holds (HanoiCert.edgeOK 7 dist7) 9472 (9472 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9472) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_75 : Holds (HanoiCert.edgeOK 7 dist7) 9600 (9600 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9600) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_76 : Holds (HanoiCert.edgeOK 7 dist7) 9728 (9728 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9728) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_77 : Holds (HanoiCert.edgeOK 7 dist7) 9856 (9856 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9856) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_78 : Holds (HanoiCert.edgeOK 7 dist7) 9984 (9984 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9984) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_79 : Holds (HanoiCert.edgeOK 7 dist7) 10112 (10112 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10112) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_80 : Holds (HanoiCert.edgeOK 7 dist7) 10240 (10240 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10240) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_81 : Holds (HanoiCert.edgeOK 7 dist7) 10368 (10368 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10368) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_82 : Holds (HanoiCert.edgeOK 7 dist7) 10496 (10496 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10496) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_83 : Holds (HanoiCert.edgeOK 7 dist7) 10624 (10624 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10624) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_84 : Holds (HanoiCert.edgeOK 7 dist7) 10752 (10752 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10752) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_85 : Holds (HanoiCert.edgeOK 7 dist7) 10880 (10880 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10880) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_86 : Holds (HanoiCert.edgeOK 7 dist7) 11008 (11008 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11008) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_87 : Holds (HanoiCert.edgeOK 7 dist7) 11136 (11136 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11136) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_88 : Holds (HanoiCert.edgeOK 7 dist7) 11264 (11264 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11264) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_89 : Holds (HanoiCert.edgeOK 7 dist7) 11392 (11392 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11392) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_90 : Holds (HanoiCert.edgeOK 7 dist7) 11520 (11520 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11520) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_91 : Holds (HanoiCert.edgeOK 7 dist7) 11648 (11648 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11648) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_92 : Holds (HanoiCert.edgeOK 7 dist7) 11776 (11776 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11776) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_93 : Holds (HanoiCert.edgeOK 7 dist7) 11904 (11904 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11904) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_94 : Holds (HanoiCert.edgeOK 7 dist7) 12032 (12032 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12032) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_95 : Holds (HanoiCert.edgeOK 7 dist7) 12160 (12160 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12160) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_96 : Holds (HanoiCert.edgeOK 7 dist7) 12288 (12288 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12288) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_97 : Holds (HanoiCert.edgeOK 7 dist7) 12416 (12416 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12416) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_98 : Holds (HanoiCert.edgeOK 7 dist7) 12544 (12544 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12544) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_99 : Holds (HanoiCert.edgeOK 7 dist7) 12672 (12672 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12672) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_100 : Holds (HanoiCert.edgeOK 7 dist7) 12800 (12800 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12800) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_101 : Holds (HanoiCert.edgeOK 7 dist7) 12928 (12928 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12928) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_102 : Holds (HanoiCert.edgeOK 7 dist7) 13056 (13056 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13056) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_103 : Holds (HanoiCert.edgeOK 7 dist7) 13184 (13184 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13184) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_104 : Holds (HanoiCert.edgeOK 7 dist7) 13312 (13312 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13312) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_105 : Holds (HanoiCert.edgeOK 7 dist7) 13440 (13440 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13440) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_106 : Holds (HanoiCert.edgeOK 7 dist7) 13568 (13568 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13568) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_107 : Holds (HanoiCert.edgeOK 7 dist7) 13696 (13696 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13696) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_108 : Holds (HanoiCert.edgeOK 7 dist7) 13824 (13824 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13824) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_109 : Holds (HanoiCert.edgeOK 7 dist7) 13952 (13952 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13952) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_110 : Holds (HanoiCert.edgeOK 7 dist7) 14080 (14080 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14080) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_111 : Holds (HanoiCert.edgeOK 7 dist7) 14208 (14208 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14208) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_112 : Holds (HanoiCert.edgeOK 7 dist7) 14336 (14336 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14336) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_113 : Holds (HanoiCert.edgeOK 7 dist7) 14464 (14464 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14464) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_114 : Holds (HanoiCert.edgeOK 7 dist7) 14592 (14592 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14592) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_115 : Holds (HanoiCert.edgeOK 7 dist7) 14720 (14720 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14720) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_116 : Holds (HanoiCert.edgeOK 7 dist7) 14848 (14848 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14848) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_117 : Holds (HanoiCert.edgeOK 7 dist7) 14976 (14976 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14976) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_118 : Holds (HanoiCert.edgeOK 7 dist7) 15104 (15104 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15104) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_119 : Holds (HanoiCert.edgeOK 7 dist7) 15232 (15232 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15232) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_120 : Holds (HanoiCert.edgeOK 7 dist7) 15360 (15360 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15360) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_121 : Holds (HanoiCert.edgeOK 7 dist7) 15488 (15488 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15488) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_122 : Holds (HanoiCert.edgeOK 7 dist7) 15616 (15616 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15616) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_123 : Holds (HanoiCert.edgeOK 7 dist7) 15744 (15744 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15744) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_124 : Holds (HanoiCert.edgeOK 7 dist7) 15872 (15872 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15872) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_125 : Holds (HanoiCert.edgeOK 7 dist7) 16000 (16000 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16000) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_126 : Holds (HanoiCert.edgeOK 7 dist7) 16128 (16128 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16128) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
-private theorem c7_127 : Holds (HanoiCert.edgeOK 7 dist7) 16256 (16256 + 128) :=
-  of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16256) (m := 128) (by decide +kernel)
-
-set_option maxRecDepth 32768 in
-set_option maxHeartbeats 0 in
 theorem check7 : ∀ x < 4^7, HanoiCert.edgeOK 7 dist7 x = true := by
+  have c7_0 : Holds (HanoiCert.edgeOK 7 dist7) 0 (0 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 0) (m := 128) (by decide +kernel)
+  have c7_1 : Holds (HanoiCert.edgeOK 7 dist7) 128 (128 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 128) (m := 128) (by decide +kernel)
+  have c7_2 : Holds (HanoiCert.edgeOK 7 dist7) 256 (256 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 256) (m := 128) (by decide +kernel)
+  have c7_3 : Holds (HanoiCert.edgeOK 7 dist7) 384 (384 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 384) (m := 128) (by decide +kernel)
+  have c7_4 : Holds (HanoiCert.edgeOK 7 dist7) 512 (512 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 512) (m := 128) (by decide +kernel)
+  have c7_5 : Holds (HanoiCert.edgeOK 7 dist7) 640 (640 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 640) (m := 128) (by decide +kernel)
+  have c7_6 : Holds (HanoiCert.edgeOK 7 dist7) 768 (768 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 768) (m := 128) (by decide +kernel)
+  have c7_7 : Holds (HanoiCert.edgeOK 7 dist7) 896 (896 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 896) (m := 128) (by decide +kernel)
+  have c7_8 : Holds (HanoiCert.edgeOK 7 dist7) 1024 (1024 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1024) (m := 128) (by decide +kernel)
+  have c7_9 : Holds (HanoiCert.edgeOK 7 dist7) 1152 (1152 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1152) (m := 128) (by decide +kernel)
+  have c7_10 : Holds (HanoiCert.edgeOK 7 dist7) 1280 (1280 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1280) (m := 128) (by decide +kernel)
+  have c7_11 : Holds (HanoiCert.edgeOK 7 dist7) 1408 (1408 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1408) (m := 128) (by decide +kernel)
+  have c7_12 : Holds (HanoiCert.edgeOK 7 dist7) 1536 (1536 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1536) (m := 128) (by decide +kernel)
+  have c7_13 : Holds (HanoiCert.edgeOK 7 dist7) 1664 (1664 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1664) (m := 128) (by decide +kernel)
+  have c7_14 : Holds (HanoiCert.edgeOK 7 dist7) 1792 (1792 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1792) (m := 128) (by decide +kernel)
+  have c7_15 : Holds (HanoiCert.edgeOK 7 dist7) 1920 (1920 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 1920) (m := 128) (by decide +kernel)
+  have c7_16 : Holds (HanoiCert.edgeOK 7 dist7) 2048 (2048 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2048) (m := 128) (by decide +kernel)
+  have c7_17 : Holds (HanoiCert.edgeOK 7 dist7) 2176 (2176 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2176) (m := 128) (by decide +kernel)
+  have c7_18 : Holds (HanoiCert.edgeOK 7 dist7) 2304 (2304 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2304) (m := 128) (by decide +kernel)
+  have c7_19 : Holds (HanoiCert.edgeOK 7 dist7) 2432 (2432 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2432) (m := 128) (by decide +kernel)
+  have c7_20 : Holds (HanoiCert.edgeOK 7 dist7) 2560 (2560 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2560) (m := 128) (by decide +kernel)
+  have c7_21 : Holds (HanoiCert.edgeOK 7 dist7) 2688 (2688 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2688) (m := 128) (by decide +kernel)
+  have c7_22 : Holds (HanoiCert.edgeOK 7 dist7) 2816 (2816 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2816) (m := 128) (by decide +kernel)
+  have c7_23 : Holds (HanoiCert.edgeOK 7 dist7) 2944 (2944 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 2944) (m := 128) (by decide +kernel)
+  have c7_24 : Holds (HanoiCert.edgeOK 7 dist7) 3072 (3072 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3072) (m := 128) (by decide +kernel)
+  have c7_25 : Holds (HanoiCert.edgeOK 7 dist7) 3200 (3200 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3200) (m := 128) (by decide +kernel)
+  have c7_26 : Holds (HanoiCert.edgeOK 7 dist7) 3328 (3328 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3328) (m := 128) (by decide +kernel)
+  have c7_27 : Holds (HanoiCert.edgeOK 7 dist7) 3456 (3456 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3456) (m := 128) (by decide +kernel)
+  have c7_28 : Holds (HanoiCert.edgeOK 7 dist7) 3584 (3584 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3584) (m := 128) (by decide +kernel)
+  have c7_29 : Holds (HanoiCert.edgeOK 7 dist7) 3712 (3712 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3712) (m := 128) (by decide +kernel)
+  have c7_30 : Holds (HanoiCert.edgeOK 7 dist7) 3840 (3840 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3840) (m := 128) (by decide +kernel)
+  have c7_31 : Holds (HanoiCert.edgeOK 7 dist7) 3968 (3968 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 3968) (m := 128) (by decide +kernel)
+  have c7_32 : Holds (HanoiCert.edgeOK 7 dist7) 4096 (4096 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4096) (m := 128) (by decide +kernel)
+  have c7_33 : Holds (HanoiCert.edgeOK 7 dist7) 4224 (4224 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4224) (m := 128) (by decide +kernel)
+  have c7_34 : Holds (HanoiCert.edgeOK 7 dist7) 4352 (4352 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4352) (m := 128) (by decide +kernel)
+  have c7_35 : Holds (HanoiCert.edgeOK 7 dist7) 4480 (4480 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4480) (m := 128) (by decide +kernel)
+  have c7_36 : Holds (HanoiCert.edgeOK 7 dist7) 4608 (4608 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4608) (m := 128) (by decide +kernel)
+  have c7_37 : Holds (HanoiCert.edgeOK 7 dist7) 4736 (4736 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4736) (m := 128) (by decide +kernel)
+  have c7_38 : Holds (HanoiCert.edgeOK 7 dist7) 4864 (4864 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4864) (m := 128) (by decide +kernel)
+  have c7_39 : Holds (HanoiCert.edgeOK 7 dist7) 4992 (4992 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 4992) (m := 128) (by decide +kernel)
+  have c7_40 : Holds (HanoiCert.edgeOK 7 dist7) 5120 (5120 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5120) (m := 128) (by decide +kernel)
+  have c7_41 : Holds (HanoiCert.edgeOK 7 dist7) 5248 (5248 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5248) (m := 128) (by decide +kernel)
+  have c7_42 : Holds (HanoiCert.edgeOK 7 dist7) 5376 (5376 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5376) (m := 128) (by decide +kernel)
+  have c7_43 : Holds (HanoiCert.edgeOK 7 dist7) 5504 (5504 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5504) (m := 128) (by decide +kernel)
+  have c7_44 : Holds (HanoiCert.edgeOK 7 dist7) 5632 (5632 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5632) (m := 128) (by decide +kernel)
+  have c7_45 : Holds (HanoiCert.edgeOK 7 dist7) 5760 (5760 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5760) (m := 128) (by decide +kernel)
+  have c7_46 : Holds (HanoiCert.edgeOK 7 dist7) 5888 (5888 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 5888) (m := 128) (by decide +kernel)
+  have c7_47 : Holds (HanoiCert.edgeOK 7 dist7) 6016 (6016 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6016) (m := 128) (by decide +kernel)
+  have c7_48 : Holds (HanoiCert.edgeOK 7 dist7) 6144 (6144 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6144) (m := 128) (by decide +kernel)
+  have c7_49 : Holds (HanoiCert.edgeOK 7 dist7) 6272 (6272 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6272) (m := 128) (by decide +kernel)
+  have c7_50 : Holds (HanoiCert.edgeOK 7 dist7) 6400 (6400 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6400) (m := 128) (by decide +kernel)
+  have c7_51 : Holds (HanoiCert.edgeOK 7 dist7) 6528 (6528 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6528) (m := 128) (by decide +kernel)
+  have c7_52 : Holds (HanoiCert.edgeOK 7 dist7) 6656 (6656 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6656) (m := 128) (by decide +kernel)
+  have c7_53 : Holds (HanoiCert.edgeOK 7 dist7) 6784 (6784 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6784) (m := 128) (by decide +kernel)
+  have c7_54 : Holds (HanoiCert.edgeOK 7 dist7) 6912 (6912 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 6912) (m := 128) (by decide +kernel)
+  have c7_55 : Holds (HanoiCert.edgeOK 7 dist7) 7040 (7040 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7040) (m := 128) (by decide +kernel)
+  have c7_56 : Holds (HanoiCert.edgeOK 7 dist7) 7168 (7168 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7168) (m := 128) (by decide +kernel)
+  have c7_57 : Holds (HanoiCert.edgeOK 7 dist7) 7296 (7296 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7296) (m := 128) (by decide +kernel)
+  have c7_58 : Holds (HanoiCert.edgeOK 7 dist7) 7424 (7424 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7424) (m := 128) (by decide +kernel)
+  have c7_59 : Holds (HanoiCert.edgeOK 7 dist7) 7552 (7552 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7552) (m := 128) (by decide +kernel)
+  have c7_60 : Holds (HanoiCert.edgeOK 7 dist7) 7680 (7680 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7680) (m := 128) (by decide +kernel)
+  have c7_61 : Holds (HanoiCert.edgeOK 7 dist7) 7808 (7808 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7808) (m := 128) (by decide +kernel)
+  have c7_62 : Holds (HanoiCert.edgeOK 7 dist7) 7936 (7936 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 7936) (m := 128) (by decide +kernel)
+  have c7_63 : Holds (HanoiCert.edgeOK 7 dist7) 8064 (8064 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8064) (m := 128) (by decide +kernel)
+  have c7_64 : Holds (HanoiCert.edgeOK 7 dist7) 8192 (8192 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8192) (m := 128) (by decide +kernel)
+  have c7_65 : Holds (HanoiCert.edgeOK 7 dist7) 8320 (8320 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8320) (m := 128) (by decide +kernel)
+  have c7_66 : Holds (HanoiCert.edgeOK 7 dist7) 8448 (8448 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8448) (m := 128) (by decide +kernel)
+  have c7_67 : Holds (HanoiCert.edgeOK 7 dist7) 8576 (8576 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8576) (m := 128) (by decide +kernel)
+  have c7_68 : Holds (HanoiCert.edgeOK 7 dist7) 8704 (8704 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8704) (m := 128) (by decide +kernel)
+  have c7_69 : Holds (HanoiCert.edgeOK 7 dist7) 8832 (8832 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8832) (m := 128) (by decide +kernel)
+  have c7_70 : Holds (HanoiCert.edgeOK 7 dist7) 8960 (8960 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 8960) (m := 128) (by decide +kernel)
+  have c7_71 : Holds (HanoiCert.edgeOK 7 dist7) 9088 (9088 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9088) (m := 128) (by decide +kernel)
+  have c7_72 : Holds (HanoiCert.edgeOK 7 dist7) 9216 (9216 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9216) (m := 128) (by decide +kernel)
+  have c7_73 : Holds (HanoiCert.edgeOK 7 dist7) 9344 (9344 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9344) (m := 128) (by decide +kernel)
+  have c7_74 : Holds (HanoiCert.edgeOK 7 dist7) 9472 (9472 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9472) (m := 128) (by decide +kernel)
+  have c7_75 : Holds (HanoiCert.edgeOK 7 dist7) 9600 (9600 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9600) (m := 128) (by decide +kernel)
+  have c7_76 : Holds (HanoiCert.edgeOK 7 dist7) 9728 (9728 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9728) (m := 128) (by decide +kernel)
+  have c7_77 : Holds (HanoiCert.edgeOK 7 dist7) 9856 (9856 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9856) (m := 128) (by decide +kernel)
+  have c7_78 : Holds (HanoiCert.edgeOK 7 dist7) 9984 (9984 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 9984) (m := 128) (by decide +kernel)
+  have c7_79 : Holds (HanoiCert.edgeOK 7 dist7) 10112 (10112 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10112) (m := 128) (by decide +kernel)
+  have c7_80 : Holds (HanoiCert.edgeOK 7 dist7) 10240 (10240 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10240) (m := 128) (by decide +kernel)
+  have c7_81 : Holds (HanoiCert.edgeOK 7 dist7) 10368 (10368 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10368) (m := 128) (by decide +kernel)
+  have c7_82 : Holds (HanoiCert.edgeOK 7 dist7) 10496 (10496 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10496) (m := 128) (by decide +kernel)
+  have c7_83 : Holds (HanoiCert.edgeOK 7 dist7) 10624 (10624 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10624) (m := 128) (by decide +kernel)
+  have c7_84 : Holds (HanoiCert.edgeOK 7 dist7) 10752 (10752 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10752) (m := 128) (by decide +kernel)
+  have c7_85 : Holds (HanoiCert.edgeOK 7 dist7) 10880 (10880 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 10880) (m := 128) (by decide +kernel)
+  have c7_86 : Holds (HanoiCert.edgeOK 7 dist7) 11008 (11008 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11008) (m := 128) (by decide +kernel)
+  have c7_87 : Holds (HanoiCert.edgeOK 7 dist7) 11136 (11136 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11136) (m := 128) (by decide +kernel)
+  have c7_88 : Holds (HanoiCert.edgeOK 7 dist7) 11264 (11264 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11264) (m := 128) (by decide +kernel)
+  have c7_89 : Holds (HanoiCert.edgeOK 7 dist7) 11392 (11392 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11392) (m := 128) (by decide +kernel)
+  have c7_90 : Holds (HanoiCert.edgeOK 7 dist7) 11520 (11520 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11520) (m := 128) (by decide +kernel)
+  have c7_91 : Holds (HanoiCert.edgeOK 7 dist7) 11648 (11648 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11648) (m := 128) (by decide +kernel)
+  have c7_92 : Holds (HanoiCert.edgeOK 7 dist7) 11776 (11776 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11776) (m := 128) (by decide +kernel)
+  have c7_93 : Holds (HanoiCert.edgeOK 7 dist7) 11904 (11904 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 11904) (m := 128) (by decide +kernel)
+  have c7_94 : Holds (HanoiCert.edgeOK 7 dist7) 12032 (12032 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12032) (m := 128) (by decide +kernel)
+  have c7_95 : Holds (HanoiCert.edgeOK 7 dist7) 12160 (12160 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12160) (m := 128) (by decide +kernel)
+  have c7_96 : Holds (HanoiCert.edgeOK 7 dist7) 12288 (12288 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12288) (m := 128) (by decide +kernel)
+  have c7_97 : Holds (HanoiCert.edgeOK 7 dist7) 12416 (12416 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12416) (m := 128) (by decide +kernel)
+  have c7_98 : Holds (HanoiCert.edgeOK 7 dist7) 12544 (12544 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12544) (m := 128) (by decide +kernel)
+  have c7_99 : Holds (HanoiCert.edgeOK 7 dist7) 12672 (12672 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12672) (m := 128) (by decide +kernel)
+  have c7_100 : Holds (HanoiCert.edgeOK 7 dist7) 12800 (12800 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12800) (m := 128) (by decide +kernel)
+  have c7_101 : Holds (HanoiCert.edgeOK 7 dist7) 12928 (12928 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 12928) (m := 128) (by decide +kernel)
+  have c7_102 : Holds (HanoiCert.edgeOK 7 dist7) 13056 (13056 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13056) (m := 128) (by decide +kernel)
+  have c7_103 : Holds (HanoiCert.edgeOK 7 dist7) 13184 (13184 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13184) (m := 128) (by decide +kernel)
+  have c7_104 : Holds (HanoiCert.edgeOK 7 dist7) 13312 (13312 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13312) (m := 128) (by decide +kernel)
+  have c7_105 : Holds (HanoiCert.edgeOK 7 dist7) 13440 (13440 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13440) (m := 128) (by decide +kernel)
+  have c7_106 : Holds (HanoiCert.edgeOK 7 dist7) 13568 (13568 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13568) (m := 128) (by decide +kernel)
+  have c7_107 : Holds (HanoiCert.edgeOK 7 dist7) 13696 (13696 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13696) (m := 128) (by decide +kernel)
+  have c7_108 : Holds (HanoiCert.edgeOK 7 dist7) 13824 (13824 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13824) (m := 128) (by decide +kernel)
+  have c7_109 : Holds (HanoiCert.edgeOK 7 dist7) 13952 (13952 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 13952) (m := 128) (by decide +kernel)
+  have c7_110 : Holds (HanoiCert.edgeOK 7 dist7) 14080 (14080 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14080) (m := 128) (by decide +kernel)
+  have c7_111 : Holds (HanoiCert.edgeOK 7 dist7) 14208 (14208 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14208) (m := 128) (by decide +kernel)
+  have c7_112 : Holds (HanoiCert.edgeOK 7 dist7) 14336 (14336 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14336) (m := 128) (by decide +kernel)
+  have c7_113 : Holds (HanoiCert.edgeOK 7 dist7) 14464 (14464 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14464) (m := 128) (by decide +kernel)
+  have c7_114 : Holds (HanoiCert.edgeOK 7 dist7) 14592 (14592 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14592) (m := 128) (by decide +kernel)
+  have c7_115 : Holds (HanoiCert.edgeOK 7 dist7) 14720 (14720 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14720) (m := 128) (by decide +kernel)
+  have c7_116 : Holds (HanoiCert.edgeOK 7 dist7) 14848 (14848 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14848) (m := 128) (by decide +kernel)
+  have c7_117 : Holds (HanoiCert.edgeOK 7 dist7) 14976 (14976 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 14976) (m := 128) (by decide +kernel)
+  have c7_118 : Holds (HanoiCert.edgeOK 7 dist7) 15104 (15104 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15104) (m := 128) (by decide +kernel)
+  have c7_119 : Holds (HanoiCert.edgeOK 7 dist7) 15232 (15232 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15232) (m := 128) (by decide +kernel)
+  have c7_120 : Holds (HanoiCert.edgeOK 7 dist7) 15360 (15360 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15360) (m := 128) (by decide +kernel)
+  have c7_121 : Holds (HanoiCert.edgeOK 7 dist7) 15488 (15488 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15488) (m := 128) (by decide +kernel)
+  have c7_122 : Holds (HanoiCert.edgeOK 7 dist7) 15616 (15616 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15616) (m := 128) (by decide +kernel)
+  have c7_123 : Holds (HanoiCert.edgeOK 7 dist7) 15744 (15744 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15744) (m := 128) (by decide +kernel)
+  have c7_124 : Holds (HanoiCert.edgeOK 7 dist7) 15872 (15872 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 15872) (m := 128) (by decide +kernel)
+  have c7_125 : Holds (HanoiCert.edgeOK 7 dist7) 16000 (16000 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16000) (m := 128) (by decide +kernel)
+  have c7_126 : Holds (HanoiCert.edgeOK 7 dist7) 16128 (16128 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16128) (m := 128) (by decide +kernel)
+  have c7_127 : Holds (HanoiCert.edgeOK 7 dist7) 16256 (16256 + 128) :=
+    of_run (p := (HanoiCert.edgeOK 7 dist7)) (s := 16256) (m := 128) (by decide +kernel)
   have table : Holds (HanoiCert.edgeOK 7 dist7) 0 16384 := (glue (m := 8192) (glue (m := 4096) (glue (m := 2048) (glue (m := 1024) (glue (m := 512) (glue (m := 256) (glue (m := 128) c7_0 c7_1) (glue (m := 384) c7_2 c7_3)) (glue (m := 768) (glue (m := 640) c7_4 c7_5) (glue (m := 896) c7_6 c7_7))) (glue (m := 1536) (glue (m := 1280) (glue (m := 1152) c7_8 c7_9) (glue (m := 1408) c7_10 c7_11)) (glue (m := 1792) (glue (m := 1664) c7_12 c7_13) (glue (m := 1920) c7_14 c7_15)))) (glue (m := 3072) (glue (m := 2560) (glue (m := 2304) (glue (m := 2176) c7_16 c7_17) (glue (m := 2432) c7_18 c7_19)) (glue (m := 2816) (glue (m := 2688) c7_20 c7_21) (glue (m := 2944) c7_22 c7_23))) (glue (m := 3584) (glue (m := 3328) (glue (m := 3200) c7_24 c7_25) (glue (m := 3456) c7_26 c7_27)) (glue (m := 3840) (glue (m := 3712) c7_28 c7_29) (glue (m := 3968) c7_30 c7_31))))) (glue (m := 6144) (glue (m := 5120) (glue (m := 4608) (glue (m := 4352) (glue (m := 4224) c7_32 c7_33) (glue (m := 4480) c7_34 c7_35)) (glue (m := 4864) (glue (m := 4736) c7_36 c7_37) (glue (m := 4992) c7_38 c7_39))) (glue (m := 5632) (glue (m := 5376) (glue (m := 5248) c7_40 c7_41) (glue (m := 5504) c7_42 c7_43)) (glue (m := 5888) (glue (m := 5760) c7_44 c7_45) (glue (m := 6016) c7_46 c7_47)))) (glue (m := 7168) (glue (m := 6656) (glue (m := 6400) (glue (m := 6272) c7_48 c7_49) (glue (m := 6528) c7_50 c7_51)) (glue (m := 6912) (glue (m := 6784) c7_52 c7_53) (glue (m := 7040) c7_54 c7_55))) (glue (m := 7680) (glue (m := 7424) (glue (m := 7296) c7_56 c7_57) (glue (m := 7552) c7_58 c7_59)) (glue (m := 7936) (glue (m := 7808) c7_60 c7_61) (glue (m := 8064) c7_62 c7_63)))))) (glue (m := 12288) (glue (m := 10240) (glue (m := 9216) (glue (m := 8704) (glue (m := 8448) (glue (m := 8320) c7_64 c7_65) (glue (m := 8576) c7_66 c7_67)) (glue (m := 8960) (glue (m := 8832) c7_68 c7_69) (glue (m := 9088) c7_70 c7_71))) (glue (m := 9728) (glue (m := 9472) (glue (m := 9344) c7_72 c7_73) (glue (m := 9600) c7_74 c7_75)) (glue (m := 9984) (glue (m := 9856) c7_76 c7_77) (glue (m := 10112) c7_78 c7_79)))) (glue (m := 11264) (glue (m := 10752) (glue (m := 10496) (glue (m := 10368) c7_80 c7_81) (glue (m := 10624) c7_82 c7_83)) (glue (m := 11008) (glue (m := 10880) c7_84 c7_85) (glue (m := 11136) c7_86 c7_87))) (glue (m := 11776) (glue (m := 11520) (glue (m := 11392) c7_88 c7_89) (glue (m := 11648) c7_90 c7_91)) (glue (m := 12032) (glue (m := 11904) c7_92 c7_93) (glue (m := 12160) c7_94 c7_95))))) (glue (m := 14336) (glue (m := 13312) (glue (m := 12800) (glue (m := 12544) (glue (m := 12416) c7_96 c7_97) (glue (m := 12672) c7_98 c7_99)) (glue (m := 13056) (glue (m := 12928) c7_100 c7_101) (glue (m := 13184) c7_102 c7_103))) (glue (m := 13824) (glue (m := 13568) (glue (m := 13440) c7_104 c7_105) (glue (m := 13696) c7_106 c7_107)) (glue (m := 14080) (glue (m := 13952) c7_108 c7_109) (glue (m := 14208) c7_110 c7_111)))) (glue (m := 15360) (glue (m := 14848) (glue (m := 14592) (glue (m := 14464) c7_112 c7_113) (glue (m := 14720) c7_114 c7_115)) (glue (m := 15104) (glue (m := 14976) c7_116 c7_117) (glue (m := 15232) c7_118 c7_119))) (glue (m := 15872) (glue (m := 15616) (glue (m := 15488) c7_120 c7_121) (glue (m := 15744) c7_122 c7_123)) (glue (m := 16128) (glue (m := 16000) c7_124 c7_125) (glue (m := 16256) c7_126 c7_127)))))))
   intro x hx
   exact table x (Nat.zero_le _) hx
