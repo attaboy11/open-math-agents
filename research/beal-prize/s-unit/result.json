@@ -1,0 +1,29 @@
+{
+  "source_sha256": "c28a87a2015c987d6665647117094cab4e9072a7d23301c5d89f892d3d2b2fb3",
+  "source_bytes": 15689091,
+  "radical_bound": 10000000,
+  "normalized_rows": 432408,
+  "distinct_integer_values_checked": 70723,
+  "positions_checked_by_both_methods": 1297224,
+  "powers_by_position_a_b_c": [
+    79128,
+    35342,
+    34064
+  ],
+  "row_counts_by_number_of_terms_that_are_powers": {
+    "0": 289322,
+    "1": 137638,
+    "2": 5448
+  },
+  "all_three_are_powers": [],
+  "prime_base_cases_by_minimum_exponent": {
+    "31": {
+      "1": 45,
+      "2": 4
+    },
+    "97": {
+      "1": 97,
+      "2": 5
+    }
+  }
+}

@@ -1,0 +1,2 @@
+'BealJacobi.even_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealJacobi.two_character' depends on axioms: [propext, Classical.choice, Quot.sound]

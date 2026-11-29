@@ -1,0 +1,79 @@
+{
+  "checked_classes": 9720,
+  "input_sha256": "ef2bd20b8c25637e5b801e952b75d62d1af06bd1cae3306123f4db87576e8095",
+  "stages": [
+    {
+      "period": 2,
+      "excluded": 8393,
+      "remaining": 1327
+    },
+    {
+      "period": 4,
+      "excluded": 516,
+      "remaining": 811
+    },
+    {
+      "period": 6,
+      "excluded": 430,
+      "remaining": 381
+    },
+    {
+      "period": 8,
+      "excluded": 0,
+      "remaining": 381
+    },
+    {
+      "period": 12,
+      "excluded": 287,
+      "remaining": 94
+    },
+    {
+      "period": 24,
+      "excluded": 0,
+      "remaining": 94
+    },
+    {
+      "period": 30,
+      "excluded": 26,
+      "remaining": 68
+    },
+    {
+      "period": 60,
+      "excluded": 14,
+      "remaining": 54
+    },
+    {
+      "period": 120,
+      "excluded": 1,
+      "remaining": 53
+    },
+    {
+      "period": 180,
+      "excluded": 0,
+      "remaining": 53
+    },
+    {
+      "period": 240,
+      "excluded": 0,
+      "remaining": 53
+    },
+    {
+      "period": 360,
+      "excluded": 0,
+      "remaining": 53
+    },
+    {
+      "period": 420,
+      "excluded": 0,
+      "remaining": 53
+    },
+    {
+      "period": 840,
+      "excluded": 0,
+      "remaining": 53
+    }
+  ],
+  "surviving_power_of_two_gaps": 53,
+  "exact_modular_witness_exponents": "x=log2(q-p), y=z=1+lcm(L,p-1,q-1)",
+  "all_earliest_rejection_sets_match": true
+}

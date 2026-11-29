@@ -1,0 +1,17 @@
+{
+  "primes": 81,
+  "orientations": 9720,
+  "modular": 9667,
+  "uniqueness": 53,
+  "gap_exponents": {
+    "3": 7,
+    "4": 6,
+    "5": 7,
+    "6": 11,
+    "7": 10,
+    "8": 10,
+    "9": 2
+  },
+  "beal_solutions": 0,
+  "external_theorem": "https://doi.org/10.3336/gm.59.2.03"
+}

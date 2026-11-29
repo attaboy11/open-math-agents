@@ -1,0 +1,3 @@
+31: 495 excluded (480 orbit, 15 lifted)
+47: 1365 excluded (1337 orbit, 28 lifted)
+97: 6900 excluded (6836 orbit, 64 lifted)

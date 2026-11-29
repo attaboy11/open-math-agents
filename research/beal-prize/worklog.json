@@ -1,0 +1,60 @@
+{
+  "assigned": [
+    "BealConjecture.beal_conjecture"
+  ],
+  "upstream_submissions": 0,
+  "upstream_solves": 0,
+  "fork_research": true,
+  "desk_notes": [
+    504809,
+    507382,
+    507384,
+    507876
+  ],
+  "desk_released": true,
+  "total_tracker_seconds": "2091.142",
+  "hours": "0.580873",
+  "intervals": [
+    {
+      "id": 82,
+      "worker": "witness-beal",
+      "target": "beal-prize",
+      "start": "2026-11-29T21:22:58.329+00:00",
+      "end": "2026-11-29T21:31:27.749+00:00",
+      "seconds": "509.420"
+    },
+    {
+      "id": 83,
+      "worker": "xor",
+      "target": "BealConjecture.beal_conjecture",
+      "start": "2026-11-29T21:23:02.738+00:00",
+      "end": "2026-11-29T21:32:30.326+00:00",
+      "seconds": "567.588"
+    },
+    {
+      "id": 84,
+      "worker": "root-prize",
+      "target": "BealConjecture.beal_conjecture",
+      "start": "2026-11-29T21:23:31.879+00:00",
+      "end": "2026-11-29T21:36:02.770+00:00",
+      "seconds": "750.891"
+    },
+    {
+      "id": 85,
+      "worker": "mix-beal-large-review",
+      "target": "BealConjecture.beal_conjecture",
+      "start": "2026-11-29T21:27:17.922+00:00",
+      "end": "2026-11-29T21:29:35.152+00:00",
+      "seconds": "137.230"
+    },
+    {
+      "id": 86,
+      "worker": "mix-beal-joined-review",
+      "target": "BealConjecture.beal_conjecture",
+      "start": "2026-11-29T21:29:55.397+00:00",
+      "end": "2026-11-29T21:32:01.410+00:00",
+      "seconds": "126.013"
+    }
+  ],
+  "excluded": "Untracked proof support and literature work are excluded; no estimates or backfill."
+}

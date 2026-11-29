@@ -1,0 +1,4 @@
+'BealJacobi.class_with_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealJacobi.two_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealJacobi.shifted_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealJacobi.shifted_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]

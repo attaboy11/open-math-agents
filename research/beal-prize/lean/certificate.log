@@ -1,0 +1,2 @@
+'BealModular.class_2_3_7' depends on axioms: [propext, Quot.sound]
+'BealModular.two_three_seven' depends on axioms: [propext, Quot.sound]

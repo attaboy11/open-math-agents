@@ -1,0 +1,12 @@
+import Residues
+import EvenTwo
+#print axioms BealMersenne.no_odd_perfect_power_plus_one
+#print axioms BealMersenne.square_gap
+#print axioms BealMersenne.mersenne_square_root
+#print axioms BealMersenne.no_even_exponent_pair
+#print axioms BealMersenne.even_exponents_of_distinct_units
+#print axioms BealMersenne.no_distinct_nonidentity_units
+#print axioms BealMersenne.no_distinct_units_pow_two_base
+#print axioms BealMersenne.no_odd_power_difference_two
+#print axioms BealMersenne.no_even_outer_exponents
+#print axioms BealMersenne.odd_left_exponents_of_even_right

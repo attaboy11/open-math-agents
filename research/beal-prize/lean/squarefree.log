@@ -1,0 +1,2 @@
+'BealResidueFamily.common_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealResidueFamily.additive_triples_pass' depends on axioms: [propext, Classical.choice, Quot.sound]

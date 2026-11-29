@@ -1,0 +1,904 @@
+{
+  "certificate_sha256": "227b33fb91e327a7562b5d4768019d2cb09e64012bb0cbb04d1b23aca16c8a69",
+  "prime_count": 25,
+  "distinct_equations": 6900,
+  "orbit_exclusions": 6836,
+  "lift_exclusions": 64,
+  "orbit_counts": [
+    [
+      2,
+      6072
+    ],
+    [
+      3,
+      110
+    ],
+    [
+      4,
+      55
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      7,
+      20
+    ],
+    [
+      8,
+      56
+    ],
+    [
+      24,
+      257
+    ],
+    [
+      120,
+      85
+    ],
+    [
+      504,
+      12
+    ],
+    [
+      264,
+      8
+    ],
+    [
+      32760,
+      68
+    ],
+    [
+      28728,
+      12
+    ],
+    [
+      3480,
+      3
+    ],
+    [
+      171864,
+      4
+    ],
+    [
+      69090840,
+      19
+    ],
+    [
+      270600,
+      5
+    ],
+    [
+      151704,
+      13
+    ],
+    [
+      556920,
+      2
+    ],
+    [
+      3407203800,
+      5
+    ],
+    [
+      5043631320,
+      2
+    ],
+    [
+      285962040,
+      5
+    ],
+    [
+      54021240,
+      2
+    ],
+    [
+      139695355800,
+      1
+    ],
+    [
+      774983069784,
+      2
+    ]
+  ],
+  "lifts": [
+    {
+      "triple": [
+        2,
+        7,
+        3
+      ],
+      "survivor_counts": [
+        12,
+        1728,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        11,
+        3
+      ],
+      "survivor_counts": [
+        20,
+        480,
+        0
+      ]
+    },
+    {
+      "triple": [
+        3,
+        13,
+        2
+      ],
+      "survivor_counts": [
+        4,
+        576,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        17,
+        3
+      ],
+      "survivor_counts": [
+        20,
+        256,
+        192,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        19,
+        3
+      ],
+      "survivor_counts": [
+        8,
+        144,
+        0
+      ]
+    },
+    {
+      "triple": [
+        3,
+        37,
+        2
+      ],
+      "survivor_counts": [
+        4,
+        48,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        3,
+        43
+      ],
+      "survivor_counts": [
+        28,
+        48,
+        0
+      ]
+    },
+    {
+      "triple": [
+        3,
+        47,
+        2
+      ],
+      "survivor_counts": [
+        30,
+        6,
+        36,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        3,
+        59
+      ],
+      "survivor_counts": [
+        12,
+        64,
+        24,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        73,
+        3
+      ],
+      "survivor_counts": [
+        24,
+        12,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        3,
+        89
+      ],
+      "survivor_counts": [
+        16,
+        16,
+        8,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        3,
+        97
+      ],
+      "survivor_counts": [
+        1440,
+        300,
+        1,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        17,
+        5
+      ],
+      "survivor_counts": [
+        6,
+        3456,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        5,
+        41
+      ],
+      "survivor_counts": [
+        11,
+        3528,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        61,
+        5
+      ],
+      "survivor_counts": [
+        2,
+        16,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        5,
+        89
+      ],
+      "survivor_counts": [
+        6,
+        2352,
+        0
+      ]
+    },
+    {
+      "triple": [
+        7,
+        13,
+        2
+      ],
+      "survivor_counts": [
+        12,
+        2,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        17,
+        7
+      ],
+      "survivor_counts": [
+        18,
+        240,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        41,
+        7
+      ],
+      "survivor_counts": [
+        3,
+        1176,
+        0
+      ]
+    },
+    {
+      "triple": [
+        7,
+        79,
+        2
+      ],
+      "survivor_counts": [
+        14,
+        1872,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        11,
+        19
+      ],
+      "survivor_counts": [
+        5,
+        720,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        11,
+        43
+      ],
+      "survivor_counts": [
+        5,
+        720,
+        0
+      ]
+    },
+    {
+      "triple": [
+        11,
+        53,
+        2
+      ],
+      "survivor_counts": [
+        5,
+        720,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        89,
+        11
+      ],
+      "survivor_counts": [
+        5,
+        120,
+        600,
+        0
+      ]
+    },
+    {
+      "triple": [
+        13,
+        19,
+        2
+      ],
+      "survivor_counts": [
+        4,
+        288,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        13,
+        29
+      ],
+      "survivor_counts": [
+        4,
+        224,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        41,
+        13
+      ],
+      "survivor_counts": [
+        1,
+        144,
+        576,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        23,
+        17
+      ],
+      "survivor_counts": [
+        18,
+        192,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        17,
+        23
+      ],
+      "survivor_counts": [
+        32,
+        16,
+        176,
+        0
+      ]
+    },
+    {
+      "triple": [
+        17,
+        47,
+        2
+      ],
+      "survivor_counts": [
+        14,
+        192,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        47,
+        17
+      ],
+      "survivor_counts": [
+        1,
+        288,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        53,
+        17
+      ],
+      "survivor_counts": [
+        3,
+        576,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        59,
+        17
+      ],
+      "survivor_counts": [
+        16,
+        42,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        67,
+        17
+      ],
+      "survivor_counts": [
+        3,
+        576,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        17,
+        71
+      ],
+      "survivor_counts": [
+        18,
+        2,
+        12,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        79,
+        17
+      ],
+      "survivor_counts": [
+        20,
+        240,
+        288,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        83,
+        17
+      ],
+      "survivor_counts": [
+        6,
+        288,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        89,
+        17
+      ],
+      "survivor_counts": [
+        6,
+        576,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        19,
+        83
+      ],
+      "survivor_counts": [
+        16,
+        240,
+        0
+      ]
+    },
+    {
+      "triple": [
+        23,
+        31,
+        2
+      ],
+      "survivor_counts": [
+        6,
+        648,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        23,
+        31
+      ],
+      "survivor_counts": [
+        1,
+        16,
+        176,
+        0
+      ]
+    },
+    {
+      "triple": [
+        23,
+        41,
+        2
+      ],
+      "survivor_counts": [
+        4,
+        16,
+        176,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        29,
+        37
+      ],
+      "survivor_counts": [
+        84,
+        84,
+        84,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        29,
+        61
+      ],
+      "survivor_counts": [
+        28,
+        112,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        47,
+        2
+      ],
+      "survivor_counts": [
+        15,
+        120,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        31,
+        47
+      ],
+      "survivor_counts": [
+        2,
+        48,
+        96,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        53,
+        2
+      ],
+      "survivor_counts": [
+        3,
+        216,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        59,
+        2
+      ],
+      "survivor_counts": [
+        6,
+        72,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        67,
+        2
+      ],
+      "survivor_counts": [
+        3,
+        648,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        79,
+        2
+      ],
+      "survivor_counts": [
+        6,
+        432,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        83,
+        2
+      ],
+      "survivor_counts": [
+        3,
+        72,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        89,
+        2
+      ],
+      "survivor_counts": [
+        3,
+        648,
+        0
+      ]
+    },
+    {
+      "triple": [
+        31,
+        97,
+        2
+      ],
+      "survivor_counts": [
+        120,
+        40,
+        96,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        37,
+        53
+      ],
+      "survivor_counts": [
+        2,
+        4,
+        52,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        41,
+        73
+      ],
+      "survivor_counts": [
+        6,
+        48,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        43,
+        59
+      ],
+      "survivor_counts": [
+        2,
+        8,
+        36,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        47,
+        79
+      ],
+      "survivor_counts": [
+        120,
+        4,
+        8,
+        40,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        53,
+        61
+      ],
+      "survivor_counts": [
+        8,
+        32,
+        32,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        59,
+        67
+      ],
+      "survivor_counts": [
+        40,
+        12,
+        72,
+        24,
+        0
+      ]
+    },
+    {
+      "triple": [
+        61,
+        67,
+        2
+      ],
+      "survivor_counts": [
+        20,
+        4,
+        24,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        67,
+        83
+      ],
+      "survivor_counts": [
+        120,
+        24,
+        6,
+        18,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        71,
+        79
+      ],
+      "survivor_counts": [
+        40,
+        2,
+        12,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        73,
+        89
+      ],
+      "survivor_counts": [
+        6,
+        32,
+        16,
+        0
+      ]
+    },
+    {
+      "triple": [
+        2,
+        89,
+        97
+      ],
+      "survivor_counts": [
+        4,
+        1,
+        8,
+        0
+      ]
+    }
+  ],
+  "all_verified": true
+}

@@ -1,0 +1,2 @@
+'BealResidueFamily.fixed_modulus_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BealResidueFamily.fixed_menu_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

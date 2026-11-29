@@ -1,0 +1,32 @@
+{
+  "prime_range": [
+    100000,
+    101000
+  ],
+  "prime_count": 81,
+  "least_radical": 20004400114,
+  "oriented_placements": 9720,
+  "classification_sha256": "a5ed1a2f061853e38000178c720b2e5eff659fecf32d2b78a59f7fc30fd2549d",
+  "modulus_8pq_counts": {
+    "even output excluded": 1646,
+    "smaller odd output unresolved": 2229,
+    "larger odd output unresolved": 2234,
+    "smaller odd output excluded": 1011,
+    "even output unresolved": 1594,
+    "larger odd output excluded": 1006
+  },
+  "small_direct_modular_orientations": 234,
+  "small_direct_height_caps": [
+    5,
+    9,
+    26,
+    60
+  ],
+  "synthetic_positive_controls": 3,
+  "height_exclusive_power_of_two_exponent": 16384,
+  "odd_powers": 79662,
+  "close_unequal_base_differences": 1537654,
+  "matching_signed_40bit_residue_pairs": 0,
+  "exact_solutions": [],
+  "input_sha256": "c6925f83f604d249d56101fefd6342636e431ac61a06cc58cce155f12fe8f268"
+}

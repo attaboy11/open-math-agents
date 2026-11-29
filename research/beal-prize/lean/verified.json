@@ -1,0 +1,29 @@
+{
+  "type": "local Lean 4.33.1 kernel checks",
+  "checks": {
+    "ResidueFamily": {
+      "sha256": "511ba978128a01656f6f58663ad7944a25b4f529c04a0f4ecf95c5285d075200",
+      "audit": [
+        "'BealResidueFamily.no_solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "SquarefreeLimit": {
+      "sha256": "d84cff2eebafb9f00a124ac93ee2790d2e5ecb4b6a0cc2f4712e138b71260323",
+      "audit": [
+        "'BealResidueFamily.common_power' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BealResidueFamily.additive_triples_pass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "FixedMenu": {
+      "sha256": "b965060796a0e31425dd53f4b326dcd5711a05140ac27ad1def4cec475440f89",
+      "audit": [
+        "'BealResidueFamily.fixed_modulus_limit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BealResidueFamily.fixed_menu_limit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  },
+  "independent_replayer": [
+    "At bases (2,5,7), modulus 8 witness (3, 4, 4) and modulus 7 witness (3, 3, 3) cannot coexist; modulus 56 excludes every exponent triple at least 3.",
+    "Passed 320 complete-orbit comparisons, 16 family representatives, 122 simultaneous squarefree modulus tests, and 256 positive controls."
+  ]
+}
