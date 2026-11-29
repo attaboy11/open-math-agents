@@ -923,7 +923,7 @@ theorem point_large {p d h X count : Nat} (base : p=2*h+1) (wide : 2*d ≤ p)
   rw [digit, Nat.mul_pow] at powbound
   apply Nat.le_of_mul_le_mul_right (c:=p^d) _ powpos
   calc
-    _ = 2^d*(p^(d+1)*count) := by rw [Nat.pow_succ]; ac_rfl
+    _ = 2^d*(p^(d+1)*count) := by rw [Nat.pow_succ]; simp only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm]
     _ ≤ 2^d*(2*X*(h+1)^d) := Nat.mul_le_mul_left _ bb
     _ = (2*X)*(2^d*(h+1)^d) := by ac_rfl
     _ ≤ (2*X)*(2*p^d) := Nat.mul_le_mul_left _ powbound
