@@ -1,0 +1,427 @@
+{
+  "source_sha256": "41fe9cd4f78be1a8f84910442f141224c8cb527ee7b68ccf64125ba827b43bfc",
+  "driver_sha256": "122cc3477b9b0cd0077cc4b4064463089f9d0443f7228b6127389f8a20b4cbf7",
+  "candidate_table_sha256": "f9b0956d0f012e96a56928716303a22e9fb1830c1d8fc318e648ff09bf2f322b",
+  "lower_bound_receipts": {
+    "seeds-receipt.json": "7106a67fb8edbfcec576cf485b7821b2e32b99574079c2a7714c65a35a2dbc6b",
+    "mutations-receipt.json": "5f16f390359dc778f23f03cb3e568d4fe5c1bdfd5112afd8313cf52b74d09479"
+  },
+  "records": [
+    {
+      "point_XYZ": [
+        320,
+        4961,
+        32
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 26580,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "tree-1",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        43839,
+        -7641196,
+        4384
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 26660,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "tree-2",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        -11,
+        7306,
+        240496
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24172,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ],
+      "name": "tree-3",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        -4,
+        190855,
+        8898035
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 20930,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32
+        ]
+      ],
+      "name": "tree-4",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        11,
+        55988,
+        1744140
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24980,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ],
+      "name": "tree-5",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        8,
+        179,
+        18740
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24850,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          31,
+          32
+        ]
+      ],
+      "name": "tree-6",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        231071,
+        -9980860,
+        23105
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 26640,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "tree-7",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        29,
+        106631,
+        3583964
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24520,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          30,
+          32
+        ]
+      ],
+      "name": "tree-8",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        25590781,
+        10727207960,
+        2326437
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 22946,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "walk-1",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        338542449,
+        -1741931107551,
+        26041727
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 23386,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "walk-2",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        1,
+        -155164051613977,
+        22297309
+      ],
+      "minimum_absolute_homogeneous_determinant": 2,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 23068,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ],
+      "name": "walk-3",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        243642832,
+        -75806970756901,
+        11074674
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 20304,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32
+        ]
+      ],
+      "name": "walk-4",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        -3,
+        7858867414355938,
+        294634381
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 22240,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ],
+      "name": "walk-5",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        5,
+        -150273215,
+        1129902
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24332,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          31,
+          32
+        ]
+      ],
+      "name": "walk-6",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        228249049,
+        -276542693010,
+        19020752
+      ],
+      "minimum_absolute_homogeneous_determinant": 1,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 22866,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ],
+      "name": "walk-7",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    },
+    {
+      "point_XYZ": [
+        16170518,
+        2071281328086,
+        16170461
+      ],
+      "minimum_absolute_homogeneous_determinant": 2,
+      "triples_checked": 5456,
+      "four_subsets_checked": 40920,
+      "convex_four_subsets": 24914,
+      "seven_subsets_checked": 4272048,
+      "convex_seven_subsets": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          30,
+          32
+        ]
+      ],
+      "name": "walk-8",
+      "whole_plane_lower_bound_status": "all_insertions_excluded",
+      "exact_minimum_convex_heptagons": 1
+    }
+  ]
+}

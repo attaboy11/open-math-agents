@@ -1,0 +1,384 @@
+{
+  "verified_inputs": {
+    "seeds.json": "d0742fe44ad4f10bce1412f41f3680d182814e89403cf22c87233311fc881c08",
+    "mutations.json": "5e92d5b469d51f86f0dcf44c2166ced0b61be3537ddd2d85596067a289ce2f2d"
+  },
+  "direct_cpp_sha256": "88f1fa7a1380ac067c30ab301f20f3d467b6be6439066f93818e416b9b6682b4",
+  "integer_example_first_ray_crossing": {
+    "delta": "229/20",
+    "line": [
+      11,
+      31
+    ]
+  },
+  "records": [
+    {
+      "name": "tree-1",
+      "point": [
+        320,
+        4961,
+        32
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-2",
+      "point": [
+        43839,
+        -7641196,
+        4384
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-3",
+      "point": [
+        -11,
+        7306,
+        240496
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-4",
+      "point": [
+        -4,
+        190855,
+        8898035
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-5",
+      "point": [
+        11,
+        55988,
+        1744140
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-6",
+      "point": [
+        8,
+        179,
+        18740
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          31,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-7",
+      "point": [
+        231071,
+        -9980860,
+        23105
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "tree-8",
+      "point": [
+        29,
+        106631,
+        3583964
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          30,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-1",
+      "point": [
+        25590781,
+        10727207960,
+        2326437
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-2",
+      "point": [
+        338542449,
+        -1741931107551,
+        26041727
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-3",
+      "point": [
+        1,
+        -155164051613977,
+        22297309
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-4",
+      "point": [
+        243642832,
+        -75806970756901,
+        11074674
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          21,
+          22,
+          23,
+          24,
+          25,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-5",
+      "point": [
+        -3,
+        7858867414355938,
+        294634381
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-6",
+      "point": [
+        5,
+        -150273215,
+        1129902
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          31,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-7",
+      "point": [
+        228249049,
+        -276542693010,
+        19020752
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "walk-8",
+      "point": [
+        16170518,
+        2071281328086,
+        16170461
+      ],
+      "general_position": true,
+      "triples": 5456,
+      "subsets": 4272048,
+      "heptagons": 1,
+      "labels": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          30,
+          32
+        ]
+      ]
+    }
+  ]
+}

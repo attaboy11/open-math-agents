@@ -1,0 +1,9 @@
+# Minimum heptagon count for the 16 insertion families
+
+For each of the 16 fixed 32-point backgrounds in its original affine chart, the minimum number of convex seven-point subsets after inserting one point in general position is exactly one. The whole-plane lower bound comes from the existing [insertion sweeps](../insertion/README.md). This directory verifies attainment independently from the candidate generator and the monotone-hull implementation. There are many other 32-point backgrounds.
+
+Each specimen uses columns 0 through 31 from the corresponding seed. Label 32 denotes the new rational point (X/Z,Y/Z) in the [candidate table](../near/split-receipt.json). For walk-7 use X=228249049, Y=−276542693010, Z=19020752. Its only convex seven-point subset has labels 10, 11, 12, 13, 14, 15 and 32, using zero-based labels. For tree-1, (10,4961/32) attains the same label set.
+
+Run `python3 replay.py`. It uses Python arbitrary-precision integers to check all 5,456 homogeneous three-point determinants for each specimen. It then tests whether each of the 40,920 four-point subsets has a point strictly inside the triangle formed by the other three. For points in general position, a finite subset is in convex position precisely when each four-point subset is: if a point is not extreme, planar Carathéodory gives three of the other points whose triangle contains it. The C++17 enumerator visits every seven-point subset and checks that criterion. The driver also checks that the previous whole-plane lower-bound receipts refer to the exact same hashed seed files. Reproducing the lower bounds themselves uses the separate insertion sweep.
+
+All 16 specimens together account for 87,296 general-position tests and 68,352,768 seven-subset tests. The [replay result](explicit-minima.json) lists the exact rational point, labels of its unique convex heptagon, and corresponding lower-bound evidence for each minimum.

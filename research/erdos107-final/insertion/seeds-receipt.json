@@ -1,0 +1,135 @@
+{
+  "input_sha256": "d0742fe44ad4f10bce1412f41f3680d182814e89403cf22c87233311fc881c08",
+  "source_sha256": "9504b7977f4489355f7fffbfc2bd45fda837a856724b53c8393144bb8bdbb7d5",
+  "integer_arithmetic": "GMP, with undefined-behavior sanitizer",
+  "records": [
+    {
+      "name": "tree-1",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 6060,
+      "maximum_abs_line_coefficients": [
+        360,
+        31,
+        6060
+      ],
+      "upper_bound_rational_sort_product": 8386070400,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 39648,
+      "edge_side_probes": 431148,
+      "full_hexagon_scans": 192,
+      "distinct_hexagons_used": 188
+    },
+    {
+      "name": "tree-2",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 107066,
+      "maximum_abs_line_coefficients": [
+        4145,
+        31,
+        107066
+      ],
+      "upper_bound_rational_sort_product": 1705923263080,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 39648,
+      "edge_side_probes": 434040,
+      "full_hexagon_scans": 184,
+      "distinct_hexagons_used": 183
+    },
+    {
+      "name": "tree-3",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 328615,
+      "maximum_abs_line_coefficients": [
+        21199,
+        31,
+        328615
+      ],
+      "upper_bound_rational_sort_product": 26778493275940,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 22548,
+      "edge_side_probes": 434094,
+      "full_hexagon_scans": 194,
+      "distinct_hexagons_used": 188
+    },
+    {
+      "name": "tree-4",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 24586006,
+      "maximum_abs_line_coefficients": [
+        793097,
+        31,
+        24586006
+      ],
+      "upper_bound_rational_sort_product": 74954492736637208,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 17148,
+      "edge_side_probes": 434012,
+      "full_hexagon_scans": 295,
+      "distinct_hexagons_used": 233
+    },
+    {
+      "name": "tree-5",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 3675774,
+      "maximum_abs_line_coefficients": [
+        142288,
+        31,
+        3675774
+      ],
+      "upper_bound_rational_sort_product": 2010483232825728,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 29848,
+      "edge_side_probes": 433976,
+      "full_hexagon_scans": 157,
+      "distinct_hexagons_used": 156
+    },
+    {
+      "name": "tree-6",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 71933,
+      "maximum_abs_line_coefficients": [
+        2333,
+        31,
+        71933
+      ],
+      "upper_bound_rational_sort_product": 645098884516,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 22548,
+      "edge_side_probes": 433302,
+      "full_hexagon_scans": 345,
+      "distinct_hexagons_used": 276
+    },
+    {
+      "name": "tree-7",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 18228,
+      "maximum_abs_line_coefficients": [
+        1124,
+        31,
+        17747
+      ],
+      "upper_bound_rational_sort_product": 76678682032,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 39648,
+      "edge_side_probes": 433784,
+      "full_hexagon_scans": 215,
+      "distinct_hexagons_used": 204
+    },
+    {
+      "name": "tree-8",
+      "minimum_abs_source_determinant": 1,
+      "maximum_abs_source_determinant": 3717145,
+      "maximum_abs_line_coefficients": [
+        119908,
+        31,
+        3717145
+      ],
+      "upper_bound_rational_sort_product": 1713330084705040,
+      "status": "all_insertions_excluded",
+      "convex_hexagons": 29848,
+      "edge_side_probes": 433756,
+      "full_hexagon_scans": 468,
+      "distinct_hexagons_used": 354
+    }
+  ]
+}

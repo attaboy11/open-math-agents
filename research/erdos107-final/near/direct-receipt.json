@@ -1,0 +1,19 @@
+{
+  "general_position": true,
+  "triples": 5456,
+  "subsets": 4272048,
+  "heptagons": 1,
+  "labels": [
+    [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      32
+    ]
+  ],
+  "input_sha256": "69171c49412c24ed1859110ff0afd98ecbf51bf624f1f21ce0a413bdc625b9f3",
+  "cpp_sha256": "88f1fa7a1380ac067c30ab301f20f3d467b6be6439066f93818e416b9b6682b4"
+}

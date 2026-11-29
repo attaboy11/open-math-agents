@@ -1,0 +1,211 @@
+{
+  "seeds_sha256": "5e92d5b469d51f86f0dcf44c2166ced0b61be3537ddd2d85596067a289ce2f2d",
+  "four_five_six_seven_counts_after_deletion": {
+    "original": [
+      [
+        -1,
+        24610,
+        46720,
+        30100,
+        1
+      ],
+      [
+        0,
+        22420,
+        43884,
+        29848,
+        0
+      ],
+      [
+        2,
+        21395,
+        37884,
+        22548,
+        0
+      ],
+      [
+        3,
+        21395,
+        37884,
+        22548,
+        0
+      ],
+      [
+        4,
+        21395,
+        37884,
+        22548,
+        0
+      ],
+      [
+        5,
+        21395,
+        37884,
+        22548,
+        0
+      ],
+      [
+        6,
+        21395,
+        37884,
+        22548,
+        0
+      ],
+      [
+        7,
+        21395,
+        37884,
+        22548,
+        0
+      ]
+    ],
+    "alternate": [
+      [
+        -1,
+        26660,
+        60720,
+        51660,
+        1
+      ],
+      [
+        0,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        1,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        2,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        3,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        4,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        5,
+        23220,
+        49884,
+        39648,
+        0
+      ],
+      [
+        6,
+        23220,
+        49884,
+        39648,
+        0
+      ]
+    ]
+  },
+  "seeds": [
+    {
+      "name": "walk-1",
+      "convex_counts_4_to_7": [
+        20048,
+        26540,
+        10964,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107901 hex 10964 tested 435452 infeasible 0 witness_hex 107 scans 107 uncovered 0"
+    },
+    {
+      "name": "walk-2",
+      "convex_counts_4_to_7": [
+        20455,
+        33659,
+        18295,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107910 hex 18295 tested 435480 infeasible 0 witness_hex 123 scans 123 uncovered 0"
+    },
+    {
+      "name": "walk-3",
+      "convex_counts_4_to_7": [
+        20478,
+        30090,
+        14143,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107912 hex 14143 tested 435488 infeasible 0 witness_hex 91 scans 91 uncovered 0"
+    },
+    {
+      "name": "walk-4",
+      "convex_counts_4_to_7": [
+        17832,
+        26571,
+        14192,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107910 hex 14192 tested 435480 infeasible 0 witness_hex 128 scans 128 uncovered 0"
+    },
+    {
+      "name": "walk-5",
+      "convex_counts_4_to_7": [
+        20013,
+        29569,
+        12853,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107907 hex 12853 tested 435468 infeasible 0 witness_hex 109 scans 109 uncovered 0"
+    },
+    {
+      "name": "walk-6",
+      "convex_counts_4_to_7": [
+        21237,
+        36503,
+        20768,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107910 hex 20768 tested 435480 infeasible 0 witness_hex 143 scans 143 uncovered 0"
+    },
+    {
+      "name": "walk-7",
+      "convex_counts_4_to_7": [
+        19943,
+        26019,
+        10528,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107910 hex 10528 tested 435480 infeasible 0 witness_hex 123 scans 123 uncovered 0"
+    },
+    {
+      "name": "walk-8",
+      "convex_counts_4_to_7": [
+        21778,
+        40850,
+        27220,
+        0
+      ],
+      "old_matches": [],
+      "sectors": "-1 0 vertices 107894 hex 27220 tested 435440 infeasible 0 witness_hex 145 scans 145 uncovered 0"
+    }
+  ]
+}

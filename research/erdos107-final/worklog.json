@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "target": "Erdos107.erdos_107",
+  "desk_role": "checker",
+  "unique_assigned_targets_in_run": 1,
+  "unresolved": 1,
+  "upstream_submissions": 0,
+  "accepted_proof_or_disproof_merges": 0,
+  "credited_solves_per_assigned_target": 0,
+  "measured_worker_seconds": 830.999,
+  "measured_worker_hours": 0.230833,
+  "intervals": [
+    {
+      "id": 94,
+      "worker": "xor",
+      "start_utc": "2026-11-29T22:17:47.059000+00:00",
+      "end_utc": "2026-11-29T22:21:16.403000+00:00",
+      "seconds": 209.344
+    },
+    {
+      "id": 95,
+      "worker": "root-last107",
+      "start_utc": "2026-11-29T22:18:39.235000+00:00",
+      "end_utc": "2026-11-29T22:25:35.057000+00:00",
+      "seconds": 415.822
+    },
+    {
+      "id": 96,
+      "worker": "mix-last-insertion-107",
+      "start_utc": "2026-11-29T22:21:06.643000+00:00",
+      "end_utc": "2026-11-29T22:24:32.476000+00:00",
+      "seconds": 205.833
+    }
+  ],
+  "credited_per_measured_worker_hour": 0,
+  "desk_notes": [
+    517268,
+    517860
+  ],
+  "desk_release_confirmed": true,
+  "scope": "Completed measured intervals only. The same target was also assigned in the previous run. Deduplicate when comparing across runs."
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "walk-7",
+    "minimum": 1,
+    "point": [
+      10217078784,
+      -12378850516991,
+      850796544
+    ],
+    "probes": 434488,
+    "old_convex_sixes": 10528
+  },
+  {
+    "name": "walk-1",
+    "minimum": 1,
+    "point": [
+      1638158016,
+      687206804417,
+      169753408
+    ],
+    "probes": 434454,
+    "old_convex_sixes": 10964
+  },
+  {
+    "name": "walk-2",
+    "minimum": 1,
+    "point": [
+      438069632,
+      -2254034991103,
+      33711808
+    ],
+    "probes": 434488,
+    "old_convex_sixes": 18295
+  },
+  {
+    "name": "walk-3",
+    "minimum": 1,
+    "point": [
+      -93548921280,
+      -131735551237203647,
+      1675846080
+    ],
+    "probes": 434496,
+    "old_convex_sixes": 14143
+  },
+  {
+    "name": "walk-4",
+    "minimum": 1,
+    "point": [
+      -8161075200,
+      -23278968396083201,
+      783616000
+    ],
+    "probes": 434488,
+    "old_convex_sixes": 14192
+  },
+  {
+    "name": "walk-5",
+    "minimum": 1,
+    "point": [
+      18361433728,
+      -427508822031808575,
+      2229084864
+    ],
+    "probes": 434476,
+    "old_convex_sixes": 12853
+  },
+  {
+    "name": "walk-6",
+    "minimum": 1,
+    "point": [
+      3272896,
+      1980068033,
+      3273152
+    ],
+    "probes": 434488,
+    "old_convex_sixes": 20768
+  },
+  {
+    "name": "walk-8",
+    "minimum": 1,
+    "point": [
+      233190912,
+      27886894308097,
+      12615744
+    ],
+    "probes": 434430,
+    "old_convex_sixes": 27220
+  },
+  {
+    "name": "tree-1",
+    "minimum": 1,
+    "point": [
+      -118272,
+      -433663,
+      192
+    ],
+    "probes": 431148,
+    "old_convex_sixes": 39648
+  },
+  {
+    "name": "tree-2",
+    "minimum": 1,
+    "point": [
+      -550336,
+      60536959,
+      128
+    ],
+    "probes": 434040,
+    "old_convex_sixes": 39648
+  },
+  {
+    "name": "tree-3",
+    "minimum": 1,
+    "point": [
+      29237568,
+      1,
+      943104
+    ],
+    "probes": 434094,
+    "old_convex_sixes": 22548
+  },
+  {
+    "name": "tree-4",
+    "minimum": 1,
+    "point": [
+      6400,
+      -348991999,
+      4023737600
+    ],
+    "probes": 434012,
+    "old_convex_sixes": 17148
+  },
+  {
+    "name": "tree-5",
+    "minimum": 1,
+    "point": [
+      1600,
+      8143681,
+      13737280
+    ],
+    "probes": 433976,
+    "old_convex_sixes": 29848
+  },
+  {
+    "name": "tree-6",
+    "minimum": 1,
+    "point": [
+      -1529472,
+      -29059967,
+      64
+    ],
+    "probes": 433302,
+    "old_convex_sixes": 22548
+  },
+  {
+    "name": "tree-7",
+    "minimum": 1,
+    "point": [
+      220352,
+      -5288447,
+      2560
+    ],
+    "probes": 433784,
+    "old_convex_sixes": 39648
+  },
+  {
+    "name": "tree-8",
+    "minimum": 1,
+    "point": [
+      -5799168,
+      -23161876991,
+      64
+    ],
+    "probes": 433756,
+    "old_convex_sixes": 29848
+  }
+]
