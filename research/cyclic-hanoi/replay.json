@@ -1,0 +1,23 @@
+{
+  "date_utc": "2026-11-29",
+  "lean": "4.33.1",
+  "source_sha256": {
+    "One": "10238beb0ae1cab2e3b90a25cd1dcd7bfbe9bed5c9fc155a0cc3c26f104ac551",
+    "NativeGate": "c8697b1c835e0478c6dac9b124889976edde26ce5e30429d3af9555c57f8de17",
+    "Split": "ef3d8eda717152ec708be87d168a6c0b21e9a06c7a481e7f5d37ad99d3eec9e5",
+    "Reflection": "1ae82685de333fec6a044a67c23a854ea7814aba28221552394443f51c292bf5",
+    "Series": "7f06299180d6e5f9d0abeb5f3d0a8a80cc93c54868ba9776dae97b8b0a8d8e40"
+  },
+  "lean_output": {
+    "One": "",
+    "NativeGate": "",
+    "Split": "'HanoiGate.adjacent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Reflection": "'HanoiGate.adjacent_corner' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Series": "'CyclicHanoi.series_iff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "independent_certificate_verifier": [
+    "n=5: 1024 states, 1984 directed edges, distances [57, 66, 75]",
+    "n=6: 4096 states, 8064 directed edges, distances [98, 120, 134]",
+    "n=7: 16384 states, 32512 directed edges, distances [179, 210, 233]"
+  ]
+}
