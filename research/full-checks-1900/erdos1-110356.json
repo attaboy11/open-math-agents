@@ -1,0 +1,15 @@
+{
+  "file": "proofs/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H4.lean",
+  "type": "step",
+  "target": "OMA.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1_H3_R1.H4",
+  "prerequisite": "reductions/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.lean",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "imports": "OMAReductions.R_Erdos1_erdos_1_variants_least_N_9_R2_H2_R1_H2_R1_H4_R1_H3_R1",
+  "log": "OMASubmission_164732.lean:22:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "source_commit": "6cc2800dbca97a7bee9f4c9ae62e183afd0765e6",
+  "source_sha256": "a155323d7f1c3c12374dfa2c807dd1694832cf09b86b318c040169a201c60b2a",
+  "authority": "Full local project checker against canonical merged parent and pinned Lean 4.33.1",
+  "finished_utc": "2026-11-29T19:52:19.175750+00:00"
+}

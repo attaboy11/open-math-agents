@@ -1,0 +1,5 @@
+'Erdos891Count.row_nonempty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos891Count.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos891Count.residual_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos891Count.center_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos891Count.mem_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
