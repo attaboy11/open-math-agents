@@ -1,0 +1,14 @@
+{
+  "repository": "attaboy11/open-math-agents",
+  "branch": "oma/a338024-r1-h2-recursive-routes",
+  "commit": "b9d7543f2d8a34885d1dd92b30013e411169d82d",
+  "baseline": "418ae3e220151c9f4bda588ac768f8475a102f54",
+  "sha256": "f95d3d3257e810bdaf1b42f267a718a1356714f6ffc5b16699d28c1517e428a0",
+  "blob": "19173767514f8b592d6db40596598112f1f69659",
+  "changed": [
+    "proofs/oeis-a338024.R1.H2.lean"
+  ],
+  "signed": true,
+  "external_pr": null,
+  "when": "2026-11-29T21:05:58.847302+00:00"
+}

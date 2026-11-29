@@ -1,0 +1,7 @@
+# Finite tests for minimizing crossing configurations
+
+Use n for the number of smaller disks, so that a gate with two forward-path lengths L and R costs L+1+R for an n+1 disk transfer. Record all 2^n gates on pegs 2 and 3. A word lists disks from smallest to largest.
+
+Train fixed ultimately periodic words only on n=5 through 9. Enumerate prefixes of length 0 through 3 and nonempty periods of length at most 6. Try reading the word from either end, quotient by swapping pegs 2 and 3, and retain only models that minimize at every training length. Break ties by the shortest total description, shortest prefix and lexical order. Test the selected model and the full surviving set on n=10 through 13. Sizes 10–12 have known published adjacent distances and a previously observed sample gate each. The full minimizing sets at those sizes and the gates at n=13 were not used to specify the test. Absence of a model only excludes this bounded family and training interval.
+
+In a separate rolling test, extend each minimum gate at length n−1 or n−2 with all one- or two-digit strings on the small end or the large end, and also try adding one disk at each end. Compare the best score within each candidate set with the global minimum. Report all counts and any failures. Finally record how many distinct low prefixes and high suffixes occur among the minimizers and their distance gaps to the next-best score. These final summaries are descriptive.

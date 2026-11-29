@@ -1,0 +1,53 @@
+[
+  {
+    "disks": 22,
+    "base_disks": 19,
+    "tower_distances": [
+      508338,
+      598916,
+      662610
+    ],
+    "component_seconds": [
+      7.89984,
+      10.1685,
+      5.6397
+    ],
+    "gate_word_count": 4194304,
+    "gate_vector_sha256": "e67ed592ff8b3c113fe44a0ab80c4f0f2b0ac8865aa38ef41274de5d140dba0a"
+  },
+  {
+    "disks": 23,
+    "base_disks": 19,
+    "tower_distances": [
+      861971,
+      1015542,
+      1123545
+    ],
+    "component_seconds": [
+      6.43343,
+      13.238,
+      16.6722
+    ],
+    "gate_word_count": 8388608,
+    "gate_vector_sha256": "626d653812ce505b0a188575eaca580eb55c1acd1154091b6ba67068990bb9c9"
+  },
+  {
+    "disks": 24,
+    "base_disks": 20,
+    "tower_distances": [
+      1461580,
+      1721976,
+      1905112
+    ],
+    "component_seconds": [
+      10.7208,
+      22.2803,
+      27.6104
+    ],
+    "gate_word_count": 16777216,
+    "gate_vector_sha256": "2dbe58783b3cf61a02664c5802f94cf9994d555949bb86d5630755250c680385",
+    "returncode": 0,
+    "elapsed_seconds": 61.721,
+    "peak_kib": 832768
+  }
+]

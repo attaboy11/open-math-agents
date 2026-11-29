@@ -1,0 +1,4 @@
+'HanoiLowerTarget.lower_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanoiLowerTarget.relative_from_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanoiLowerTarget.near_optimal_from_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanoiLowerTarget.near_optimal_from_twenty_one' depends on axioms: [propext, Classical.choice, Quot.sound]

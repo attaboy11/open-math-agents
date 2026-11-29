@@ -1,0 +1,22 @@
+{
+  "bytes": 112851,
+  "sha256": "d07cfa88b3d3f64e550abb3d9df702438967432f75dcc85b48d200b6c5c77f74",
+  "sources": {
+    "policy.json": "b20d7692b699a289362f9479594f0dc7bb29446715146e5fedf1268ba2569703",
+    "base_paths.json": "fc1bc967098abe0d04a8ba6ac20c7eacf529c2f18a0989b8cf9f229093684403"
+  },
+  "exhaustive_checked_transitions": 18013,
+  "huge_sizes": [
+    15,
+    30,
+    64,
+    100,
+    257,
+    500,
+    999,
+    1000
+  ],
+  "large_boundary_states": 16,
+  "additional_large_transitions": 80,
+  "browser": "offline Chromium desktop/mobile, source bytes loaded via setContent"
+}

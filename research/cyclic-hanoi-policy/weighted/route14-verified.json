@@ -1,0 +1,23 @@
+{
+  "theorem": "WeightedHanoi.adjacent_upper",
+  "scope": "All k, a(k + 13) \u2264 2645 \u00b7 a(k) + 4973.",
+  "lean": "4.33.1",
+  "source_sha256": "18ef2d86a629199484bf49c7b18daed9be7a37a0294b2eca1a8a70bef26b260c",
+  "source_bytes": 58561,
+  "imports": [
+    "Route"
+  ],
+  "dependencies": {
+    "Route.lean": "44b65448abceb245463230350cdd9e4077a7bce6b434b4ede6a89103a9bb98a0",
+    "Substitution.lean": "96f651ba90c87122acc317823f4a5387444c706843870013d7c2eaedf23114b5"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "wall_seconds": 56.941,
+  "peak_rss_KiB": 12023960,
+  "log": "'WeightedHanoi.adjacent_upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "type": "local kernel check"
+}

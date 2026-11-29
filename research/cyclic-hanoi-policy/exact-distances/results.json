@@ -1,0 +1,52 @@
+[
+  {
+    "disks": 20,
+    "adjacent": 176808,
+    "opposite": 208304,
+    "three_steps": 230460,
+    "gate_words": 524288,
+    "gate_distance_sum": 54189378396,
+    "adjacent_minimizers": 40,
+    "gate_vector_sha256": "27bab7d22b3046ad38dcf7983e29b83c6fc793afcd60fb5dc641a015d0fc7c2c"
+  },
+  {
+    "disks": 21,
+    "adjacent": 299797,
+    "opposite": 353210,
+    "three_steps": 390775,
+    "gate_words": 1048576,
+    "gate_distance_sum": 183772457796,
+    "adjacent_minimizers": 40,
+    "gate_vector_sha256": "7c858e6304da1ce74a960fe71c9d3f2a6ac69db1fb1ce4a9f5c1d4ac1313384c"
+  },
+  {
+    "disks": 22,
+    "adjacent": 508338,
+    "opposite": 598916,
+    "three_steps": 662610,
+    "gate_words": 2097152,
+    "gate_distance_sum": 623217872628,
+    "adjacent_minimizers": 40,
+    "gate_vector_sha256": "6500cd87fa1e5726ad76aaf5d568d5e214e3e9c26f90e20932336cc96c013e91"
+  },
+  {
+    "disks": 23,
+    "adjacent": 861971,
+    "opposite": 1015542,
+    "three_steps": 1123545,
+    "gate_words": 4194304,
+    "gate_distance_sum": 2113510339020,
+    "adjacent_minimizers": 40,
+    "gate_vector_sha256": "e67ed592ff8b3c113fe44a0ab80c4f0f2b0ac8865aa38ef41274de5d140dba0a"
+  },
+  {
+    "disks": 24,
+    "adjacent": 1461580,
+    "opposite": 1721976,
+    "three_steps": 1905112,
+    "gate_words": 8388608,
+    "gate_distance_sum": 7167464987060,
+    "adjacent_minimizers": 40,
+    "gate_vector_sha256": "626d653812ce505b0a188575eaca580eb55c1acd1154091b6ba67068990bb9c9"
+  }
+]

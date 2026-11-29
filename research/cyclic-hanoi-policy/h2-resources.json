@@ -1,0 +1,24 @@
+{
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "parent_sha256": "124992c41b2acc1559c9786a302b766f7a3095a20209253eb50b57ba197fdd26",
+  "proof_sha256": "f95d3d3257e810bdaf1b42f267a718a1356714f6ffc5b16699d28c1517e428a0",
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "started": "2026-11-29T21:07:37.428666+00:00",
+  "finished": "2026-11-29T21:09:34.081912+00:00",
+  "flags": [
+    "-j1",
+    "-DElab.async=false"
+  ],
+  "allocator_options": {
+    "MIMALLOC_PURGE_DELAY": "0",
+    "MIMALLOC_PURGE_DECOMMITS": "1",
+    "MALLOC_ARENA_MAX": "1"
+  },
+  "sampled_peak_rss_kib": 7366396,
+  "max_rss_kib": 7378336,
+  "exit_code": 0,
+  "attempt": "/workspace/scratch/hanoi-policy/candidate/runs/f95d3d3257e810bdaf1b42f267a718a1356714f6ffc5b16699d28c1517e428a0/attempt-3",
+  "scope": "Full local kernel check against this exact proposed parent"
+}

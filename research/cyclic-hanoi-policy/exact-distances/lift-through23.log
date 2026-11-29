@@ -1,0 +1,5 @@
+m=19 sum=54189378396 A1=176808 A2=208304 A3=230460 adjacent_minimizers=40 base_actions=2 seconds=0.0575222
+m=20 sum=183772457796 A1=299797 A2=353210 A3=390775 adjacent_minimizers=40 base_actions=18 seconds=0.507632
+m=21 sum=623217872628 A1=508338 A2=598916 A3=662610 adjacent_minimizers=40 base_actions=159 seconds=2.60319
+m=22 sum=2113510339020 A1=861971 A2=1015542 A3=1123545 adjacent_minimizers=40 base_actions=1379 seconds=17.3303
+m=23 sum=7167464987060 A1=1461580 A2=1721976 A3=1905112 adjacent_minimizers=40 base_actions=11936 seconds=109.585

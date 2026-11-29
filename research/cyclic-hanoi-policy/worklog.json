@@ -1,0 +1,126 @@
+{
+  "target_ids": [
+    "oeis-a338024",
+    "Arxiv.1601.03081.crystals_components_unique.R3.H2"
+  ],
+  "new_upstream_submissions": 0,
+  "upstream_credited_proofs": 0,
+  "prospective_child_on_fork": "oeis-a338024.R1.H2",
+  "closed_tracker_intervals": [
+    {
+      "id": 68,
+      "worker": "xor",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T20:47:50.802+00:00",
+      "stop": "2026-11-29T21:16:23.366+00:00",
+      "seconds": "1712.564"
+    },
+    {
+      "id": 69,
+      "worker": "witness-mining",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T20:48:00.873+00:00",
+      "stop": "2026-11-29T20:51:51.566+00:00",
+      "seconds": "230.693"
+    },
+    {
+      "id": 70,
+      "worker": "root-hanoi",
+      "target": "oeis-a338024:template-lift",
+      "start": "2026-11-29T20:48:51.541+00:00",
+      "stop": "2026-11-29T21:16:05.619+00:00",
+      "seconds": "1634.078"
+    },
+    {
+      "id": 71,
+      "worker": "witness-recursive",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T20:53:02.613+00:00",
+      "stop": "2026-11-29T20:56:58.270+00:00",
+      "seconds": "235.657"
+    },
+    {
+      "id": 72,
+      "worker": "prior-hanoi-policy",
+      "target": "oeis-a338024.R1.H2:policy",
+      "start": "2026-11-29T20:53:21.221+00:00",
+      "stop": "2026-11-29T21:01:31.856+00:00",
+      "seconds": "490.635"
+    },
+    {
+      "id": 73,
+      "worker": "mix-crystal-source",
+      "target": "Arxiv.1601.03081.crystals_components_unique.R3.H2",
+      "start": "2026-11-29T20:54:05.236+00:00",
+      "stop": "2026-11-29T20:54:29.853+00:00",
+      "seconds": "24.617"
+    },
+    {
+      "id": 74,
+      "worker": "coprime-krylov",
+      "target": "oeis-a338024.R1.H2:policy",
+      "start": "2026-11-29T20:55:05.245+00:00",
+      "stop": "2026-11-29T20:56:38.434+00:00",
+      "seconds": "93.189"
+    },
+    {
+      "id": 75,
+      "worker": "mix-hanoi-base",
+      "target": "oeis-a338024.R1.H2",
+      "start": "2026-11-29T20:55:23.067+00:00",
+      "stop": "2026-11-29T20:58:51.121+00:00",
+      "seconds": "208.054"
+    },
+    {
+      "id": 76,
+      "worker": "witness-lift",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T20:56:58.270+00:00",
+      "stop": "2026-11-29T21:00:49.106+00:00",
+      "seconds": "230.836"
+    },
+    {
+      "id": 77,
+      "worker": "mix-hanoi-closure",
+      "target": "oeis-a338024.R1.H2",
+      "start": "2026-11-29T20:59:52.523+00:00",
+      "stop": "2026-11-29T21:04:14.278+00:00",
+      "seconds": "261.755"
+    },
+    {
+      "id": 78,
+      "worker": "xor-cross",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T21:01:19.430+00:00",
+      "stop": "2026-11-29T21:07:33.518+00:00",
+      "seconds": "374.088"
+    },
+    {
+      "id": 79,
+      "worker": "xor-cross",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T21:07:43.421+00:00",
+      "stop": "2026-11-29T21:11:44.771+00:00",
+      "seconds": "241.350"
+    },
+    {
+      "id": 80,
+      "worker": "xor-cross",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T21:12:46.390+00:00",
+      "stop": "2026-11-29T21:13:31.233+00:00",
+      "seconds": "44.843"
+    },
+    {
+      "id": 81,
+      "worker": "xor-cross",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T21:14:01.620+00:00",
+      "stop": "2026-11-29T21:14:24.692+00:00",
+      "seconds": "23.072"
+    }
+  ],
+  "worker_seconds": "5805.431",
+  "worker_hours": "1.612620",
+  "unmetered": "Excluded untracked literature work, queue waiting and three independently timed setup intervals outside the tracker."
+}

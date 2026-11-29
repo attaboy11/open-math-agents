@@ -1,0 +1,22 @@
+{
+  "116545": {
+    "conclusion": "success",
+    "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46305446777/job/141479620095",
+    "steps": [
+      {
+        "conclusion": "success",
+        "name": "Fail unless accepted"
+      }
+    ]
+  },
+  "117962": {
+    "conclusion": "success",
+    "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46307783595/job/141487015110",
+    "steps": [
+      {
+        "conclusion": "success",
+        "name": "Fail unless accepted"
+      }
+    ]
+  }
+}
