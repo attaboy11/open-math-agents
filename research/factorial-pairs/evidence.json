@@ -1,0 +1,53 @@
+{
+  "target": 720,
+  "index_range_inclusive": [
+    0,
+    720
+  ],
+  "pairs": [
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "prior_exact_path_pull_requests": [
+    {
+      "number": 112497,
+      "author": "RiverMint78",
+      "opened_at": "2026-11-29T19:04:05Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/112497"
+    },
+    {
+      "number": 112552,
+      "author": "i-kacba",
+      "opened_at": "2026-11-29T19:04:59Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/112552"
+    },
+    {
+      "number": 112581,
+      "author": "80RED",
+      "opened_at": "2026-11-29T19:05:15Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/112581"
+    }
+  ]
+}

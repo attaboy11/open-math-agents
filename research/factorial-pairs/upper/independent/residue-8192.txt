@@ -1,0 +1,7 @@
+multiplicity 1: 8191 occupied residues
+multiplicity 2: 33541907 occupied residues
+multiplicity 4: 8302 occupied residues
+multiplicity 6: 6 occupied residues
+modulus 18446744073709551557
+ordered index pairs 67125249
+maximum residue multiplicity 6

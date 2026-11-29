@@ -1,0 +1,4 @@
+exact products through 1000!, 291,437 unordered index pairs
+290,391 represented integers
+ordered multiplicity histogram {1: 553, 2: 288798, 4: 1035, 6: 5}
+inputs with multiplicity at least six ['6!', '10!', '24!', '120!', '720!']

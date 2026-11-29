@@ -1,0 +1,8 @@
+{
+  "bound_inclusive": 8192,
+  "modulus": 2305843009213693951,
+  "unordered_pairs": 33566721,
+  "ordered_pairs": 67125249,
+  "max_residue_multiplicity": 6,
+  "occupied_residues_by_multiplicity": {"1": 8191, "2": 33541907, "4": 8302, "6": 6}
+}

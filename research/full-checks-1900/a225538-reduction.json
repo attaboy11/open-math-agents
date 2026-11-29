@@ -1,0 +1,15 @@
+{
+  "file": "reductions/oeis-a225538.R1.lean",
+  "type": "reduction",
+  "target": "type_of% @OMA.S_oeis_a225538.main",
+  "imports": "OMAStatements.S_oeis_a225538",
+  "prerequisite": "statements/oeis-a225538.lean",
+  "theorem": "OMA.R_oeis_a225538_R1.main",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "log": "'OMA.R_oeis_a225538_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "origin": "Local registry checker, complete original import chain",
+  "source_commit": "19602e28dc9f30574f21c60b1ecf84f03fc830f0",
+  "source_sha256": "dbc5e72c1ffcf0be60e72c7d1874ece7e45abd847deaeab7a09b89aad9d43f21",
+  "finished_utc": "2026-11-29T19:24:52.884492+00:00"
+}

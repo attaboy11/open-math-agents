@@ -1,0 +1,6 @@
+'FactorialMultiplicity.checked_100' does not depend on any axioms
+'FactorialMultiplicity.bound_below_100_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m47.889s
+user	0m40.241s
+sys	0m6.642s

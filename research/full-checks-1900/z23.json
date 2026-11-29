@@ -1,0 +1,15 @@
+{
+  "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R1.H1.lean",
+  "type": "step",
+  "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R3_H2_R1_H2_R1_H2_R1.H1",
+  "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R3_H2_R1_H2_R1_H2_R1",
+  "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R1.lean",
+  "theorem": "OMA.solution",
+  "verdict": "rejected",
+  "reason": "does not compile",
+  "log": "OMASubmission_158496.lean:3451:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\nOMASubmission_158496.lean:3456:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\nOMASubmission_158496.lean:3461:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\nOMASubmission_158496.lean:3466:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\nOMASubmission_158496.lean:3471:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\nOMASubmission_158496.lean:3476:26: error: maximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+  "origin": "Local registry checker, complete original import chain",
+  "source_commit": "179743fc9838feb0000034d9f23549e98129bdee",
+  "source_sha256": "5842a98c92892c3b19cec1b545475dd18495e3a4104d611525d0c10520568469",
+  "finished_utc": "2026-11-29T19:22:57.341525+00:00"
+}

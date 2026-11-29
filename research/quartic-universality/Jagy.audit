@@ -1,0 +1,4 @@
+'Jagy.all_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jagy.exceptions_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jagy.universal_iff_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jagy.five_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]

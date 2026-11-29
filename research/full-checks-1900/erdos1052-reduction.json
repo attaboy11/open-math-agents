@@ -1,0 +1,30 @@
+{
+  "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.H1.R1.lean",
+  "type": "reduction",
+  "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H3_R1_H1_R3_H1_R1.H1",
+  "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H3_R1_H1_R3_H1_R1",
+  "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.lean",
+  "theorem": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H3_R1_H1_R3_H1_R1_H1_R1.main",
+  "verdict": "accepted",
+  "authority": "Local replay of the registry checker against the pinned parent module",
+  "lean": "v4.33.1",
+  "formal_conjectures_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_sha256": "5b02c97333454649f0392b9f3632f41b2069d73eaf64cee47c88b5afe866fa52",
+  "source_commit": "be0f49f016e06d2d94d2b06ee301c211f3a815e0",
+  "hypotheses": [
+    "∃ L : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n →\n    (∀ p, p.Prime ∧ p ≠ 2 ∧ p^2 ∣ n ↔ p=3) → 500 < n.factorization 3 →\n    let P := (n.primeFactors.erase 2).filter (fun p => p ∉ ({3}:Finset ℕ))\n    let T := P.filter (fun p => ∀ q ∈ P, ¬q ∣ p+1)\n    let e := n.factorization 3\n    let R := T.filter (fun p => ¬ (3 ≤ e.factorization 2 ∧ ordCompl[2] e ≤ ordProj[2] e ∧ p ∣ 3^e+1))\n    let a := n.factorization 2\n    let X := R.filter (fun p => ¬p ∣ 2^a+1 ∧ ¬(e.factorization 2 = 2 ∧ p ∣ 3^e+1))\n    (X.filter (fun p => p+1 = 2^(p+1).factorization 2 ∧\n      ((Odd e ∧ p ∣ 3^e+1) ∨ ∃ q ∈ P, p ∣ q+1))).card ≤ L",
+    "∃ L : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n →\n    (∀ p, p.Prime ∧ p ≠ 2 ∧ p^2 ∣ n ↔ p=3) → 500 < n.factorization 3 →\n    let P := (n.primeFactors.erase 2).filter (fun p => p ∉ ({3}:Finset ℕ))\n    let T := P.filter (fun p => ∀ q ∈ P, ¬q ∣ p+1)\n    let e := n.factorization 3\n    let R := T.filter (fun p => ¬ (3 ≤ e.factorization 2 ∧ ordCompl[2] e ≤ ordProj[2] e ∧ p ∣ 3^e+1))\n    let a := n.factorization 2\n    let X := R.filter (fun p => ¬p ∣ 2^a+1 ∧ ¬(e.factorization 2 = 2 ∧ p ∣ 3^e+1))\n    (X.filter (fun p => p%3 = 2 ∧\n      ((Even e ∧ p ∣ 3^e+1 ∧ p+1=2*3^(p+1).factorization 3 ∧\n        padicValNat 2 e = padicValNat 2 (3^((p+1).factorization 3)-1)) ∨\n       ∃ q ∈ P, ∃ k : ℕ, q+1=k*p ∧ 4 ≤ k ∧ (k%6=0 ∨ k%6=4)))).card ≤ L"
+  ],
+  "previous_revision": {
+    "commit": "bca2a9e02fc3eaa66fa45e308a40b1bec7d5538d",
+    "verdict": "rejected",
+    "reason": "Missing DecidablePred for the filter used in H2",
+    "hypotheses_identical": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "file": "proofs/oeis-a108068.R1.H1.lean",
+  "type": "step",
+  "target": "OMA.R_oeis_a108068_R1.H1",
+  "imports": "OMAReductions.R_oeis_a108068_R1",
+  "prerequisite": "reductions/oeis-a108068.R1.lean",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "authority": "Local replay of the registry checker against the pinned parent module",
+  "lean": "v4.33.1",
+  "formal_conjectures_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_sha256": "d8e6016f9582d3faed37a7750ea3f4ac9329d7e02435e4926e188be5726879b8"
+}
