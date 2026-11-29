@@ -980,14 +980,19 @@ theorem setupH {n z : ℕ} (h : Erdos1052.IsUnitaryPerfect n) (hz : z.Prime) (hz
 
 
 
+theorem required_facts : ∀ p ∈ requiredPrimes, p.Prime ∧ p ≠ 2 ∧ p ≠ 23 := by
+  intro p hp
+  simp only [requiredPrimes, List.mem_cons, List.not_mem_nil, or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> norm_num
+
 theorem step_proof : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R3_H2_R1_H2_R1_H2_R2.H1 := by
   intro n h hS he ha hm pins
   obtain ⟨P, m, K, K', C, state, divides, simple⟩ :=
-    setupH h (by norm_num : Nat.Prime 23) (by norm_num) hS he ha hm [23]
+    setupH h (by norm_num : Nat.Prime 23) (by decide) hS he ha hm [23]
       (by intro y hy; exact Or.inl (List.mem_singleton.mp hy))
   have present : ∀ p ∈ requiredPrimes, p ∈ P := by
     intro p hp
-    have facts := (by decide : ∀ p ∈ requiredPrimes, p.Prime ∧ p ≠ 2 ∧ p ≠ 23) p hp
+    have facts := required_facts p hp
     exact simple p facts.1 facts.2.1 facts.2.2 (pins p hp)
   by_contra missing
   exact chunk_sound C cut (cut_sound present (fun hp => missing (divides _ hp)))
