@@ -1,0 +1,16 @@
+0 0 vertices 107664 hex 29848 tested 870408 infeasible 281306 witness_hex 199 scans 199 uncovered 0
+0 6 vertices 107664 hex 22548 tested 870408 infeasible 395624 witness_hex 212 scans 212 uncovered 0
+1 1 vertices 107671 hex 29848 tested 870440 infeasible 294750 witness_hex 200 scans 200 uncovered 0
+1 4 vertices 107671 hex 22548 tested 870440 infeasible 395504 witness_hex 212 scans 212 uncovered 0
+2 0 vertices 107694 hex 22548 tested 870544 infeasible 327162 witness_hex 188 scans 188 uncovered 0
+2 3 vertices 107694 hex 22548 tested 870544 infeasible 420290 witness_hex 189 scans 189 uncovered 0
+3 0 vertices 107715 hex 22548 tested 870560 infeasible 327126 witness_hex 195 scans 195 uncovered 0
+3 3 vertices 107715 hex 22548 tested 870560 infeasible 423770 witness_hex 197 scans 197 uncovered 0
+4 0 vertices 107705 hex 22548 tested 870536 infeasible 326998 witness_hex 189 scans 189 uncovered 0
+4 3 vertices 107705 hex 22548 tested 870536 infeasible 423570 witness_hex 193 scans 193 uncovered 0
+5 0 vertices 107702 hex 22548 tested 870568 infeasible 326854 witness_hex 188 scans 188 uncovered 0
+5 3 vertices 107702 hex 22548 tested 870568 infeasible 423494 witness_hex 190 scans 190 uncovered 0
+6 0 vertices 107689 hex 22548 tested 870504 infeasible 326662 witness_hex 183 scans 183 uncovered 0
+6 3 vertices 107689 hex 22548 tested 870504 infeasible 423386 witness_hex 186 scans 186 uncovered 0
+7 0 vertices 107690 hex 22548 tested 870472 infeasible 326598 witness_hex 185 scans 185 uncovered 0
+7 3 vertices 107690 hex 22548 tested 870472 infeasible 423282 witness_hex 188 scans 188 uncovered 0

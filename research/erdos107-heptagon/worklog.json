@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "assigned_target": "Erdos107.erdos_107",
+  "assigned_target_closed_intervals": [
+    {
+      "id": 88,
+      "worker": "mix-translation-107",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T21:44:57.757000+00:00",
+      "end_utc": "2026-11-29T21:47:59.447000+00:00",
+      "seconds": 181.69
+    },
+    {
+      "id": 89,
+      "worker": "xor",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T21:45:07.981000+00:00",
+      "end_utc": "2026-11-29T21:53:40.949000+00:00",
+      "seconds": 512.968
+    },
+    {
+      "id": 90,
+      "worker": "root-prize107",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T21:45:08.923000+00:00",
+      "end_utc": "2026-11-29T22:10:16.489000+00:00",
+      "seconds": 1507.566
+    },
+    {
+      "id": 91,
+      "worker": "mix-scaling-107",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T21:47:59.945000+00:00",
+      "end_utc": "2026-11-29T21:57:14.928000+00:00",
+      "seconds": 554.983
+    },
+    {
+      "id": 92,
+      "worker": "layers-107",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T21:48:59.706000+00:00",
+      "end_utc": "2026-11-29T22:01:10.425000+00:00",
+      "seconds": 730.719
+    },
+    {
+      "id": 93,
+      "worker": "xor",
+      "target": "Erdos107.erdos_107",
+      "start_utc": "2026-11-29T22:07:21.911000+00:00",
+      "end_utc": "2026-11-29T22:09:35.423000+00:00",
+      "seconds": 133.512
+    }
+  ],
+  "directed_seconds": 3621.438,
+  "directed_hours": 1.005955,
+  "separate_preselection_interval": {
+    "id": 87,
+    "worker": "xor",
+    "target": "Erdos64.erdos_64",
+    "start_utc": "2026-11-29T21:42:25.588000+00:00",
+    "end_utc": "2026-11-29T21:45:07.944000+00:00",
+    "seconds": 162.356
+  },
+  "total_measured_seconds_including_preselection": 3783.794,
+  "distinct_assigned_targets": 1,
+  "unresolved": 1,
+  "new_upstream_submissions": 0,
+  "credited_proof_or_disproof_merges": 0,
+  "credited_per_assigned_target": 0,
+  "credited_per_measured_worker_hour": 0,
+  "team_notes": [
+    510395,
+    512192,
+    513330,
+    513332,
+    513333,
+    514677,
+    515412
+  ],
+  "desk_release_acknowledged": true,
+  "scope": "Completed directed intervals only. Unmeasured supporting work and waits excluded. Preselection is not a second assignment."
+}

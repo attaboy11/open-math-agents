@@ -1,0 +1,13 @@
+{
+  "solver": "minisat22",
+  "sat": false,
+  "uncovered_height_indices": null,
+  "number_of_height_choices": "73786976294838206464",
+  "boxes": 74481,
+  "convex_heptagon_boxes": 74442,
+  "collinearity_boxes": 39,
+  "determinant_extrema_checked": 2605548,
+  "membership_variables": 131,
+  "binary_variables": 66,
+  "source_sha256": "c470fa53898e96ed5ca92adc2f29a15bdfd85e00ae78bf0a3a8ca3b059c82e25"
+}

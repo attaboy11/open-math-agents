@@ -1,0 +1,11 @@
+{
+  "file": "F-positive.json",
+  "input_sha256": "ee1b614a435e416cf5f73642fa8b730ef62121339e5122cfd08a50257f35f648",
+  "signed_scale": 1,
+  "witnesses": 675,
+  "explicit_genericity_guards": 0,
+  "solver": "5.4.1",
+  "replay": "unsat",
+  "core_heptagons": 105,
+  "core_boundary_guards": 0
+}

@@ -1,0 +1,36 @@
+charts 529 deletion charts 16401 clean 16
+0 0 hull 5 hex 29848 flagged_sectors 866776 impossible 279188 cache 587288 exact_hex_scan 300 uncovered 0
+0 6 hull 4 hex 22548 flagged_sectors 866776 impossible 393749 cache 472755 exact_hex_scan 272 uncovered 0
+1 1 hull 5 hex 29848 flagged_sectors 866828 impossible 292706 cache 573889 exact_hex_scan 233 uncovered 0
+1 4 hull 4 hex 22548 flagged_sectors 866828 impossible 393575 cache 473027 exact_hex_scan 226 uncovered 0
+2 0 hull 3 hex 22548 flagged_sectors 867032 impossible 324986 cache 541856 exact_hex_scan 190 uncovered 0
+2 3 hull 3 hex 22548 flagged_sectors 867032 impossible 418632 cache 448196 exact_hex_scan 204 uncovered 0
+3 0 hull 3 hex 22548 flagged_sectors 867176 impossible 324980 cache 541983 exact_hex_scan 213 uncovered 0
+3 3 hull 3 hex 22548 flagged_sectors 867176 impossible 422170 cache 444781 exact_hex_scan 225 uncovered 0
+4 0 hull 3 hex 22548 flagged_sectors 867108 impossible 324840 cache 542025 exact_hex_scan 243 uncovered 0
+4 3 hull 3 hex 22548 flagged_sectors 867108 impossible 421948 cache 444929 exact_hex_scan 231 uncovered 0
+5 0 hull 3 hex 22548 flagged_sectors 867096 impossible 324684 cache 542206 exact_hex_scan 206 uncovered 0
+5 3 hull 3 hex 22548 flagged_sectors 867096 impossible 421856 cache 445040 exact_hex_scan 200 uncovered 0
+6 0 hull 3 hex 22548 flagged_sectors 866976 impossible 324486 cache 542247 exact_hex_scan 243 uncovered 0
+6 3 hull 3 hex 22548 flagged_sectors 866976 impossible 421720 cache 445025 exact_hex_scan 231 uncovered 0
+7 0 hull 3 hex 22548 flagged_sectors 867004 impossible 324428 cache 542332 exact_hex_scan 244 uncovered 0
+7 3 hull 3 hex 22548 flagged_sectors 867004 impossible 421646 cache 445122 exact_hex_scan 236 uncovered 0
+Totals {'flagged_sectors': 13871992, 'impossible': 5835594, 'cache': 8032701, 'exact_hex_scan': 3697, 'uncovered': 0}
+0 8 cells 97 pairs 4753 lines 932 eligible_line_patterns 472893 unresolved 0
+0 9 cells 62 pairs 1953 lines 932 eligible_line_patterns 217535 unresolved 0
+0 10 cells 56 pairs 1596 lines 932 eligible_line_patterns 181572 unresolved 0
+0 11 cells 18 pairs 171 lines 932 eligible_line_patterns 28550 unresolved 0
+0 12 cells 18 pairs 171 lines 932 eligible_line_patterns 28550 unresolved 0
+0 13 cells 23 pairs 276 lines 932 eligible_line_patterns 44841 unresolved 0
+0 21 cells 38 pairs 741 lines 932 eligible_line_patterns 78449 unresolved 0
+0 22 cells 32 pairs 528 lines 932 eligible_line_patterns 58694 unresolved 0
+0 23 cells 40 pairs 820 lines 932 eligible_line_patterns 83923 unresolved 0
+0 25 cells 98 pairs 4851 lines 932 eligible_line_patterns 339619 unresolved 0
+0 26 cells 90 pairs 4095 lines 932 eligible_line_patterns 305656 unresolved 0
+0 27 cells 95 pairs 4560 lines 932 eligible_line_patterns 330436 unresolved 0
+2 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0
+3 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0
+4 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0
+5 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0
+6 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0
+7 11 cells 20 pairs 210 lines 932 eligible_line_patterns 34472 unresolved 0

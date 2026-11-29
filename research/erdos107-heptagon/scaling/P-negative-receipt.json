@@ -1,0 +1,11 @@
+{
+  "file": "P-negative.json",
+  "input_sha256": "508ff489cf220051b00c54a40b7879784e8df0ae6097f733dfa4bcf31ebf2f7a",
+  "signed_scale": -1,
+  "witnesses": 340,
+  "explicit_genericity_guards": 0,
+  "solver": "5.4.1",
+  "replay": "unsat",
+  "core_heptagons": 95,
+  "core_boundary_guards": 0
+}

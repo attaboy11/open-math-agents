@@ -1,0 +1,305 @@
+{
+  "seed_sha256": "c38b25925508d4042b27bd458692db0ce8e43994281229a98ee14424bce9d93d",
+  "original_source_sha256": {
+    "atlas.cpp": "14a969ede16dac39c999b00624c1749153312084a7c7833dbccf840619898d94",
+    "sectors.cpp": "2b292dfafc04e2a60b9d118a66ab44775d33c034f6ae8c5778b6456605fab5e7"
+  },
+  "arithmetic": {
+    "max_abs_line_coordinate": 79027488,
+    "max_abs_unnormalized_vertex_coordinate": 195166995612192,
+    "conservative_tangent_test_bound": 7313309985847559305124936613888
+  },
+  "sanitizer": "undefined; abort on first report",
+  "atlas": "full charts 529, deletion charts 16401, clean 26",
+  "backgrounds": [
+    {
+      "deleted": 0,
+      "chart_mask": 0,
+      "vertices": 107910,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 281428,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 0,
+      "chart_mask": 4294967292,
+      "vertices": 107910,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 405964,
+      "witness_hex": 120,
+      "scans": 120,
+      "uncovered": 0
+    },
+    {
+      "deleted": 1,
+      "chart_mask": 0,
+      "vertices": 107910,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 286324,
+      "witness_hex": 123,
+      "scans": 123,
+      "uncovered": 0
+    },
+    {
+      "deleted": 1,
+      "chart_mask": 4294967292,
+      "vertices": 107910,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 398992,
+      "witness_hex": 113,
+      "scans": 113,
+      "uncovered": 0
+    },
+    {
+      "deleted": 2,
+      "chart_mask": 0,
+      "vertices": 107912,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 286700,
+      "witness_hex": 126,
+      "scans": 126,
+      "uncovered": 0
+    },
+    {
+      "deleted": 2,
+      "chart_mask": 4294967290,
+      "vertices": 107912,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 402748,
+      "witness_hex": 115,
+      "scans": 115,
+      "uncovered": 0
+    },
+    {
+      "deleted": 3,
+      "chart_mask": 0,
+      "vertices": 107910,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 287208,
+      "witness_hex": 127,
+      "scans": 127,
+      "uncovered": 0
+    },
+    {
+      "deleted": 3,
+      "chart_mask": 4294967286,
+      "vertices": 107910,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 401880,
+      "witness_hex": 116,
+      "scans": 116,
+      "uncovered": 0
+    },
+    {
+      "deleted": 4,
+      "chart_mask": 0,
+      "vertices": 107912,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 287640,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 4,
+      "chart_mask": 4294967278,
+      "vertices": 107912,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 401340,
+      "witness_hex": 117,
+      "scans": 117,
+      "uncovered": 0
+    },
+    {
+      "deleted": 5,
+      "chart_mask": 0,
+      "vertices": 107912,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 287956,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 5,
+      "chart_mask": 4294967262,
+      "vertices": 107912,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 400972,
+      "witness_hex": 115,
+      "scans": 115,
+      "uncovered": 0
+    },
+    {
+      "deleted": 6,
+      "chart_mask": 0,
+      "vertices": 107908,
+      "hex": 39648,
+      "tested": 870976,
+      "infeasible": 286622,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 6,
+      "chart_mask": 4294967230,
+      "vertices": 107908,
+      "hex": 22548,
+      "tested": 870976,
+      "infeasible": 400856,
+      "witness_hex": 118,
+      "scans": 118,
+      "uncovered": 0
+    },
+    {
+      "deleted": 27,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 368134,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 27,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 397176,
+      "witness_hex": 139,
+      "scans": 139,
+      "uncovered": 0
+    },
+    {
+      "deleted": 28,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 368018,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 28,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 397176,
+      "witness_hex": 137,
+      "scans": 137,
+      "uncovered": 0
+    },
+    {
+      "deleted": 29,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 367954,
+      "witness_hex": 125,
+      "scans": 125,
+      "uncovered": 0
+    },
+    {
+      "deleted": 29,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 397184,
+      "witness_hex": 140,
+      "scans": 140,
+      "uncovered": 0
+    },
+    {
+      "deleted": 30,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 367990,
+      "witness_hex": 124,
+      "scans": 124,
+      "uncovered": 0
+    },
+    {
+      "deleted": 30,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 397184,
+      "witness_hex": 135,
+      "scans": 135,
+      "uncovered": 0
+    },
+    {
+      "deleted": 31,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 368058,
+      "witness_hex": 124,
+      "scans": 124,
+      "uncovered": 0
+    },
+    {
+      "deleted": 31,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 397192,
+      "witness_hex": 139,
+      "scans": 139,
+      "uncovered": 0
+    },
+    {
+      "deleted": 32,
+      "chart_mask": 1,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 355838,
+      "witness_hex": 126,
+      "scans": 126,
+      "uncovered": 0
+    },
+    {
+      "deleted": 32,
+      "chart_mask": 64,
+      "vertices": 107904,
+      "hex": 29848,
+      "tested": 870976,
+      "infeasible": 396696,
+      "witness_hex": 143,
+      "scans": 143,
+      "uncovered": 0
+    }
+  ],
+  "total_sector_probes": 22645376,
+  "total_infeasible": 9395230,
+  "total_uncovered": 0
+}

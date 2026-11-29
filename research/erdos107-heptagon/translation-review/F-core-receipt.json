@@ -1,0 +1,9 @@
+{
+  "sha256": "9f8be154ff124d1e8a4d3f573fa6fa21712ec23f10d4e1910a021786d7697ae2",
+  "points": 33,
+  "witnesses": 62,
+  "status": "covers_every_general_position_translation",
+  "used_prefix": 61,
+  "maximum_remaining_cells": 30,
+  "integer_bounding_box_halfwidth": "1441892372623"
+}

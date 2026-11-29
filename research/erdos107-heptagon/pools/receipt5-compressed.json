@@ -1,0 +1,13 @@
+{
+  "solver": "glucose4",
+  "sat": false,
+  "uncovered_height_indices": null,
+  "number_of_height_choices": "116415321826934814453125",
+  "boxes": 251044,
+  "convex_heptagon_boxes": 250958,
+  "collinearity_boxes": 86,
+  "determinant_extrema_checked": 8783702,
+  "membership_variables": 437,
+  "binary_variables": 99,
+  "source_sha256": "e374905baed933e318173cb09a4656dd9942c0e7c9624670a7546c0fb8f00e8b"
+}

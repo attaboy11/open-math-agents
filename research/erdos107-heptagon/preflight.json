@@ -1,0 +1,111 @@
+{
+  "time": "2026-11-29T21:44:41.847395+00:00",
+  "main_status": "404",
+  "latest": 121266,
+  "candidates": [
+    [
+      2003,
+      "Erdos107.erdos_107.R1.H1.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H1.lean"
+      ]
+    ],
+    [
+      90723,
+      "Erdos107.erdos_107.R1.H1.R1.H3.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H3.R1.lean"
+      ]
+    ],
+    [
+      113147,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean"
+      ]
+    ],
+    [
+      112612,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.lean"
+      ]
+    ],
+    [
+      112158,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2.lean"
+      ]
+    ],
+    [
+      111456,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      106479,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      115890,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H4.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H4.R1.lean"
+      ]
+    ],
+    [
+      115869,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H3.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H3.R1.lean"
+      ]
+    ],
+    [
+      115568,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.R1.lean"
+      ]
+    ],
+    [
+      115391,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.R1.lean"
+      ]
+    ]
+  ],
+  "exact": [],
+  "owner_prs": {
+    "106828": [
+      "open",
+      null
+    ],
+    "110356": [
+      "open",
+      null
+    ],
+    "111651": [
+      "open",
+      null
+    ],
+    "116508": [
+      "open",
+      null
+    ],
+    "116545": [
+      "open",
+      null
+    ],
+    "117962": [
+      "open",
+      null
+    ]
+  }
+}

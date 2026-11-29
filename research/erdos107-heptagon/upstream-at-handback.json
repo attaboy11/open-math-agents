@@ -1,0 +1,238 @@
+{
+  "utc": "2026-11-29T22:11:19.027016+00:00",
+  "root_path": "proofs/Erdos107.erdos_107.lean",
+  "root_contents_api": null,
+  "latest_pr": 121958,
+  "scanned_recent_prs": 100,
+  "candidates": [
+    [
+      2003,
+      "Erdos107.erdos_107.R1.H1.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H1.lean"
+      ]
+    ],
+    [
+      90723,
+      "Erdos107.erdos_107.R1.H1.R1.H3.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H3.R1.lean"
+      ]
+    ],
+    [
+      113147,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean"
+      ]
+    ],
+    [
+      112612,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H1.lean"
+      ]
+    ],
+    [
+      112158,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.H2.lean"
+      ]
+    ],
+    [
+      111456,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      106479,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      115890,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H4.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H4.R1.lean"
+      ]
+    ],
+    [
+      115869,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H3.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H3.R1.lean"
+      ]
+    ],
+    [
+      115568,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H2.R1.lean"
+      ]
+    ],
+    [
+      115391,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H1.R1.lean"
+      ]
+    ],
+    [
+      1239,
+      "Erdos107.erdos_107.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.lean"
+      ]
+    ],
+    [
+      3954,
+      "Erdos107.erdos_107.R1.H2",
+      [
+        "proofs/Erdos107.erdos_107.R1.H2.lean"
+      ]
+    ],
+    [
+      1363,
+      "Erdos107.erdos_107.R1.H2",
+      [
+        "proofs/Erdos107.erdos_107.R1.H2.lean"
+      ]
+    ],
+    [
+      1717,
+      "Erdos107.erdos_107.R1.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.lean"
+      ]
+    ],
+    [
+      2340,
+      "Erdos107.erdos_107.R1.H1.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H1.lean"
+      ]
+    ],
+    [
+      9100,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.lean"
+      ]
+    ],
+    [
+      43357,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      11357,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H1.lean"
+      ]
+    ],
+    [
+      35550,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.lean"
+      ]
+    ],
+    [
+      18586,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.lean"
+      ]
+    ],
+    [
+      89644,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H4.R1.lean"
+      ]
+    ],
+    [
+      82097,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean"
+      ]
+    ],
+    [
+      70484,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.lean"
+      ]
+    ],
+    [
+      61009,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1",
+      [
+        "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.lean"
+      ]
+    ],
+    [
+      68481,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H3",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H3.lean"
+      ]
+    ],
+    [
+      68465,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H2",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H2.lean"
+      ]
+    ],
+    [
+      68427,
+      "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1",
+      [
+        "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.lean"
+      ]
+    ]
+  ],
+  "exact": [],
+  "owner_prs": {
+    "106828": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/106828"
+    },
+    "110356": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/110356"
+    },
+    "111651": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/111651"
+    },
+    "116508": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/116508"
+    },
+    "116545": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/116545"
+    },
+    "117962": {
+      "state": "open",
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/117962"
+    }
+  }
+}

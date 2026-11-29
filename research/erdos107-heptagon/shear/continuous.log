@@ -1,0 +1,3 @@
+PASS all REAL exponents d>=2 and every real shear coefficient t, including collinear configurations.
+98 dyadic intervals on [2,20], 1225 comparisons per interval, tail cover cap [2, 16, 15, 12, 11, 8, 3]
+intervals per cap {1: 75, 0: 23}

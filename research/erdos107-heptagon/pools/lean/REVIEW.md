@@ -1,0 +1,7 @@
+# Independent review of the two-height theorem
+
+On 2026-11-29 I replayed `lean TwoHeightPool.lean` with an empty `LEAN_PATH` using Lean 4.33.1, commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`. Lean exited successfully. The source SHA-256 was `67b038e848bcc413eec1a42b811c4ff320255ea3009dd0daf1607b26af70bbfc`. Both `TwoHeightPool.two_height_pool` and `TwoHeightPool.general_position` reported exactly `[propext, Quot.sound]`.
+
+I checked all 33 ordered height pairs against `core-2.json` and `pool-2026-2.json`. The first height at every label also matches the archived seed in `heights.txt`. The two heights differ at each label, so `f : Fin 33 → Bool` ranges over 8,589,934,592 distinct placements with horizontal coordinate equal to the label. The unconditional theorem gives a collinear triple or a convex seven. The corollary gives a convex seven for every placement in general position.
+
+The Lean predicate requires seven distinct labels and a positive signed double area for each of the 35 triples in their specified cyclic order. This suffices for strict convexity in the plane. For each directed edge, including the closing edge, cyclic invariance of the determinant places all five other vertices strictly to its left. Each edge is therefore a supporting edge of the convex hull, and all seven points are vertices. The Lean file proves the determinant criterion directly. The translation to the convex-hull description is the geometric argument above. The scope is this fixed two-height table.

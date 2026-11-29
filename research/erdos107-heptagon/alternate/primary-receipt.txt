@@ -1,0 +1,29 @@
+Range bounds: {"height": 2469609, "determinant": 316109952, "minimum_actual_absolute_determinant": 25, "line_coefficients": [2469609, 32, 79027488], "intersection_denominator": 158054976, "intersection_numerator": 5057759232, "comparison_product": 799404014027538432}
+charts 529 deletion charts 16401 clean 26
+0 0 hull 6 hex 39648 flagged_sectors 868896 impossible 279636 cache 588973 exact_hex_scan 287 uncovered 0
+0 4294967292 hull 4 hex 22548 flagged_sectors 868896 impossible 404822 cache 463909 exact_hex_scan 165 uncovered 0
+1 0 hull 6 hex 39648 flagged_sectors 868900 impossible 284526 cache 584094 exact_hex_scan 280 uncovered 0
+1 4294967292 hull 4 hex 22548 flagged_sectors 868900 impossible 397850 cache 470886 exact_hex_scan 164 uncovered 0
+2 0 hull 6 hex 39648 flagged_sectors 868912 impossible 284908 cache 583742 exact_hex_scan 262 uncovered 0
+2 4294967290 hull 4 hex 22548 flagged_sectors 868912 impossible 401614 cache 467134 exact_hex_scan 164 uncovered 0
+3 0 hull 6 hex 39648 flagged_sectors 868912 impossible 285416 cache 583234 exact_hex_scan 262 uncovered 0
+3 4294967286 hull 4 hex 22548 flagged_sectors 868912 impossible 400746 cache 468002 exact_hex_scan 164 uncovered 0
+4 0 hull 6 hex 39648 flagged_sectors 868912 impossible 285848 cache 582799 exact_hex_scan 265 uncovered 0
+4 4294967278 hull 4 hex 22548 flagged_sectors 868912 impossible 400206 cache 468543 exact_hex_scan 163 uncovered 0
+5 0 hull 6 hex 39648 flagged_sectors 868912 impossible 286164 cache 582483 exact_hex_scan 265 uncovered 0
+5 4294967262 hull 4 hex 22548 flagged_sectors 868912 impossible 399838 cache 468910 exact_hex_scan 164 uncovered 0
+6 0 hull 6 hex 39648 flagged_sectors 868884 impossible 284827 cache 583796 exact_hex_scan 261 uncovered 0
+6 4294967230 hull 4 hex 22548 flagged_sectors 868884 impossible 399708 cache 469012 exact_hex_scan 164 uncovered 0
+27 1 hull 4 hex 29848 flagged_sectors 868836 impossible 367034 cache 501620 exact_hex_scan 182 uncovered 0
+27 64 hull 4 hex 29848 flagged_sectors 868836 impossible 396221 cache 472405 exact_hex_scan 210 uncovered 0
+28 1 hull 4 hex 29848 flagged_sectors 868836 impossible 366916 cache 501738 exact_hex_scan 182 uncovered 0
+28 64 hull 4 hex 29848 flagged_sectors 868836 impossible 396221 cache 472404 exact_hex_scan 211 uncovered 0
+29 1 hull 4 hex 29848 flagged_sectors 868836 impossible 366850 cache 501804 exact_hex_scan 182 uncovered 0
+29 64 hull 4 hex 29848 flagged_sectors 868836 impossible 396229 cache 472397 exact_hex_scan 210 uncovered 0
+30 1 hull 4 hex 29848 flagged_sectors 868836 impossible 366884 cache 501771 exact_hex_scan 181 uncovered 0
+30 64 hull 4 hex 29848 flagged_sectors 868836 impossible 396229 cache 472401 exact_hex_scan 206 uncovered 0
+31 1 hull 4 hex 29848 flagged_sectors 868836 impossible 366952 cache 501702 exact_hex_scan 182 uncovered 0
+31 64 hull 4 hex 29848 flagged_sectors 868836 impossible 396237 cache 472386 exact_hex_scan 213 uncovered 0
+32 1 hull 4 hex 29848 flagged_sectors 868836 impossible 354554 cache 514098 exact_hex_scan 184 uncovered 0
+32 64 hull 4 hex 29848 flagged_sectors 868836 impossible 395741 cache 472862 exact_hex_scan 233 uncovered 0
+All 33 one-point relocations and all affine charts verified.

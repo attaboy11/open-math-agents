@@ -1,0 +1,11 @@
+{
+  "result": "covered",
+  "sha256": "f6282b98e52a585bd54aa85580d3965621b7c4753edbbcdc390116f68329b125",
+  "witnesses": 95,
+  "distinct_oriented_planes": 854,
+  "cells": 485,
+  "covered_leaves": 243,
+  "max_depth": 18,
+  "height": 1096620,
+  "box_bound": 7912609571433168002
+}
