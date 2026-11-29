@@ -1,0 +1,22 @@
+{
+  "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R1.H1.lean",
+  "type": "step",
+  "target": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R3_H2_R1_H2_R1_H2_R1.H1",
+  "prerequisite": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R1.lean",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "imports": "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R1_H2_R3_H2_R1_H2_R1_H2_R1",
+  "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "source_commit": "632dae00710ec8db0ee50e7dc8ea2f23f61d4ea4",
+  "source_sha256": "c70f3fe207e18c7c6e6c630c1144272d651ba0a1558bdafc9a7f4abb87f8e82b",
+  "original_commit": "179743fc9838feb0000034d9f23549e98129bdee",
+  "git_blob": "76a2e6b37071a533d27c13b90fabe151587e84b0",
+  "lean": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "finished_utc": "2026-11-29T20:02:35.457966+00:00",
+  "scope": "Full local project checker against the merged parent reduction",
+  "prior_upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/103270",
+  "prior_upstream_author": "ChristFollower873461"
+}

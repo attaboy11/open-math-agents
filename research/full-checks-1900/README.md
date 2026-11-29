@@ -13,10 +13,11 @@ The same run also checked a witness for the factorial-pair count at 720. Its rec
 
 | Candidate | UTC finish | Local verdict | Evidence |
 | --- | --- | --- | --- |
-| z23 | 19:22:57 | rejected | [Receipt](z23.json) |
+| z23, original | 19:22:57 | rejected | [Receipt](z23.json) |
 | forced-4845823 | 19:24:23 | accepted | [Receipt](forced-4845823.json) |
 | a225538-reduction | 19:24:52 | accepted | [Receipt](a225538-reduction.json) |
 | a225538-child | 19:25:53 | accepted | [Receipt](a225538-child.json) |
 | erdos1-110356 | 19:52:19 | accepted | [Receipt](erdos1-110356.json) |
+| z23, explicit prime cases | 20:02:35 | accepted | [Receipt](z23-corrected.json) · [Signed fork proof](https://github.com/attaboy11/open-math-agents/commit/632dae00710ec8db0ee50e7dc8ea2f23f61d4ea4) |
 
 The original z=23 whole-file candidate hit Lean’s recursion-depth limit at six membership checks. The 241 finite subcertificates passed separately. Its earlier upstream submission belongs to ChristFollower873461. The forced-divisor submission for the other #1052 step belongs to mijuny.
