@@ -1,0 +1,260 @@
+{
+  "summary": {
+    "factor_pairs": 58692353,
+    "square_tests": 227148915,
+    "triples": [
+      145,
+      46249,
+      63121,
+      42916624,
+      18700677890064,
+      28112213204100,
+      41654823930457982576640000,
+      445860623276908458083942400,
+      666474080134036599385635225600
+    ],
+    "quads": []
+  },
+  "rows": [
+    {
+      "j": 2,
+      "pairs": 1,
+      "square_tests": 0,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 3,
+      "pairs": 2,
+      "square_tests": 0,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 4,
+      "pairs": 1,
+      "square_tests": 1,
+      "triples": [
+        145
+      ],
+      "quads": []
+    },
+    {
+      "j": 5,
+      "pairs": 6,
+      "square_tests": 1,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 6,
+      "pairs": 11,
+      "square_tests": 6,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 7,
+      "pairs": 33,
+      "square_tests": 22,
+      "triples": [
+        46249,
+        63121
+      ],
+      "quads": []
+    },
+    {
+      "j": 8,
+      "pairs": 76,
+      "square_tests": 58,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 9,
+      "pairs": 127,
+      "square_tests": 146,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 10,
+      "pairs": 236,
+      "square_tests": 322,
+      "triples": [
+        42916624
+      ],
+      "quads": []
+    },
+    {
+      "j": 11,
+      "pairs": 518,
+      "square_tests": 707,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 12,
+      "pairs": 850,
+      "square_tests": 1351,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 13,
+      "pairs": 1770,
+      "square_tests": 2843,
+      "triples": [
+        18700677890064
+      ],
+      "quads": []
+    },
+    {
+      "j": 14,
+      "pairs": 3249,
+      "square_tests": 5534,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 15,
+      "pairs": 6726,
+      "square_tests": 11565,
+      "triples": [
+        28112213204100
+      ],
+      "quads": []
+    },
+    {
+      "j": 16,
+      "pairs": 9630,
+      "square_tests": 19318,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 17,
+      "pairs": 11862,
+      "square_tests": 28798,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 18,
+      "pairs": 34956,
+      "square_tests": 72668,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 19,
+      "pairs": 44392,
+      "square_tests": 106954,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 20,
+      "pairs": 67250,
+      "square_tests": 172307,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 21,
+      "pairs": 115952,
+      "square_tests": 308600,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 22,
+      "pairs": 206312,
+      "square_tests": 564709,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 23,
+      "pairs": 300654,
+      "square_tests": 862761,
+      "triples": [
+        41654823930457982576640000
+      ],
+      "quads": []
+    },
+    {
+      "j": 24,
+      "pairs": 501328,
+      "square_tests": 1512545,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 25,
+      "pairs": 696464,
+      "square_tests": 2240970,
+      "triples": [
+        445860623276908458083942400,
+        666474080134036599385635225600
+      ],
+      "quads": []
+    },
+    {
+      "j": 26,
+      "pairs": 1151728,
+      "square_tests": 3732359,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 27,
+      "pairs": 2021024,
+      "square_tests": 6642160,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 28,
+      "pairs": 2348940,
+      "square_tests": 8502940,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 29,
+      "pairs": 3777184,
+      "square_tests": 13920340,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 30,
+      "pairs": 5453273,
+      "square_tests": 20901685,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 31,
+      "pairs": 8971736,
+      "square_tests": 34441056,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 32,
+      "pairs": 13586129,
+      "square_tests": 53989368,
+      "triples": [],
+      "quads": []
+    },
+    {
+      "j": 33,
+      "pairs": 19379933,
+      "square_tests": 79106821,
+      "triples": [],
+      "quads": []
+    }
+  ]
+}

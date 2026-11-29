@@ -1,0 +1,6 @@
+import ModularBounds
+#print axioms SquarePlusFactorial.at_most_one_of_nonsquare
+#print axioms SquarePlusFactorial.at_most_three_mod_720
+#print axioms SquarePlusFactorial.squareClasses720_card
+#print axioms SquarePlusFactorial.outside_classes_720
+#print axioms SquarePlusFactorial.registered_finite_criterion

@@ -1,0 +1,5 @@
+'SquarePlusFactorial.at_most_one_of_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePlusFactorial.at_most_three_mod_720' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePlusFactorial.squareClasses720_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePlusFactorial.outside_classes_720' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePlusFactorial.registered_finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
