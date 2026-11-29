@@ -1,0 +1,11 @@
+period 2520, after mod 7 and 13: 705600
+11 leaves 282240
+17 leaves 141120
+31 leaves 84672
+41 leaves 70560
+43 leaves 50400
+71 leaves 46080
+127 leaves 41568
+181 leaves 39424
+421 leaves 38176
+remaining 38176; first representatives: (5,94) (5,124) (5,154) (5,184) (5,214) (5,304) (5,334) (5,394)

@@ -1,0 +1,8 @@
+{
+  "problem": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1.R1",
+  "type": "reduction",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "prerequisite": "reductions/Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.lean",
+  "theorem": "OMA.R_Erdos891_erdos_891_variants_case_k_2_R1_H3_R1_H1_R1.main"
+}

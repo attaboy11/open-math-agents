@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-11-29T19:43:30Z",
+  "scope": "Offline staging against the source of proposed reduction PR #111498",
+  "parent_commit": "7fb525fd557e1b5ad6fbc67b56a4dd869661df93",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_version": "4.33.1",
+  "canonical_file": "proofs/oeis-a064708.R1.H1.R1.H3.R1.H1.lean",
+  "source_sha256": "10b342c618ff16902ea34ef278d93051192961f8c7e8f02da26429e10bfd4c66",
+  "prerequisite_source_sha256": {
+    "reductions/oeis-a064708.R1.H1.R1.H3.R1.lean": "db0b3d4cbd38ee2d54896741bfa7ab41d52a5899eeb672d7fd30cabf199803b2",
+    "reductions/oeis-a064708.R1.H1.R1.lean": "5511cc64dee684aaddd5eb33934797f3a6f2f09d32eac0ef62cd373e4847520b",
+    "reductions/oeis-a064708.R1.lean": "e49dfe31ab1600818f9cd8cbfd42d9dfcaf4362a5d771de62420bfa99589e9fc",
+    "statements/oeis-a064708.lean": "de92affc883c2b69bc751f3a54dae40d3b447f8d5798e56225d65c982b52f50b"
+  },
+  "syntax_lint": {
+    "ok": true,
+    "errors": []
+  },
+  "project_check": {
+    "target": "OMA.R_oeis_a064708_R1_H1_R1_H3_R1.H1",
+    "theorem": "OMA.solution",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

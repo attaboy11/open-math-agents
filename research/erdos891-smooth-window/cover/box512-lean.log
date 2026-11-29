@@ -1,0 +1,1 @@
+'WindowBox.composite_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]

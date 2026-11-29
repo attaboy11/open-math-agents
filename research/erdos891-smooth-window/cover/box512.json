@@ -1,0 +1,12 @@
+{
+  "bound_inclusive": 512,
+  "trial_primes_below": 500,
+  "exponent_conditions": "u = 2 mod 3 and v = 4 mod 6",
+  "pairs": 14535,
+  "witnesses": {
+    "proper_divisor": 14283,
+    "fermat_witness": 252
+  },
+  "uncertified": [],
+  "witness_sha256": "0fed852b78016f861659efe8d15b54606f38bd23b405c04754d4d24a1bc4a5e6"
+}

@@ -1,0 +1,36 @@
+{
+  "measured_seconds": 2083.398,
+  "worker_intervals": [
+    {
+      "id": 42,
+      "worker": "xor",
+      "seconds": 1263.4
+    },
+    {
+      "id": 45,
+      "worker": "prior-17",
+      "seconds": 56.941
+    },
+    {
+      "id": 46,
+      "worker": "prior-891-odd",
+      "seconds": 180.505
+    },
+    {
+      "id": 47,
+      "worker": "mix-891-square",
+      "seconds": 145.547
+    },
+    {
+      "id": 49,
+      "worker": "witness",
+      "seconds": 115.698
+    },
+    {
+      "id": 50,
+      "worker": "prior-891-h1",
+      "seconds": 321.307
+    }
+  ],
+  "note": "Parallel worker intervals overlap in wall time. Source scouting before timers and unmeasured collaboration are excluded."
+}
