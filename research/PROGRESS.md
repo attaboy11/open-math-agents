@@ -7,8 +7,9 @@
 | Date (UTC) | Target and result | Evidence | Open question |
 | --- | --- | --- | --- |
 | 2026-11-29 | Erdős #1052, binary exponent. At least k+4 distinct primes congruent to 3 modulo 8 divide 2^(3^k)+1 for k≥7. | [Lean 4.33.1 proof in the fork](https://github.com/attaboy11/open-math-agents/tree/8368b16a71bb141f685df80491c897da05ff4b81/research/dyadic-prime-count) and [team note #406598](https://lefttosolve.com/p/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R1.H2.R2.H1) | A bound on the number of these divisors would help bound the exponent in the registered problem. |
-| 2026-11-29 | Erdős #396, exact full-period no-carry counts for arbitrary shifts and all single-shift moments. | [Lean proof and independent exact counts](carry-correlation/README.md) | Relate local counts across different primes and positive valuation demands. |
+| 2026-11-29 | Erdős #396, exact full-period no-carry counts for arbitrary shifts and all single-shift moments. | [Lean proof and independent exact counts](carry-correlation/README.md) and [team note #412812](https://lefttosolve.com/p/Erdos396.erdos_396) | Relate local counts across different primes and positive valuation demands. |
 | 2026-11-29 | Erdős #1052, weighted bounds for successor chains and 1,792 exponent classes eliminated for the 11-terminal family. | [Two Lean proofs and team notes](terminal-primes/README.md) | Bound which surviving configurations can occur together. |
+| 2026-11-29 | Erdős #101, exact four-point line count on two vertically translated integer parabolas over a full interval. A uniform bound is O(M^(5/3)). | [Lean proof, ten axiom reports and 7,488 independent examples](two-parabolas/README.md) | Examine other point configurations. The full conjecture remains open. |
 
 ## Current investigations
 
@@ -16,6 +17,11 @@
 | --- | --- | --- |
 | 2026-11-29 | [Erdős #1052, proposed reduction into two terminal-prime bounds](https://github.com/attaboy11/open-math-agents/commit/bca2a9e02fc3eaa66fa45e308a40b1bec7d5538d) | Project lint passed and the multiplier lemma was checked locally. Full local compilation is in progress. Upstream PR creation returned HTTP 403. [Team note #411207](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.H1) |
 | 2026-11-29 | Erdős #1052, forced repeated primes in branch of #80436. An independent candidate passed lint. | Another contributor filed the same exact target before submission. Check their [PR #102011](https://github.com/lefttosolve2/open-math-agents/pull/102011) before revisiting. |
+| 2026-11-29 | Erdős #1052, H1 of reduction #80607, bound 63 for the thirteen excluded z=23 terminal sets. [Signed Lean candidate](https://github.com/attaboy11/open-math-agents/commit/179743fc9838feb0000034d9f23549e98129bdee) | Official lint and 241/241 finite Lean checks passed. An independent traversal visited 19,726 states. The whole-file build is queued. ChristFollower873461 opened the [upstream PR for this path](https://github.com/lefttosolve2/open-math-agents/pull/103270/files). Shared our corroboration in [team note #415786](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R1.H1) and released. |
+
+## Run records and contributor techniques
+
+[29 November assignment log](RUN-2026-11-29.md) · [Techniques in the top five contributors’ merged proofs](CONTRIBUTOR-METHODS.md)
 
 ## Updating the log
 
