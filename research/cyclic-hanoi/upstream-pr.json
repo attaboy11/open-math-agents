@@ -1,0 +1,12 @@
+{
+  "number": 117962,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/117962",
+  "owner": "attaboy11",
+  "utc": "2026-11-29T20:37:56Z",
+  "head": "418ae3e220151c9f4bda588ac768f8475a102f54",
+  "file": "reductions/oeis-a338024.R1.lean",
+  "blob": "bcbca90381d90285370fcca9766892490d6946ce",
+  "state": "open",
+  "merged": null,
+  "title": "oeis-a338024.R1"
+}

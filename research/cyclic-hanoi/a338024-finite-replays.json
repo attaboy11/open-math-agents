@@ -1,0 +1,70 @@
+{
+  "target": "OMA.R_oeis_a338024_R1.H1",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "import": "OMAReductions.R_oeis_a338024_R1",
+  "parent_sha256": "124992c41b2acc1559c9786a302b766f7a3095a20209253eb50b57ba197fdd26",
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "linter_sha256": "c2980dc4937e730d76ae841c119e43605a0705d10f7fed1f371fb3877c93e67f",
+  "disk_counts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "distances": [
+    0,
+    1,
+    6,
+    15,
+    28,
+    57,
+    98,
+    179
+  ],
+  "states_certified": 21845,
+  "measurements": [
+    {
+      "sha256": "7a46e41bc7ea5fb958af1320a093a488456fe685b5e43ac951947a4c6a58c73d",
+      "file_bytes": 115678,
+      "lean_flags": [
+        "-j2"
+      ],
+      "verdict": "accepted",
+      "audit": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "static_lint_errors": [],
+      "elapsed_wall_time": "2:04.39",
+      "peak_rss_kib": 15341932,
+      "exit_code": 0
+    },
+    {
+      "sha256": "7a46e41bc7ea5fb958af1320a093a488456fe685b5e43ac951947a4c6a58c73d",
+      "file_bytes": 115678,
+      "lean_flags": [
+        "-j2",
+        "-DElab.async=false"
+      ],
+      "verdict": "accepted",
+      "audit": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "static_lint_errors": [],
+      "elapsed_wall_time": "1:48.46",
+      "peak_rss_kib": 6829304,
+      "exit_code": 0
+    },
+    {
+      "sha256": "488aea4ff48096e6da29c599087f5e9296f748b520bbfcf01c12c7aaf48140dc",
+      "file_bytes": 103918,
+      "lean_flags": [],
+      "verdict": "accepted",
+      "audit": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "static_lint_errors": [],
+      "elapsed_wall_time": "1:33.56",
+      "peak_rss_kib": 7017280,
+      "exit_code": 0
+    }
+  ]
+}

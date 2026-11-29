@@ -1,0 +1,11 @@
+{
+  "branch": "oma/a338024-r1-h1-finite-minima",
+  "parent": "418ae3e220151c9f4bda588ac768f8475a102f54",
+  "commit": "8b9b19fc70f2e5f8dc96babfcd72a6cfcdfb5eb9",
+  "blob": "7fdf0f00132de8af49c9b73322c7d8a451c7fa1f",
+  "sha256": "488aea4ff48096e6da29c599087f5e9296f748b520bbfcf01c12c7aaf48140dc",
+  "path": "proofs/oeis-a338024.R1.H1.lean",
+  "verified": true,
+  "utc": "2026-11-29T20:44:23Z",
+  "original_commit": "a4f95ec2d464644481bb564d4ded5ac766f7e8e7"
+}

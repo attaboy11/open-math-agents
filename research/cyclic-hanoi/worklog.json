@@ -1,0 +1,101 @@
+{
+  "intervals": [
+    {
+      "interval": 57,
+      "worker": "prior-hanoi",
+      "target": "oeis-a338089.R1.H2:finite-certificates",
+      "start": "2026-11-29T20:14:11.536+00:00",
+      "end": "2026-11-29T20:26:08.218+00:00",
+      "seconds": 716.682
+    },
+    {
+      "interval": 58,
+      "worker": "witness-hanoi",
+      "target": "oeis-a338089.R1.H2:finite-certificates",
+      "start": "2026-11-29T20:14:52.149+00:00",
+      "end": "2026-11-29T20:20:32.866+00:00",
+      "seconds": 340.717
+    },
+    {
+      "interval": 59,
+      "worker": "root-hanoi",
+      "target": "oeis-a338024",
+      "start": "2026-11-29T20:16:47.386+00:00",
+      "end": "2026-11-29T20:38:53.362+00:00",
+      "seconds": 1325.976
+    },
+    {
+      "interval": 60,
+      "worker": "witness-gate",
+      "target": "oeis-a338024:all-n-first-crossing",
+      "start": "2026-11-29T20:20:32.894+00:00",
+      "end": "2026-11-29T20:22:37.264+00:00",
+      "seconds": 124.37
+    },
+    {
+      "interval": 61,
+      "worker": "mix-ternary-saye",
+      "target": "oeis-a117971.R1.H1",
+      "start": "2026-11-29T20:22:35.771+00:00",
+      "end": "2026-11-29T20:23:12.810+00:00",
+      "seconds": 37.039
+    },
+    {
+      "interval": 62,
+      "worker": "witness-gate",
+      "target": "oeis-a338024:reduction",
+      "start": "2026-11-29T20:24:19.033+00:00",
+      "end": "2026-11-29T20:29:04.435+00:00",
+      "seconds": 285.402
+    },
+    {
+      "interval": 63,
+      "worker": "mix-hanoi-finite",
+      "target": "oeis-a338024.R1.H1",
+      "start": "2026-11-29T20:24:27.386+00:00",
+      "end": "2026-11-29T20:44:11.771+00:00",
+      "seconds": 1184.385
+    },
+    {
+      "interval": 64,
+      "worker": "prior-hanoi",
+      "target": "oeis-a292764:opposite-finite",
+      "start": "2026-11-29T20:27:37.704+00:00",
+      "end": "2026-11-29T20:34:23.042+00:00",
+      "seconds": 405.338
+    },
+    {
+      "interval": 65,
+      "worker": "xor",
+      "target": "OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2",
+      "start": "2026-11-29T20:30:44.147+00:00",
+      "end": "2026-11-29T20:33:48.021+00:00",
+      "seconds": 183.874
+    },
+    {
+      "interval": 66,
+      "worker": "xor",
+      "target": "OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2",
+      "start": "2026-11-29T20:38:14.592+00:00",
+      "end": "2026-11-29T20:38:21.068+00:00",
+      "seconds": 6.476
+    },
+    {
+      "interval": 67,
+      "worker": "xor",
+      "target": "OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2",
+      "start": "2026-11-29T20:38:45.778+00:00",
+      "end": "2026-11-29T20:39:20.973+00:00",
+      "seconds": 35.195
+    }
+  ],
+  "measured_worker_seconds": 4645.454,
+  "measured_worker_hours": 1.2904,
+  "distinct_desk_assignments": [
+    "oeis-a338024",
+    "oeis-a117971.R1.H1",
+    "OeisA249609.conjecture.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2"
+  ],
+  "upstream_proof_or_disproof_merges_this_run": 0,
+  "new_reduction_pr": 117962
+}
