@@ -1,0 +1,122 @@
+{
+  "stage": "finished",
+  "accepted": false,
+  "checked_target": "Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2",
+  "sha256": "81c74658c9431d8d6faae7a370c7461c20fdec63205bde2eebd46060cd07867e",
+  "source_bytes": 516117,
+  "signed_head": "db3baceefc9ed5279d9309538cab1cf0ecfa6162",
+  "git_blob_sha1": "68288af2488693307628dfb134a16d01bb92de64",
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "checker_launch": [
+    "bash",
+    "-x",
+    "tools/check.sh",
+    "proofs/Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2.lean",
+    "/workspace/scratch/green121-run/lean-budget/project-verdict.json"
+  ],
+  "cpu_quota": "400000 100000",
+  "workspace_memory_max_bytes": 17179869184,
+  "candidate_private_anonymous_threshold_kib": 6291456,
+  "host_guard": "Only if within 256 MiB of the cgroup limit and either nonreclaimable estimate is within 768 MiB of that limit, or host MemAvailable <384 MiB with contemporaneous cgroup max events.",
+  "lean_options": "Unmodified project defaults",
+  "started": "2026-11-30T13:14:14.601173+00:00",
+  "live_lean_jobs_at_start": 0,
+  "driver_pid": 229539,
+  "live": {
+    "utc": "2026-11-30T13:15:24.044309+00:00",
+    "wall_seconds": 69.443,
+    "timed_proof_seconds": 60.614,
+    "timeout_pid": 229617,
+    "lean_candidate_pid": 229666,
+    "candidate_only": {
+      "rss_kib": 13361800,
+      "rss_anon_kib": 6784160,
+      "pss_anon_kib": 6783832,
+      "pss_file_kib": 6230671
+    },
+    "vma_private_anon": {
+      "vma_private_anonymous_lower_bound_kib": 6574804,
+      "sum_vma_anonymous_kib": 6574804,
+      "sum_vma_private_all_types_kib": 12459028,
+      "sum_vma_rss_kib": 13152772,
+      "vma_count": 57113
+    },
+    "cgroup_bytes": 17179852800,
+    "estimated_reclaimable_clean_file_bytes": 8825700352,
+    "cgroup_nonfile_or_dirty_estimate_bytes": 8354152448,
+    "mem_available_bytes": 9882050560,
+    "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 5295927,
+      "oom": 3,
+      "oom_kill": 1,
+      "oom_group_kill": 0
+    },
+    "stop_reason": "candidate_private_anonymous_memory_exceeded_6_GiB"
+  },
+  "proof_started_utc": "2026-11-30T13:14:21.640944+00:00",
+  "outcome": "candidate_private_anonymous_memory_exceeded_6_GiB",
+  "ended": "2026-11-30T13:15:24.157891+00:00",
+  "wall_seconds": 69.557,
+  "actual_proof_command": [
+    "timeout",
+    "1800",
+    "lake",
+    "env",
+    "lean",
+    "OMASubmission_229539.lean"
+  ],
+  "proof_time_last_sample_seconds": 60.614,
+  "candidate_pid": 229666,
+  "official_guard_captured": true,
+  "checker_exit": -15,
+  "project_verdict": null,
+  "axioms": [],
+  "threshold_sample": {
+    "utc": "2026-11-30T13:15:24.044309+00:00",
+    "wall_seconds": 69.443,
+    "timed_proof_seconds": 60.614,
+    "timeout_pid": 229617,
+    "lean_candidate_pid": 229666,
+    "candidate_only": {
+      "rss_kib": 13361800,
+      "rss_anon_kib": 6784160,
+      "pss_anon_kib": 6783832,
+      "pss_file_kib": 6230671
+    },
+    "vma_private_anon": {
+      "vma_private_anonymous_lower_bound_kib": 6574804,
+      "sum_vma_anonymous_kib": 6574804,
+      "sum_vma_private_all_types_kib": 12459028,
+      "sum_vma_rss_kib": 13152772,
+      "vma_count": 57113
+    },
+    "cgroup_bytes": 17179852800,
+    "estimated_reclaimable_clean_file_bytes": 8825700352,
+    "cgroup_nonfile_or_dirty_estimate_bytes": 8354152448,
+    "mem_available_bytes": 9882050560,
+    "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 5295927,
+      "oom": 3,
+      "oom_kill": 1,
+      "oom_group_kill": 0
+    },
+    "stop_reason": "candidate_private_anonymous_memory_exceeded_6_GiB"
+  },
+  "verified_private_anon_lower_bound": {
+    "vma_private_anonymous_lower_bound_kib": 6574804,
+    "sum_vma_anonymous_kib": 6574804,
+    "sum_vma_private_all_types_kib": 12459028,
+    "sum_vma_rss_kib": 13152772,
+    "vma_count": 57113
+  },
+  "peak_candidate_rss_kib": 13361800,
+  "peak_candidate_rss_anon_kib": 6784160,
+  "peak_candidate_pss_anon_kib": 6783832,
+  "peak_candidate_pss_file_kib": 6230829,
+  "peak_cgroup_use_bytes": 17179852800
+}

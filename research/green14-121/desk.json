@@ -1,0 +1,21 @@
+{
+  "date_utc": "2026-11-30T13:17:52.276196+00:00",
+  "ok": true,
+  "reason": "other",
+  "notes": [
+    680793,
+    685779,
+    686333,
+    700972,
+    703768
+  ],
+  "assigned_targets": 1,
+  "upstream_submission": false,
+  "upstream_competition_check": {
+    "time": "2026-11-30T13:15:43.482286+00:00",
+    "head": "5dd7519b355c049aeb120415cf4dee0a4f591f1a",
+    "recent_count": 100,
+    "newest_pr": 155502
+  },
+  "evidence": "Full registered statement checked in two Lean proofs. A default-options local run exceeded 6 GiB of private anonymous memory. GitHub denied upstream PR creation from this integration."
+}

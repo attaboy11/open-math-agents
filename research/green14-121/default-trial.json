@@ -1,0 +1,134 @@
+{
+  "accepted": false,
+  "stage": "finished",
+  "started": "2026-11-30T13:08:05.107976+00:00",
+  "source_sha256": "81c74658c9431d8d6faae7a370c7461c20fdec63205bde2eebd46060cd07867e",
+  "signed_fork_commit": "db3baceefc9ed5279d9309538cab1cf0ecfa6162",
+  "git_blob_sha1": "68288af2488693307628dfb134a16d01bb92de64",
+  "source_bytes": 516117,
+  "target": "Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "driver": [
+    "bash",
+    "-x",
+    "tools/check.sh",
+    "proofs/Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2.lean",
+    "/workspace/scratch/green121-run/lean-default/project-verdict.json"
+  ],
+  "checker_sha256": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+  "lint_sha256": "c2980dc4937e730d76ae841c119e43605a0705d10f7fed1f371fb3877c93e67f",
+  "ancestry": {
+    "upstream": "17fe1269647248def41aa866c50f70464a4a6297",
+    "files": {
+      "FormalConjectures/GreensOpenProblems/14.lean": "6732198534cb591b152be1e5557285ebac74c36b63fc2749b339f5349adbae49",
+      "OMAReductions/R_Green14_W_3_15_R1.lean": "b58d445a638391230c61b910c2aab542dc5d9fe62d972dde2616613799c0fb68",
+      "OMAReductions/R_Green14_W_3_15_R1_H2_R1.lean": "fe9f54fd7051cce407ca8b8cea94a56abf6f3865693054400f215449bef82291",
+      "OMAReductions/R_Green14_W_3_15_R1_H2_R1_H4_R1.lean": "2b89cd177b89146984d24a9af493e5f769e75ef160111eb4ec1d6a29b461411d",
+      "OMAReductions/R_Green14_W_3_15_R1_H2_R1_H4_R1_H4_R1.lean": "e884bcf287ce6b12ea03607d49d6868dd74130bb08ce289b217306cf8ba9d8cb"
+    }
+  },
+  "warm_cache": "All targets up-to-date (8705 jobs).",
+  "lean_options": "Default; no Lean job-count, async, or profiling overrides",
+  "expected_proof_command": [
+    "timeout",
+    "1800",
+    "lake",
+    "env",
+    "lean",
+    "OMASubmission_<pid>.lean"
+  ],
+  "cpu_max": "400000 100000",
+  "workspace_memory_max_bytes": 17179869184,
+  "safety_cgroup_bytes": 16106127360,
+  "safety_anonymous_bytes": 11811160064,
+  "driver_pid": 228900,
+  "live": {
+    "utc": "2026-11-30T13:10:55.645763+00:00",
+    "stage": "finishing",
+    "proof_seconds": 51.625,
+    "timeout_pid": null,
+    "proof_deadline_epoch": 1796046004.0209115,
+    "tree_sum_rss_kib": 0,
+    "tree_anon_pss_kib": 0,
+    "tree_file_pss_kib": 0,
+    "cgroup_bytes": 9786490880,
+    "processes": [],
+    "safety_reason": "workspace safety guard: cgroup memory >= 15 GiB"
+  },
+  "project_guard_and_audit": "\nexample : _root_.OMA.R_Green14_W_3_15_R1_H2_R1_H4_R1_H4_R1.H2 := _root_.OMA.solution\n#print axioms OMA.solution\n",
+  "checker_exit": -15,
+  "project_verdict": null,
+  "stop_reason": "workspace safety guard: cgroup memory >= 15 GiB",
+  "ended": "2026-11-30T13:10:54.843721+00:00",
+  "total_elapsed_seconds": 169.734,
+  "proof_elapsed_observed_seconds": 51.221,
+  "sampling_interval_seconds": 1.5,
+  "peak_cgroup_bytes": 16373415936,
+  "peak_tree_sum_rss_kib": 13537056,
+  "peak_tree_anon_pss_kib": 6127416,
+  "peak_tree_file_pss_kib": 6724653,
+  "axiom_report": [],
+  "process_monitor": "Process session IDs from /proc/stat with PSS and RSS sampled about once per second. The official check.sh applied the time limit.",
+  "official_proof_command": [
+    "timeout",
+    "1800",
+    "lake",
+    "env",
+    "lean",
+    "OMASubmission_228900.lean"
+  ],
+  "proof_elapsed_lower_seconds": 50.818,
+  "proof_elapsed_upper_seconds": 51.625,
+  "outcome": "inconclusive_workspace_safety_stop",
+  "proof_started_utc": "2026-11-30T13:10:04.020911+00:00",
+  "safety_trigger_utc": "2026-11-30T13:10:54.839396+00:00",
+  "safety_trigger": {
+    "utc": "2026-11-30T13:10:54.839396+00:00",
+    "stage": "checking_signed_file",
+    "proof_seconds": 50.818,
+    "timeout_pid": 229141,
+    "proof_deadline_epoch": 1796046004.0209115,
+    "tree_sum_rss_kib": 13537056,
+    "tree_anon_pss_kib": 6127416,
+    "tree_file_pss_kib": 6707618,
+    "cgroup_bytes": 16373415936,
+    "processes": [
+      [
+        228900,
+        "bash"
+      ],
+      [
+        229140,
+        "bash"
+      ],
+      [
+        229141,
+        "timeout"
+      ],
+      [
+        229142,
+        "lake"
+      ],
+      [
+        229190,
+        "lean"
+      ]
+    ],
+    "safety_reason": "workspace safety guard: cgroup memory >= 15 GiB"
+  },
+  "timed_out": false,
+  "axiom_audit_reached": false,
+  "official_verdict_returned": false,
+  "trial_count": 1,
+  "checker_source_commit": "cd84d2c051eebc18dbc431e02e90fea51f4e384f",
+  "guard_and_audit_match_project": true,
+  "pressure_caveat": "The monitor stopped at 15 GiB raw whole-cgroup use. It did not subtract reclaimable cache or record memory PSI; this event does not establish an impending OOM, a checker rejection, or a 30-minute deadline outcome.",
+  "scope": "Actual default-options local check.sh within a 16 GiB workspace, four-core CPU quota; this was not an upstream 6 GiB environment.",
+  "log_files": [
+    "driver.log",
+    "live-metrics.jsonl",
+    "official-guard.lean.txt",
+    "warm-cache.log"
+  ]
+}

@@ -5,8 +5,8 @@
   "upstream_submissions": 0,
   "confirmed_solves": 0,
   "unresolved_registry_targets": 1,
-  "measured_closed_worker_seconds": 9363.77,
-  "measured_closed_worker_hours": 2.60105,
+  "measured_closed_worker_seconds": 10167.899,
+  "measured_closed_worker_hours": 2.82442,
   "intervals": [
     {
       "id": 97,
@@ -124,15 +124,43 @@
       "id": 113,
       "worker": "green121-lead",
       "start_ms": 1796043818712,
-      "end_ms": null,
-      "status": "open"
+      "end_ms": 1796043962680,
+      "status": "closed"
     },
     {
       "id": 114,
       "worker": "setup-default-replay",
       "start_ms": 1796043882375,
-      "end_ms": null,
-      "status": "open"
+      "end_ms": 1796044210345,
+      "status": "closed"
+    },
+    {
+      "id": 115,
+      "worker": "setup-default-replay",
+      "start_ms": 1796044265464,
+      "end_ms": 1796044320270,
+      "status": "closed"
+    },
+    {
+      "id": 116,
+      "worker": "setup-lean-budget",
+      "start_ms": 1796044375035,
+      "end_ms": 1796044473020,
+      "status": "closed"
+    },
+    {
+      "id": 117,
+      "worker": "setup-lean-budget",
+      "start_ms": 1796044533553,
+      "end_ms": 1796044576106,
+      "status": "closed"
+    },
+    {
+      "id": 118,
+      "worker": "green121-lead",
+      "start_ms": 1796044535464,
+      "end_ms": 1796044672311,
+      "status": "closed"
     }
   ]
 }
