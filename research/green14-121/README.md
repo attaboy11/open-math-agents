@@ -6,7 +6,7 @@ The four exhaustive cases follow minimumnz's proposed partition by the colors of
 
 Two separately written C++ programs generated and replayed all four certificates. Preferring progressions with three free cells when none have two reduced the explicit leaf count from 403,975 to 150,951 together with a deeper automatic search. A separate decoder checked every explicit prefix mask and recovered exactly the same four trees from the signed source. The source fits the 512 KiB limit at 523,082 bytes. [Matched bytes and counts](source-audit.json) · [Complete replay](min3-full-replay.log) · [Generation instructions](certificates.md) · [Project lint](lint.json)
 
-Pinned Lean passed sample batches. The smallest full case is being checked separately. The complete parent still awaits a successful whole-file kernel verdict. The signed proof is on the fork. GitHub denied upstream PR creation from the cloud. An upstream merged proof earns one registered step. [Worker intervals](worklog.json)
+Pinned Lean verified the full 106-blue, 102-red case against the exact proposed H3 in 374.73 seconds. The separate axiom audit returned the three standard axioms. [Source](small-case.lean) · [Receipt](small-case.json) The complete parent still awaits a successful whole-file kernel verdict. The signed proof is on the fork. GitHub denied upstream PR creation from the cloud. An upstream merged proof earns one registered step. [Worker intervals](worklog.json)
 
 ## Replay the smaller certificate
 

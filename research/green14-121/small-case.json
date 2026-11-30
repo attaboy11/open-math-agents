@@ -1,0 +1,18 @@
+{
+  "kernel_exit": 0,
+  "audit_exit": 0,
+  "source_sha256": "b2a920cb0d839cba4aebe2e4c753e7184ed1d985865c461e66f96c24a97e5dd6",
+  "parent_sha256": "7909a8cdff93eae58a0c237036219e86c6158dcf92c465429e613b009bc593a8",
+  "start": "2026-11-30T11:50:53.662729+00:00",
+  "end": "2026-11-30T11:57:08.394028+00:00",
+  "elapsed_seconds": 374.73,
+  "peak_rss_kib": 7833576,
+  "peak_cgroup_bytes": 9926066176,
+  "peak_anon_kib": 1335932,
+  "peak_file_kib": 6632324,
+  "termination_reason": null,
+  "exit": 0,
+  "axioms": [
+    "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

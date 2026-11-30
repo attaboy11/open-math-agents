@@ -5,8 +5,8 @@
   "upstream_submissions": 0,
   "confirmed_solves": 0,
   "unresolved_registry_targets": 1,
-  "measured_closed_worker_seconds": 3225.233,
-  "measured_closed_worker_hours": 0.8959,
+  "measured_closed_worker_seconds": 4778.37,
+  "measured_closed_worker_hours": 1.32732,
   "intervals": [
     {
       "id": 97,
@@ -26,8 +26,8 @@
       "id": 99,
       "worker": "green121-template",
       "start_ms": 1796038349249,
-      "end_ms": null,
-      "status": "open"
+      "end_ms": 1796039902386,
+      "status": "closed"
     },
     {
       "id": 100,
