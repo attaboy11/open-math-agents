@@ -1,0 +1,849 @@
+{
+  "all": {
+    "explicit": 150951,
+    "signed_root_capacity": 222474,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          150951,
+          150831,
+          150096,
+          148798
+        ],
+        "lanes_by_round": [
+          150951,
+          150831,
+          150096,
+          148798
+        ],
+        "uncompacted_capacity": 222474
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          148798,
+          147106,
+          144889
+        ],
+        "lanes_by_round": [
+          297596,
+          288890,
+          277391
+        ],
+        "uncompacted_capacity": 444948
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          144889,
+          141614,
+          137514
+        ],
+        "lanes_by_round": [
+          554782,
+          503945,
+          443872
+        ],
+        "uncompacted_capacity": 889896
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          137514,
+          131392,
+          124823
+        ],
+        "lanes_by_round": [
+          887744,
+          706431,
+          546681
+        ],
+        "uncompacted_capacity": 1779792
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          124823,
+          114352,
+          104990
+        ],
+        "lanes_by_round": [
+          1093362,
+          724824,
+          477505
+        ],
+        "uncompacted_capacity": 3559584
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          104990,
+          89639,
+          77212
+        ],
+        "lanes_by_round": [
+          955010,
+          504905,
+          274331
+        ],
+        "uncompacted_capacity": 7119168
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          77212,
+          56321,
+          40222,
+          12271,
+          1428,
+          0
+        ],
+        "lanes_by_round": [
+          548662,
+          210646,
+          80995,
+          15436,
+          1489,
+          0
+        ],
+        "uncompacted_capacity": 14238336
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 91503356,
+      "compact_at_stage_start_round_slots": 15285036,
+      "compact_after_each_round_slots": 11353097,
+      "ideal_unpadded_round_slots": 7826595,
+      "signed_capacity_choice_slots": 14015736,
+      "compact_before_choice_slots": 3159852,
+      "ideal_unpadded_choice_slots": 2168578
+    }
+  },
+  "H1": {
+    "explicit": 28171,
+    "signed_root_capacity": 41440,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          28171,
+          28138,
+          27941,
+          27690
+        ],
+        "lanes_by_round": [
+          28171,
+          28138,
+          27941,
+          27690
+        ],
+        "uncompacted_capacity": 41440
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          27690,
+          27392,
+          27028
+        ],
+        "lanes_by_round": [
+          55380,
+          54169,
+          52035
+        ],
+        "uncompacted_capacity": 82880
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          27028,
+          26466,
+          25701
+        ],
+        "lanes_by_round": [
+          104070,
+          94844,
+          83504
+        ],
+        "uncompacted_capacity": 165760
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          25701,
+          24532,
+          23325
+        ],
+        "lanes_by_round": [
+          167008,
+          132675,
+          102685
+        ],
+        "uncompacted_capacity": 331520
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          23325,
+          21301,
+          19558
+        ],
+        "lanes_by_round": [
+          205370,
+          135764,
+          89428
+        ],
+        "uncompacted_capacity": 663040
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          19558,
+          16727,
+          14370
+        ],
+        "lanes_by_round": [
+          178856,
+          94150,
+          51023
+        ],
+        "uncompacted_capacity": 1326080
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          14370,
+          10455,
+          7423,
+          2194,
+          257,
+          0
+        ],
+        "lanes_by_round": [
+          102046,
+          39078,
+          14993,
+          2766,
+          268,
+          0
+        ],
+        "uncompacted_capacity": 2652160
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 17023520,
+      "compact_at_stage_start_round_slots": 2868320,
+      "compact_after_each_round_slots": 2132921,
+      "ideal_unpadded_round_slots": 1465687,
+      "signed_capacity_choice_slots": 2610720,
+      "compact_before_choice_slots": 595904,
+      "ideal_unpadded_choice_slots": 406365
+    }
+  },
+  "H2": {
+    "explicit": 51794,
+    "signed_root_capacity": 76521,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          51794,
+          51724,
+          51389,
+          50901
+        ],
+        "lanes_by_round": [
+          51794,
+          51724,
+          51389,
+          50901
+        ],
+        "uncompacted_capacity": 76521
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          50901,
+          50277,
+          49537
+        ],
+        "lanes_by_round": [
+          101802,
+          99232,
+          95309
+        ],
+        "uncompacted_capacity": 153042
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          49537,
+          48418,
+          47025
+        ],
+        "lanes_by_round": [
+          190618,
+          172638,
+          151855
+        ],
+        "uncompacted_capacity": 306084
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          47025,
+          44916,
+          42663
+        ],
+        "lanes_by_round": [
+          303710,
+          240952,
+          186061
+        ],
+        "uncompacted_capacity": 612168
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          42663,
+          38992,
+          35729
+        ],
+        "lanes_by_round": [
+          372122,
+          246109,
+          161993
+        ],
+        "uncompacted_capacity": 1224336
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          35729,
+          30467,
+          26346
+        ],
+        "lanes_by_round": [
+          323986,
+          171267,
+          93031
+        ],
+        "uncompacted_capacity": 2448672
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          26346,
+          19260,
+          13729,
+          4241,
+          500,
+          0
+        ],
+        "lanes_by_round": [
+          186062,
+          71504,
+          27528,
+          5316,
+          526,
+          0
+        ],
+        "uncompacted_capacity": 4897344
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 31533338,
+      "compact_at_stage_start_round_slots": 5176330,
+      "compact_after_each_round_slots": 3856625,
+      "ideal_unpadded_round_slots": 2668279,
+      "signed_capacity_choice_slots": 4820760,
+      "compact_before_choice_slots": 1068636,
+      "ideal_unpadded_choice_slots": 739150
+    }
+  },
+  "H3": {
+    "explicit": 21599,
+    "signed_root_capacity": 31968,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          21599,
+          21595,
+          21536,
+          21360
+        ],
+        "lanes_by_round": [
+          21599,
+          21595,
+          21536,
+          21360
+        ],
+        "uncompacted_capacity": 31968
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          21360,
+          21091,
+          20740
+        ],
+        "lanes_by_round": [
+          42720,
+          41262,
+          39576
+        ],
+        "uncompacted_capacity": 63936
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          20740,
+          20256,
+          19685
+        ],
+        "lanes_by_round": [
+          79152,
+          72060,
+          63593
+        ],
+        "uncompacted_capacity": 127872
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          19685,
+          18847,
+          17941
+        ],
+        "lanes_by_round": [
+          127186,
+          101567,
+          78657
+        ],
+        "uncompacted_capacity": 255744
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          17941,
+          16492,
+          15134
+        ],
+        "lanes_by_round": [
+          157314,
+          104479,
+          68849
+        ],
+        "uncompacted_capacity": 511488
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          15134,
+          12932,
+          11111
+        ],
+        "lanes_by_round": [
+          137698,
+          73012,
+          39682
+        ],
+        "uncompacted_capacity": 1022976
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          11111,
+          8059,
+          5764,
+          1811,
+          204,
+          0
+        ],
+        "lanes_by_round": [
+          79364,
+          30490,
+          11740,
+          2266,
+          208,
+          0
+        ],
+        "uncompacted_capacity": 2045952
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 13135648,
+      "compact_at_stage_start_round_slots": 2223360,
+      "compact_after_each_round_slots": 1641234,
+      "ideal_unpadded_round_slots": 1125248,
+      "signed_capacity_choice_slots": 2013984,
+      "compact_before_choice_slots": 458304,
+      "ideal_unpadded_choice_slots": 311717
+    }
+  },
+  "H4": {
+    "explicit": 49387,
+    "signed_root_capacity": 72545,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          49387,
+          49374,
+          49230,
+          48847
+        ],
+        "lanes_by_round": [
+          49387,
+          49374,
+          49230,
+          48847
+        ],
+        "uncompacted_capacity": 72545
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          48847,
+          48346,
+          47584
+        ],
+        "lanes_by_round": [
+          97694,
+          94227,
+          90471
+        ],
+        "uncompacted_capacity": 145090
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          47584,
+          46474,
+          45103
+        ],
+        "lanes_by_round": [
+          180942,
+          164403,
+          144920
+        ],
+        "uncompacted_capacity": 290180
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          45103,
+          43097,
+          40894
+        ],
+        "lanes_by_round": [
+          289840,
+          231237,
+          179278
+        ],
+        "uncompacted_capacity": 580360
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          40894,
+          37567,
+          34569
+        ],
+        "lanes_by_round": [
+          358556,
+          238472,
+          157235
+        ],
+        "uncompacted_capacity": 1160720
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          34569,
+          29513,
+          25385
+        ],
+        "lanes_by_round": [
+          314470,
+          166476,
+          90595
+        ],
+        "uncompacted_capacity": 2321440
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          25385,
+          18547,
+          13306,
+          4025,
+          467,
+          0
+        ],
+        "lanes_by_round": [
+          181190,
+          69574,
+          26734,
+          5088,
+          487,
+          0
+        ],
+        "uncompacted_capacity": 4642880
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 29810850,
+      "compact_at_stage_start_round_slots": 5017026,
+      "compact_after_each_round_slots": 3722317,
+      "ideal_unpadded_round_slots": 2567381,
+      "signed_capacity_choice_slots": 4570272,
+      "compact_before_choice_slots": 1037008,
+      "ideal_unpadded_choice_slots": 711346
+    }
+  },
+  "chunk-0": {
+    "explicit": 92,
+    "signed_root_capacity": 128,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          92,
+          92,
+          90,
+          89
+        ],
+        "lanes_by_round": [
+          92,
+          92,
+          90,
+          89
+        ],
+        "uncompacted_capacity": 128
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          89,
+          89,
+          88
+        ],
+        "lanes_by_round": [
+          178,
+          175,
+          172
+        ],
+        "uncompacted_capacity": 256
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          88,
+          87,
+          86
+        ],
+        "lanes_by_round": [
+          344,
+          320,
+          292
+        ],
+        "uncompacted_capacity": 512
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          86,
+          82,
+          77
+        ],
+        "lanes_by_round": [
+          584,
+          462,
+          354
+        ],
+        "uncompacted_capacity": 1024
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          77,
+          71,
+          63
+        ],
+        "lanes_by_round": [
+          708,
+          427,
+          269
+        ],
+        "uncompacted_capacity": 2048
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          63,
+          56,
+          47
+        ],
+        "lanes_by_round": [
+          538,
+          274,
+          135
+        ],
+        "uncompacted_capacity": 4096
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          47,
+          35,
+          22,
+          5,
+          1,
+          0
+        ],
+        "lanes_by_round": [
+          270,
+          118,
+          36,
+          7,
+          1,
+          0
+        ],
+        "uncompacted_capacity": 8192
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 57216,
+      "compact_at_stage_start_round_slots": 10624,
+      "compact_after_each_round_slots": 7241,
+      "ideal_unpadded_round_slots": 4716,
+      "signed_capacity_choice_slots": 8064,
+      "compact_before_choice_slots": 2176,
+      "ideal_unpadded_choice_slots": 1311
+    }
+  },
+  "chunk-3": {
+    "explicit": 51,
+    "signed_root_capacity": 64,
+    "stages": [
+      {
+        "depth": 0,
+        "sources_by_round": [
+          51,
+          51,
+          51,
+          51
+        ],
+        "lanes_by_round": [
+          51,
+          51,
+          51,
+          51
+        ],
+        "uncompacted_capacity": 64
+      },
+      {
+        "depth": 1,
+        "sources_by_round": [
+          51,
+          51,
+          50
+        ],
+        "lanes_by_round": [
+          102,
+          100,
+          94
+        ],
+        "uncompacted_capacity": 128
+      },
+      {
+        "depth": 2,
+        "sources_by_round": [
+          50,
+          49,
+          48
+        ],
+        "lanes_by_round": [
+          188,
+          171,
+          143
+        ],
+        "uncompacted_capacity": 256
+      },
+      {
+        "depth": 3,
+        "sources_by_round": [
+          48,
+          45,
+          40
+        ],
+        "lanes_by_round": [
+          286,
+          250,
+          202
+        ],
+        "uncompacted_capacity": 512
+      },
+      {
+        "depth": 4,
+        "sources_by_round": [
+          40,
+          37,
+          37
+        ],
+        "lanes_by_round": [
+          404,
+          284,
+          205
+        ],
+        "uncompacted_capacity": 1024
+      },
+      {
+        "depth": 5,
+        "sources_by_round": [
+          37,
+          37,
+          30
+        ],
+        "lanes_by_round": [
+          410,
+          213,
+          104
+        ],
+        "uncompacted_capacity": 2048
+      },
+      {
+        "depth": 6,
+        "sources_by_round": [
+          30,
+          19,
+          14,
+          4,
+          0,
+          0
+        ],
+        "lanes_by_round": [
+          208,
+          77,
+          32,
+          6,
+          0,
+          0
+        ],
+        "uncompacted_capacity": 4096
+      }
+    ],
+    "measure": {
+      "signed_capacity_round_slots": 24512,
+      "compact_at_stage_start_round_slots": 5056,
+      "compact_after_each_round_slots": 3944,
+      "ideal_unpadded_round_slots": 2884,
+      "signed_capacity_choice_slots": 4032,
+      "compact_before_choice_slots": 1088,
+      "ideal_unpadded_choice_slots": 799
+    }
+  }
+}
