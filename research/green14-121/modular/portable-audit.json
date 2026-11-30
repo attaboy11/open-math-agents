@@ -1,0 +1,16 @@
+{
+  "regenerated_three_trees": {
+    "H2.tree": "870502b4392d01ba359302ae2be1bba5e149f1852ad551e654ec2630070b9ebe",
+    "H1.tree": "0eca0716695136dc8c665b6f030ac7b20a7b627ef18e342a49f484aae1433235",
+    "H4.tree": "6a922f094cb33464157e507186131b2b7f988eebc9be27b5188019304e55f0c9"
+  },
+  "search_cpp_sha256": "e8956f5a9617fae1072f31d35b82586824643365b37d41f78bff533e104e603c",
+  "portable_generator_sha256": "f91f2b10cf29d611d2c188702aa09a0c8675c03faf488dcfc29a6c478e8067b8",
+  "module_manifest_sha256": "99eddb174a5e77280f36ab4a9dcefa016a8040f783c67c833c8ee6e09c024d96",
+  "generated_module_count": 80,
+  "all_module_sources_byte_identical": true,
+  "all_imports_resolved_in_manifest_order": true,
+  "generator_output": "Verified 80 generated Lean sources.",
+  "reused_h3_reproduction_input_sha256": "b2a920cb0d839cba4aebe2e4c753e7184ed1d985865c461e66f96c24a97e5dd6",
+  "scope": "Recompiled the archived C++ generator in a fresh directory and regenerated all three trees and 80 module sources. Lean compilation is evidenced by the separate existing kernel run."
+}
