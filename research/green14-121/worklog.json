@@ -5,8 +5,8 @@
   "upstream_submissions": 0,
   "confirmed_solves": 0,
   "unresolved_registry_targets": 1,
-  "measured_closed_worker_seconds": 9045.933,
-  "measured_closed_worker_hours": 2.51276,
+  "measured_closed_worker_seconds": 9363.77,
+  "measured_closed_worker_hours": 2.60105,
   "intervals": [
     {
       "id": 97,
@@ -110,6 +110,27 @@
       "id": 111,
       "worker": "green121-lead",
       "start_ms": 1796043142323,
+      "end_ms": 1796043198076,
+      "status": "closed"
+    },
+    {
+      "id": 112,
+      "worker": "green121-pack-study",
+      "start_ms": 1796043497098,
+      "end_ms": 1796043759182,
+      "status": "closed"
+    },
+    {
+      "id": 113,
+      "worker": "green121-lead",
+      "start_ms": 1796043818712,
+      "end_ms": null,
+      "status": "open"
+    },
+    {
+      "id": 114,
+      "worker": "setup-default-replay",
+      "start_ms": 1796043882375,
       "end_ms": null,
       "status": "open"
     }
