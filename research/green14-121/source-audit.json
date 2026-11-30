@@ -1,0 +1,9 @@
+{
+  "source_sha256": "b02e569de3c59fded7268ad1db95b5938f4241daa7729bfe922e83d171dacbb2",
+  "bytes": 523082,
+  "exact_tree_sha256": "b4421ebf87b6e1cb740c88408f8339f48f34aeb94d51026a74a776adc0cd2be5",
+  "section_theorems": 207,
+  "packed_batches": 2534,
+  "terminal_leaves": 150951,
+  "explicit_splits": 2533
+}

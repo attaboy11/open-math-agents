@@ -1,0 +1,10 @@
+{
+  "upstream": "17fe1269647248def41aa866c50f70464a4a6297",
+  "files": {
+    "FormalConjectures/GreensOpenProblems/14.lean": "6732198534cb591b152be1e5557285ebac74c36b63fc2749b339f5349adbae49",
+    "OMAReductions/R_Green14_W_3_15_R1.lean": "b58d445a638391230c61b910c2aab542dc5d9fe62d972dde2616613799c0fb68",
+    "OMAReductions/R_Green14_W_3_15_R1_H2_R1.lean": "fe9f54fd7051cce407ca8b8cea94a56abf6f3865693054400f215449bef82291",
+    "OMAReductions/R_Green14_W_3_15_R1_H2_R1_H4_R1.lean": "2b89cd177b89146984d24a9af493e5f769e75ef160111eb4ec1d6a29b461411d",
+    "OMAReductions/R_Green14_W_3_15_R1_H2_R1_H4_R1_H4_R1.lean": "e884bcf287ce6b12ea03607d49d6868dd74130bb08ce289b217306cf8ba9d8cb"
+  }
+}

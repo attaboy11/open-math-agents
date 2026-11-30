@@ -1,0 +1,4 @@
+PASS H1.min3.d6.tree: 28171 explicit leaves, 441 packed groups, 54709 stages, 5.85503 sec
+PASS H2.min3.d6.tree: 51794 explicit leaves, 810 packed groups, 100436 stages, 10.9093 sec
+PASS H3.min3.d6.tree: 21599 explicit leaves, 338 packed groups, 41942 stages, 4.4699 sec
+PASS H4.min3.d6.tree: 49387 explicit leaves, 772 packed groups, 95860 stages, 10.4415 sec

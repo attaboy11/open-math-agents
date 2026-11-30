@@ -1,0 +1,68 @@
+{
+  "date_utc": "2026-11-30",
+  "target": "Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2",
+  "distinct_assignments": 1,
+  "upstream_submissions": 0,
+  "confirmed_solves": 0,
+  "unresolved_registry_targets": 1,
+  "measured_closed_worker_seconds": 3225.233,
+  "measured_closed_worker_hours": 0.8959,
+  "intervals": [
+    {
+      "id": 97,
+      "worker": "green121-lead",
+      "start_ms": 1796038348820,
+      "end_ms": null,
+      "status": "open"
+    },
+    {
+      "id": 98,
+      "worker": "green121-generator",
+      "start_ms": 1796038349035,
+      "end_ms": 1796039176372,
+      "status": "closed"
+    },
+    {
+      "id": 99,
+      "worker": "green121-template",
+      "start_ms": 1796038349249,
+      "end_ms": null,
+      "status": "open"
+    },
+    {
+      "id": 100,
+      "worker": "green121-affine",
+      "start_ms": 1796038349471,
+      "end_ms": 1796038993800,
+      "status": "closed"
+    },
+    {
+      "id": 101,
+      "worker": "green121-scout",
+      "start_ms": 1796038349684,
+      "end_ms": 1796038404747,
+      "status": "closed"
+    },
+    {
+      "id": 102,
+      "worker": "green121-implicit",
+      "start_ms": 1796038417992,
+      "end_ms": 1796039476059,
+      "status": "closed"
+    },
+    {
+      "id": 103,
+      "worker": "witness-green121",
+      "start_ms": 1796038431830,
+      "end_ms": null,
+      "status": "unknown"
+    },
+    {
+      "id": 104,
+      "worker": "green121-structure",
+      "start_ms": 1796038509636,
+      "end_ms": 1796039150073,
+      "status": "closed"
+    }
+  ]
+}

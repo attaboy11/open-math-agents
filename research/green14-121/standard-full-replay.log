@@ -1,0 +1,4 @@
+PASS H1.tree: 74549 explicit leaves, 1165 packed groups, 17475 stages, 2.22421 sec
+PASS H2.tree: 136666 explicit leaves, 2136 packed groups, 32040 stages, 4.21807 sec
+PASS H3.tree: 58499 explicit leaves, 915 packed groups, 13717 stages, 1.87104 sec
+PASS H4.tree: 134261 explicit leaves, 2098 packed groups, 31470 stages, 4.27951 sec

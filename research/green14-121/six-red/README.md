@@ -1,0 +1,11 @@
+# Six-red obstructions to avoiding a red 3-AP and a blue 15-AP
+
+The six red positions 14, 16, 17, 23, 25 and 28 force every multiple of 3 from 0 through 42 blue. Each of the fifteen positions would complete a red three-term arithmetic progression with two of the six if colored red. The resulting blue progression is also forbidden. The same reasoning applies after any translation and positive integer dilation that fits on the board.
+
+On positions 0 through 62 we enumerated every 3-AP-free five- and six-element red set, then searched for fifteen-term rows forced blue directly by red pairs within that interval. We normalized by requiring the first red or the first blue to be zero. This found zero five-red records and 27 six-red records. A record specifies a blue row and the red set, and the bound on the interval is part of the result.
+
+On the 218-position board the 27 records generate 7,954 distinct clauses. After imposing blue 108 through 120, red 121 and blue 217, 130 unsatisfied clauses have five remaining literals and 4,852 have six. On all 4,275 endpoint-blocking six-red seeds surviving ordinary unit propagation in the original formula, the strengthened formula yields exactly the same assignment to every variable. The test covers one layer of a proof search. A reduction in full proof size has yet to be demonstrated.
+
+Run `python3 verify.py` with a C++20 compiler to reproduce the five- and six-red enumeration, verify the red pairs, regenerate the exact base DIMACS and compare the seed propagation results. Temporary outputs are deleted after checking. To check the generic theorem, run `lake env lean /absolute/path/to/SixPatterns.lean` from the pinned formal-conjectures project. Lean 4.33.1 reports that `OMA.EndpointSix.sixPattern_rule` depends on propext and Quot.sound.
+
+PanPapag identified the 4,275 endpoint-blocking seeds and tested single-position splits. The finite affine proof checker reuses attaboy11’s earlier nine- and ten-red prefix templates. The earlier board certificate and the project team’s discussion give the provenance of the p=121 instance. [PanPapag’s notes](https://lefttosolve.com/p/Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2) · [Board archive](https://github.com/attaboy11/open-math-agents/tree/091f576089cbd3ff426aaa25a9958372a8622f5a/research/green14-120)
