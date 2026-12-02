@@ -1,0 +1,41 @@
+{
+  "accepted": true,
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "modules": {
+    "OMAStatements/S_opg_seymours_self_minor_conjecture": {
+      "sha256": "7d8e65c0967d96da84107f018565f4727eb651d8d3a0e498f345868ce1fbb1a4",
+      "exit_code": 0,
+      "seconds": 4.302
+    },
+    "MinorCertificate": {
+      "sha256": "f7c1b80e554b85674c4122907c7c5b67479f468a9fe7570682a4238368cccbed",
+      "exit_code": 0,
+      "seconds": 4.34
+    },
+    "Vicinal": {
+      "sha256": "7ed912caac1cfb2dac51ab9f7eb3f5b437a1103f606e35172d180f0f95ec7372",
+      "exit_code": 0,
+      "seconds": 1.118
+    },
+    "VicinalMinor": {
+      "sha256": "3e365c6e8881b4e3a79ea7da7e0f528c444cf355291c81818d29f23e74f6115f",
+      "exit_code": 0,
+      "seconds": 4.485
+    },
+    "Guard": {
+      "sha256": "26cd1ddbbe027439434511ecfc61779d90380a1ecd959563e37354a49c4906c2",
+      "exit_code": 0,
+      "seconds": 4.432
+    }
+  },
+  "axioms": {
+    "independent_guard": "propext, Classical.choice, Quot.sound",
+    "SeymourCertificates.proper_of_vicinal_chain": "propext, Classical.choice, Quot.sound",
+    "SeymourCertificates.vicinal_shift": "propext, Classical.choice, Quot.sound",
+    "SeymourCertificates.proper_of_injective_hom": "propext, Classical.choice, Quot.sound"
+  },
+  "scope": "Every simple graph admitting an injective infinite vicinal chain has a proper self-minor; full countable statement and registered alternatives remain open.",
+  "statement_blob": "1562bc95014f42f89d6d080b4826dce74e812a52",
+  "registered_statement_has_sorry": true,
+  "guard_uses_registered_main": false
+}
