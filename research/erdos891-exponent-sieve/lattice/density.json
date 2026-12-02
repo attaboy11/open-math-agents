@@ -1,0 +1,10 @@
+{
+  "primes_11_through_cutoff": 283142,
+  "cutoff": 4000000,
+  "fixed_point_scale": 10000000000000000000000000000,
+  "partial_survival_lo_numerator": 9113926408085250625584529748,
+  "partial_survival_hi_numerator": 9113926408085250625584812890,
+  "tail_sum_upper_bound": "3627027/25025000000000",
+  "removed_density_lower_rounded_down": "0.088607359191",
+  "removed_density_upper_rounded_up": "0.088607491285"
+}

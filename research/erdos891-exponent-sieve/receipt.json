@@ -1,0 +1,23 @@
+{
+  "accepted_locally": true,
+  "subject": "conditional supplementary lemmas, not the full registered problem",
+  "source_sha256": {
+    "Audit.lean": "b5f2db6bc34de6dbe70b6e1f3131af6712ebbd1e07241263354f0641f8057034",
+    "ExponentPower.lean": "53c9cb36d78dce9e45ae09851291db6c5e38084f99c379947e9b5ef1738fc7ef",
+    "ExponentWindow.lean": "dd57e2c73b5df4c9fe1b3e8895562df9a7e78e892683d2e885658538ea22d0ca",
+    "FormalConjectures/ErdosProblems/891.lean": "96ba04689528fb1fecdf5c30940ea3be49dbc01eef0aadc43eaf2e70eeb6b51e",
+    "FormalConjectures/Wikipedia/Dickson.lean": "b4b59de67fad53cc7ed46b1e8e850cc5f55181e01ba1e374cb46f797350715d6",
+    "H1Proof.lean": "8598db19bb11c4db350544a3ac17a5fcdb50f65969891f11dd0f7247e9f91365",
+    "OMAReductions/R_Erdos891_erdos_891_variants_case_k_2_R1.lean": "7d871db415033908f6303d3b4d173da7f38a0cc7c1263dfb51baf0875f35bb9a",
+    "OMAReductions/R_Erdos891_erdos_891_variants_case_k_2_R1_H3_R1.lean": "aaf54027db7c904220d903f30f15187172b981e77b4d6a0bebdf5678c70c3219",
+    "OMAReductions/R_Erdos891_erdos_891_variants_case_k_2_R1_H3_R1_H1_R1.lean": "85c9876a55645680a5a460f21b225af2f95244a9c65ec7132ca53eb8a75bd16f",
+    "OddCenters.lean": "838f9758c5d76b87438d102b9560c0685688f926f3acce5aab1de37dd127da2a"
+  },
+  "axioms": {
+    "OMA.solution": "propext, Classical.choice, Quot.sound",
+    "SevenWindow.coprime_of_prime_pred_smooth": "propext, Classical.choice, Quot.sound",
+    "SevenWindow.three_left_witnesses": "propext, Classical.choice, Quot.sound",
+    "SevenWindow.window_of_exponent_gcd": "propext, Classical.choice, Quot.sound",
+    "SevenWindow.window_odd_center": "propext, Classical.choice, Quot.sound"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "cutoff": 1000000,
+  "fixed_point_scale": 100000000000000000000000000000000,
+  "finite_ratio_numerator_interval": [
+    99960029658719058163295534628963,
+    99960029658719058163295534707457
+  ],
+  "finite_zeta_numerator_interval": [
+    164493306684872643630574849498014,
+    164493306684872643630574850497918
+  ],
+  "removed_density_lower_rounded_down": "0.08860740152401349518",
+  "removed_density_upper_rounded_up": "0.08860740152401349658"
+}

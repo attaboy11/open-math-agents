@@ -1,0 +1,145 @@
+{
+  "checked_utc": "2026-12-02T05:32:03.181317+00:00",
+  "new_registered_assignments": 0,
+  "distinct_named_requests_refused": 2,
+  "existing_research_targets": [
+    "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+    "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2"
+  ],
+  "new_upstream_submissions": 0,
+  "new_credited_proof_steps": 0,
+  "confirmed_author_proof_steps_total": 1,
+  "confirmed_author_reductions_total": 3,
+  "total_completed_worker_seconds": 2081.154,
+  "measurement_scope": "Timed work only. Interval 129 includes cross-target analysis and review. Rates per newly assigned target are undefined for this run.",
+  "intervals": [
+    {
+      "id": 119,
+      "worker": "a275598-witness",
+      "target": "oeis-a275598.R1.H3",
+      "start_ms": 1796188551297,
+      "end_ms": 1796188582678,
+      "status": "closed"
+    },
+    {
+      "id": 120,
+      "worker": "xor",
+      "target": "oeis-a275598.R1.H3",
+      "start_ms": 1796188576351,
+      "end_ms": 1796188594892,
+      "status": "closed"
+    },
+    {
+      "id": 121,
+      "worker": "setup",
+      "target": "oeis-a275598.R1.H3",
+      "start_ms": 1796188588224,
+      "end_ms": 1796188595833,
+      "status": "closed"
+    },
+    {
+      "id": 122,
+      "worker": "dec2-layers-oeis-a227578",
+      "target": "oeis-a227578.R1.H2",
+      "start_ms": 1796188604846,
+      "end_ms": 1796188663200,
+      "status": "closed"
+    },
+    {
+      "id": 123,
+      "worker": "erdos891-exponent-witness",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188712106,
+      "end_ms": 1796188808196,
+      "status": "closed"
+    },
+    {
+      "id": 124,
+      "worker": "dec2-891-window",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188715613,
+      "end_ms": 1796188902199,
+      "status": "closed"
+    },
+    {
+      "id": 125,
+      "worker": "xor",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188726534,
+      "end_ms": 1796188874593,
+      "status": "closed"
+    },
+    {
+      "id": 126,
+      "worker": "setup",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188740951,
+      "end_ms": 1796188805868,
+      "status": "closed"
+    },
+    {
+      "id": 127,
+      "worker": "erdos396-radix-witness",
+      "target": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "start_ms": 1796188808225,
+      "end_ms": 1796189011987,
+      "status": "closed"
+    },
+    {
+      "id": 128,
+      "worker": "setup",
+      "target": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "start_ms": 1796188827794,
+      "end_ms": 1796188879012,
+      "status": "closed"
+    },
+    {
+      "id": 129,
+      "worker": "dec2-crt-lead",
+      "target": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "start_ms": 1796188830118,
+      "end_ms": 1796189450854,
+      "status": "closed"
+    },
+    {
+      "id": 130,
+      "worker": "setup",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188879049,
+      "end_ms": 1796188940373,
+      "status": "closed"
+    },
+    {
+      "id": 131,
+      "worker": "xor",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188886395,
+      "end_ms": 1796188979068,
+      "status": "closed"
+    },
+    {
+      "id": 132,
+      "worker": "setup",
+      "target": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "start_ms": 1796188940413,
+      "end_ms": 1796189155086,
+      "status": "closed"
+    },
+    {
+      "id": 133,
+      "worker": "xor",
+      "target": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1",
+      "start_ms": 1796188985758,
+      "end_ms": 1796189043730,
+      "status": "closed"
+    },
+    {
+      "id": 134,
+      "worker": "setup",
+      "target": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "start_ms": 1796189318925,
+      "end_ms": 1796189486184,
+      "status": "closed"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "old_period": 2520,
+  "old_candidate_pairs": 705600,
+  "old_value_prime_cutoff": 200000,
+  "old_decreasing_rows": {
+    "11": 282240,
+    "17": 141120,
+    "31": 84672,
+    "41": 70560,
+    "43": 50400,
+    "71": 46080,
+    "127": 41568,
+    "181": 39424,
+    "421": 38176
+  },
+  "old_surviving_pairs": 38176,
+  "old_pairs_sha256": "bdd2793fdc934b3d4f01d43ef430e61337acb27d7188f92a6ab56e91055be7bd",
+  "forms_in_order": [
+    "s",
+    "M/2",
+    "M/3"
+  ],
+  "excluded_residues_uv": {
+    "11": [
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "13": [
+      [
+        0,
+        6
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "17": [
+      [
+        0,
+        8
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  "lifts_per_old_pair": 5909761,
+  "remaining_lifts_per_old_pair": 5602168,
+  "eliminated_lifts_per_old_pair": 307593,
+  "conditional_eliminated_fraction": "2151/41327",
+  "examples_outside_512_box": {
+    "M/2": {
+      "u": 575,
+      "v": 874,
+      "a/11": 209,
+      "b/11": 318
+    },
+    "M/3": {
+      "u": 605,
+      "v": 514,
+      "a/11": 220,
+      "b/11": 187
+    },
+    "s": {
+      "u": 605,
+      "v": 544,
+      "a/11": 110,
+      "b/11": 99
+    }
+  }
+}

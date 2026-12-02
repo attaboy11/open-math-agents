@@ -1,0 +1,111 @@
+[
+  {
+    "M": 12,
+    "k": 2,
+    "prime_depth_pairs": [
+      [
+        5,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "period": 148225,
+    "counts_by_number_of_failed_primes": [
+      60976,
+      64731,
+      20574,
+      1944
+    ],
+    "full_period_brute_force": true
+  },
+  {
+    "M": 4,
+    "k": 1,
+    "prime_depth_pairs": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "period": 165375,
+    "counts_by_number_of_failed_primes": [
+      83353,
+      65382,
+      15488,
+      1152
+    ],
+    "full_period_brute_force": true
+  },
+  {
+    "M": 18,
+    "k": 3,
+    "prime_depth_pairs": [
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "period": 5929,
+    "counts_by_number_of_failed_primes": [
+      3201,
+      2344,
+      384
+    ],
+    "full_period_brute_force": true
+  },
+  {
+    "M": 12,
+    "k": 2,
+    "prime_depth_pairs": [
+      [
+        5,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        17,
+        2
+      ]
+    ],
+    "period": 615969217989125,
+    "counts_by_number_of_failed_primes": [
+      338489569355000,
+      220109980379700,
+      51589830973410,
+      5503532392107,
+      271305091980,
+      4999796928
+    ],
+    "full_period_brute_force": false
+  }
+]

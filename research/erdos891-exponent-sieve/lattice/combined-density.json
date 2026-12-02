@@ -1,0 +1,10 @@
+{
+  "old_survivor_sha256": "bdd2793fdc934b3d4f01d43ef430e61337acb27d7188f92a6ab56e91055be7bd",
+  "old_surviving_residue_pairs": 38176,
+  "fully_removed_by_prime_7": 864,
+  "remaining_old_residue_pairs": 37312,
+  "residual_proportion": "1166/1193",
+  "fraction_of_old_survivors_eliminated_by_all_three_gcd_tests_lower": "0.109234057147",
+  "fraction_of_old_survivors_eliminated_by_all_three_gcd_tests_upper": "0.109234057148",
+  "certified_window_property_lower_density_over_all_exponent_pairs": "0.994645080524"
+}

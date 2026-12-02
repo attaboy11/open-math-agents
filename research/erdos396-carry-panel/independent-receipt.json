@@ -1,0 +1,118 @@
+{
+  "accepted": true,
+  "carry_correlation_source": "https://github.com/attaboy11/open-math-agents/blob/accfbb14e3f90683d2a63aab803d89387d85795f/research/carry-correlation/CarryCorrelation.lean",
+  "scope": "Exact two-coprime-period finite-depth count on one full joint period. Brute-force samples with three primes are separate numerical checks.",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "CarryCorrelation": {
+      "source_sha256": "0fb2d4c877044c9d8fecfefdb7cc5096a9e908e0c06f003480fe4df4d6d57b96",
+      "exit_code": 0,
+      "wall_seconds": 2.178
+    },
+    "Radix": {
+      "source_sha256": "8262c01a3d8164f159276566f1e302aae20d59e7b94a7d09106969cd3250a300",
+      "exit_code": 0,
+      "wall_seconds": 4.789
+    },
+    "CRTProduct": {
+      "source_sha256": "f7935954b3535e64802289ce64e16683a07c78d90f6145ab2356fe014ccde08c",
+      "exit_code": 0,
+      "wall_seconds": 4.759
+    },
+    "CarryBridge": {
+      "source_sha256": "375391fada2fd629a51274a313db89929c6b6257215dd6372b937ae4ef5d4c6a",
+      "exit_code": 0,
+      "wall_seconds": 4.389
+    },
+    "Panel": {
+      "source_sha256": "b0dd454dd79391d73acd4e48aaf76b6677c77528390ee96d40e084d663b6940e",
+      "exit_code": 0,
+      "wall_seconds": 4.576
+    },
+    "Guard": {
+      "source_sha256": "329e63b37fdac0eda88fdeea1c880333fa122e34853963a250baf31cadbcfc18",
+      "exit_code": 0,
+      "wall_seconds": 4.478
+    }
+  },
+  "axioms": {
+    "CarryPanel.goodStarts_card": "propext, Classical.choice, Quot.sound",
+    "audit_good_starts_card": "propext, Classical.choice, Quot.sound"
+  },
+  "direct_full_period_counts": [
+    {
+      "M": 12,
+      "k": 2,
+      "pairs": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "period": 148225,
+      "counts": [
+        60976,
+        64731,
+        20574,
+        1944
+      ]
+    },
+    {
+      "M": 4,
+      "k": 1,
+      "pairs": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "period": 165375,
+      "counts": [
+        83353,
+        65382,
+        15488,
+        1152
+      ]
+    },
+    {
+      "M": 18,
+      "k": 3,
+      "pairs": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ]
+      ],
+      "period": 5929,
+      "counts": [
+        3201,
+        2344,
+        384
+      ]
+    }
+  ],
+  "counts_source_sha256": "ea0bf58ca071d91b1618db910ef3b67c2d939f5b19896cf55df8e7e2020ce2c1",
+  "large_five_prime_row": "not brute-forced",
+  "reproduce": "python3 independent/replay.py"
+}
