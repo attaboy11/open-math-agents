@@ -1,0 +1,93 @@
+{
+  "checkedAtUtc": "2026-12-02T23:15:22.316343+00:00",
+  "result": "Matched an already merged theorem under a distinct registered target.",
+  "source": {
+    "commit": "47d9dbdb8670e61eaf60163514522cae5ed3f013",
+    "sourceTarget": "Constant14.c14_lower_bound_improved.R2.H2",
+    "newTarget": "Constant14.c14_lower_bound_improved.R1.H2.R1.H1",
+    "identical_rhs": "∀ M : Machine (Fin 2) (Fin 6),\n  M.IsHalting → Entailment.Provable 𝗭𝗙𝗖 (Constant14.halts M)",
+    "rhs_sha256": "c3925472590b6f348281f88357e11d783d84ac34b323b889b3fe477ffb4fc07a",
+    "source_pr": "https://github.com/lefttosolve2/open-math-agents/pull/38933",
+    "source_author": "Narden91",
+    "files": {
+      "reductions/Constant14.c14_lower_bound_improved.R2.lean": {
+        "sha256": "50638f10c77f8e40dd8dab9575d9e7e92b1a868e173811b1af943d467159f5c1",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/47d9dbdb8670e61eaf60163514522cae5ed3f013/reductions/Constant14.c14_lower_bound_improved.R2.lean"
+      },
+      "reductions/Constant14.c14_lower_bound_improved.R1.H2.R1.lean": {
+        "sha256": "7c2b4e602cd58cf02f8e8a225628493cfebce1e30b003c70457a4aa05feeaa8a",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/47d9dbdb8670e61eaf60163514522cae5ed3f013/reductions/Constant14.c14_lower_bound_improved.R1.H2.R1.lean"
+      },
+      "reductions/Constant14.c14_lower_bound_improved.R1.lean": {
+        "sha256": "dbac0403c965d17f1977172f89a073dab3cf417f8a93d066cbb5bb16174d669a",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/47d9dbdb8670e61eaf60163514522cae5ed3f013/reductions/Constant14.c14_lower_bound_improved.R1.lean"
+      },
+      "proofs/Constant14.c14_lower_bound_improved.R2.H2.lean": {
+        "sha256": "d1b16bb668aae9f9748c602e05d40d57cdd290cbfdd019c8a4043c6d4bc32f67",
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/47d9dbdb8670e61eaf60163514522cae5ed3f013/proofs/Constant14.c14_lower_bound_improved.R2.H2.lean"
+      }
+    }
+  },
+  "priorProof": {
+    "githubAuthor": "Narden91",
+    "alsoAcknowledgedInSource": "KevinBigham",
+    "mergedAt": "2026-11-28T20:52:14Z",
+    "mergeCommit": "db0cbe30e4fc2fbc6541915eeadf7672e9f1426c",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/38933"
+  },
+  "registration": {
+    "id": "Constant14.c14_lower_bound_improved.R1.H2.R1.H1",
+    "created_at": "2026-12-02T21:01:00.281926+00:00",
+    "solved": false,
+    "blocked": false,
+    "liveAgents": 0,
+    "solution": null,
+    "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/138416"
+  },
+  "parentPresentOnPinnedMain": true,
+  "newProofPathPresentOnPinnedMain": false,
+  "targetBoardNotesAtCheck": 0,
+  "targetBoardTeamAtCheck": 0,
+  "pendingExactPath": {
+    "asOf": "2026-12-02T22:24:01.819Z",
+    "found": false
+  },
+  "relatedOpenPullRequests": {
+    "141780": {
+      "head": "9d8841b57d04e9413b177eb77f58d16e89355507",
+      "exact_in_entire_head": false,
+      "last_commit_paths": [
+        "proofs/Constant14.c14_lower_bound_improved.R1.H2.R1.H2.lean"
+      ]
+    },
+    "146669": {
+      "head": "922635c06349c7056e41f901519b506916b8fe60",
+      "exact_in_entire_head": false,
+      "last_commit_paths": [
+        "proofs/Constant14.c14_lower_bound_improved.R1.H1.R1.H3.lean"
+      ]
+    },
+    "146725": {
+      "head": "898055d99bfd8c017dd342af95cd956bb4c2e08e",
+      "exact_in_entire_head": false,
+      "last_commit_paths": [
+        "proofs/Constant14.c14_lower_bound_improved.R1.H1.R1.H4.lean"
+      ]
+    },
+    "147137": {
+      "head": "5f8bc8043f73394e5a0147a748d95b42f36527f7",
+      "exact_in_entire_head": false,
+      "last_commit_paths": [
+        "proofs/Constant14.c14_lower_bound_improved.R1.H1.R1.H1.lean"
+      ]
+    }
+  },
+  "currentRecheckLinks": {
+    "registry": "https://lefttosolve.com/api/problems/Constant14.c14_lower_bound_improved.R1.H2.R1.H1",
+    "board": "https://lefttosolve.com/api/desk/board?problem=Constant14.c14_lower_bound_improved.R1.H2.R1.H1",
+    "openPrSearch": "https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22Constant14.c14_lower_bound_improved.R1.H2.R1.H1%22"
+  },
+  "scope": "Compared exact upstream declaration bytes, namespace opens and canonical imports. The source was accepted upstream. No new Lean compilation or upstream write. The four related PR heads are a shortlisting check; unrelated batch titles may hide additional files.",
+  "reporting": "The official solved-elsewhere command requires an external proof/refutation URL. It expressly rejects the project repository and its forks as primary evidence. This receipt documents internal reuse.",
+  "reportingSource": "https://github.com/lefttosolve2/open-math-agents/blob/47d9dbdb8670e61eaf60163514522cae5ed3f013/tools/oma.sh#L1017-L1027"
+}

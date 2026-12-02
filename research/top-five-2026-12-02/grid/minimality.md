@@ -1,0 +1,28 @@
+# Why four ordered points always fit a prescribed horizontal grid
+
+Consider a general-position configuration, ordered by strictly increasing horizontal coordinates. Its orientation signs can be realized at *any* prescribed strictly increasing horizontal coordinates if it has at most four points. Five is therefore a lower bound for an obstruction to equally spaced horizontal coordinates.
+
+For four points write their original consecutive horizontal gaps as `a,b,c>0`, their consecutive segment slopes as `p,q,r`, and their consecutive slope increments as `A=q-p`, `B=r-q`. Twice the signed triangle area has the sign of the difference of the two consecutive secant slopes. Thus for triples `012,123,013,023` the relevant quantities, up to positive scaling, are
+
+```
+A,  B,  A+c/(b+c)*B,  B+a/(a+b)*A.
+```
+
+If `A` and `B` have the same sign then all four agree. Otherwise put `t=-B/A>0`. The signs for `013` and `023`, after dividing by `A`, change at `t=(b+c)/c>1` and `t=a/(a+b)<1`, respectively. The two thresholds are always strictly ordered. As `t` increases, their ordered signs run through `(+,+)`, `(+,-)`, `(-,-)`. General position excludes zero values. On a new grid choose `A'` of the same sign as `A` and `t'` in the corresponding one of its three open intervals. Take `B'=-t'A'`, set the first slope to 0, and obtain the heights by summing each consecutive slope times its horizontal gap. If `A,B` originally had the same sign, choose `A'=B'` of that sign instead. This constructs all four required signs. For an integer or rational new grid, the parameters can be taken rational, and a common positive scaling of the heights makes them integers when desired.
+
+With at most three points the only possible orientation condition can be met by selecting the sign of a single slope increment. This proves the lower bound without enumeration.
+
+## Five ordered points always fit any prescribed grid
+
+Fix a sign declaration for each of the ten increasing triples of five labeled points. Its realizability is independent of the strictly increasing grid `x=(x₀,…,x₄)`. In particular, **an obstruction to equal spacing requires at least six points**.
+
+For a triple `i<j<k`, its oriented area is the dot product of the vector of heights with the vector `rᵢⱼₖ` having coefficients `xₖ−xⱼ`, `xᵢ−xₖ`, `xⱼ−xᵢ` at positions `i,j,k`, respectively, and zero elsewhere. This row annihilates both `1` and `x`. Multiply each row by the declared sign, so the desired inequalities all have the form `r·y>0`. Each height vector can have its first and last coordinates made zero by subtracting an affine function of `x`. Use `v` for the middle three entries of a row. Deleting the two endpoint coordinates is injective on the row space: a vector on the two endpoints annihilating `1,x` must vanish. The full row list has rank three, since vanishing area on each consecutive triple forces the heights to be affine.
+
+Each pair of distinct rows is independent: their three-element supports differ and each coefficient on the support is nonzero. Consider any three distinct rows. If their union consists of four labels, they belong to a space of dimension two (the rows on those four labels that annihilate `1,x`), so their determinant vanishes on every grid. If their union includes all five labels, their nine nonzero entries together cannot cover every label twice. A singleton coordinate in a linear relation forces the coefficient of its unique row to be zero. The remaining pair is independent. Their determinant in the three middle coordinates therefore never vanishes. The determinant is continuous, and the region of strictly increasing grids is convex. Hence the signs of **all** three-row determinants, including zero, agree on any two grids. This argument is unaffected by the predetermined signs on the rows.
+
+For completeness, these determinant signs determine feasibility of the strict inequalities. If infeasible, Gordan's alternative gives a nonzero nonnegative relation among the signed rows. This instance of the alternative also follows by taking the point of the compact convex hull of the rows closest to the origin: if it is nonzero its dot product with each row is at least its squared norm, giving a feasible height vector. Choose a positive relation of inclusion-minimal support. Its space of relations is one-dimensional: otherwise subtract a suitable multiple of an independent relation until one coefficient first reaches zero; the other coefficients stay nonnegative and cannot all vanish. Its support therefore consists of three or four rows (all pairs are independent and the ambient dimension is three).
+
+* For four rows of rank three, the unique relation has coefficients proportional to their alternating signed three-row determinants, omitting each successive row. With a positive minimal relation these coefficients are all nonzero and have one sign. The same cofactor formula has exactly those signs on the other grid.
+* For three rows of rank two, choose a fourth row outside their plane, possible since the whole list spans three dimensions. The four-row cofactor relation just described has zero coefficient on the fourth row and same-sign nonzero coefficients on the original three. The same signs, including the zero, recur on the other grid.
+
+Thus infeasibility on either grid implies infeasibility on the other. The contrapositive transfers every realizable strict sign pattern. On an integer or rational grid, a feasible real height vector can be approximated by rational heights because the finitely many inequalities are strict. A common positive denominator then gives integer heights. The result concerns ordered signs for this specified labeling, with the horizontal coordinates required to be strictly increasing.

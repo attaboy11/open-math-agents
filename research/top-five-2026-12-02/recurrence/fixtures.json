@@ -1,0 +1,238 @@
+{
+  "polynomial_order": "ascending powers of X",
+  "recurrence": "sum_j (c_j + s_j*n)*[X^(n-j)]G = 0, pairs [c_j,s_j] by increasing lag j",
+  "targets": [
+    {
+      "target": "oeis-a025577",
+      "role": "example",
+      "oeis_offset": 1,
+      "registered_min_n": 3,
+      "A": [
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "P": [
+        1,
+        -2,
+        -3
+      ],
+      "D": [
+        1,
+        -4,
+        3
+      ],
+      "recurrence_constant_slope_by_lag": [
+        [
+          1,
+          -1
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -7,
+          1
+        ],
+        [
+          9,
+          -3
+        ]
+      ],
+      "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/13536",
+      "registered_url": "https://lefttosolve.com/p/oeis-a025577",
+      "statement_path": "statements/oeis-a025577.lean",
+      "proof_path": "proofs/oeis-a025577.lean",
+      "normalization": "Use S=(1\u22123X)\u00b7T, where T\u00b2(1\u22123X)=1+X. The displayed D, A, B, P are exactly the transformed inputs of key.",
+      "registered_result": "proof",
+      "registry_kind": "known"
+    },
+    {
+      "target": "oeis-a166078",
+      "role": "example",
+      "oeis_offset": 0,
+      "registered_min_n": 3,
+      "A": [
+        3,
+        -3
+      ],
+      "B": [
+        -1
+      ],
+      "P": [
+        1,
+        6,
+        -7
+      ],
+      "D": [
+        2,
+        -6,
+        4
+      ],
+      "recurrence_constant_slope_by_lag": [
+        [
+          0,
+          1
+        ],
+        [
+          -10,
+          4
+        ],
+        [
+          34,
+          -19
+        ],
+        [
+          -28,
+          14
+        ]
+      ],
+      "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/13759",
+      "registered_url": "https://lefttosolve.com/p/oeis-a166078",
+      "statement_path": "statements/oeis-a166078.lean",
+      "proof_path": "proofs/oeis-a166078.lean",
+      "normalization": "Expand 2(1\u2212X)(1\u22122X) in the registered statement; the equation is the input of key.",
+      "registered_result": "proof",
+      "registry_kind": "known"
+    },
+    {
+      "target": "oeis-a158495",
+      "role": "example",
+      "oeis_offset": 0,
+      "registered_min_n": 3,
+      "A": [
+        1,
+        -4
+      ],
+      "B": [
+        1
+      ],
+      "P": [
+        1,
+        -4
+      ],
+      "D": [
+        2,
+        -4
+      ],
+      "recurrence_constant_slope_by_lag": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -6
+        ],
+        [
+          -12,
+          8
+        ]
+      ],
+      "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/13671",
+      "registered_url": "https://lefttosolve.com/p/oeis-a158495",
+      "statement_path": "statements/oeis-a158495.lean",
+      "proof_path": "proofs/oeis-a158495.lean",
+      "normalization": "Direct normalized registered equation. The registered homogeneous recurrence starts at n=3.",
+      "registered_result": "proof",
+      "registry_kind": "open"
+    },
+    {
+      "target": "oeis-a189176",
+      "role": "held_out",
+      "oeis_offset": 0,
+      "registered_min_n": 3,
+      "A": [
+        1,
+        -5,
+        4
+      ],
+      "B": [
+        -1,
+        5
+      ],
+      "P": [
+        1,
+        -4
+      ],
+      "D": [
+        0,
+        2,
+        -8
+      ],
+      "recurrence_constant_slope_by_lag": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          -30,
+          20
+        ]
+      ],
+      "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/49040",
+      "registered_url": "https://lefttosolve.com/p/oeis-a189176",
+      "statement_path": "statements/oeis-a189176.lean",
+      "proof_path": "proofs/oeis-a189176.lean",
+      "normalization": "B is nonconstant and D(0)=0. The registered homogeneous recurrence starts at n=3.",
+      "registered_result": "proof",
+      "registry_kind": "open"
+    },
+    {
+      "target": "oeis-a226316",
+      "role": "held_out_conjugation",
+      "oeis_offset": 0,
+      "registered_min_n": 4,
+      "A": [
+        1,
+        4,
+        -4
+      ],
+      "B": [
+        -1
+      ],
+      "P": [
+        1,
+        -8,
+        8
+      ],
+      "D": [
+        0,
+        8,
+        -8
+      ],
+      "recurrence_constant_slope_by_lag": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          -20,
+          16
+        ],
+        [
+          16,
+          -8
+        ]
+      ],
+      "proof_pr": "https://github.com/lefttosolve2/open-math-agents/pull/13561",
+      "registered_url": "https://lefttosolve.com/p/oeis-a226316",
+      "statement_path": "statements/oeis-a226316.lean",
+      "proof_path": "proofs/oeis-a226316.lean",
+      "normalization": "The source key actually takes (2+2S)G=3+S. Multiplying by (1\u2212S) and dividing by 2 produces the displayed polynomial D.",
+      "registered_result": "proof",
+      "registry_kind": "known"
+    }
+  ]
+}

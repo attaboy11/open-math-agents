@@ -1,0 +1,20 @@
+{
+  "purpose": "Contributor-method research and offline replay. No new upstream assignment.",
+  "new_upstream_assigned_proof_targets": 0,
+  "new_upstream_proof_submissions": 0,
+  "confirmed_new_upstream_solves": 0,
+  "completed_directed_intervals": [
+    {
+      "id": 160,
+      "status": "closed",
+      "seconds": 606.332
+    }
+  ],
+  "timing_scope": "The directly tracked interval is for the primary researcher. Other parallel reading and review are outside this time figure. An accepted-solves rate for this retrospective study is undefined.",
+  "proof_replays": {
+    "matched_first_order_ODEs": 30,
+    "symbolically_checked_registered_recurrences": 5,
+    "complete_Lean_replacement": 1
+  },
+  "grid_experiment": "The smallest labeled obstruction to prescribing equal horizontal gaps has six points. See the exact scope and finite receipts in grid/."
+}

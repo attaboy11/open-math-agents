@@ -1,0 +1,73 @@
+{
+  "comparison": "The previous methods report was sampled at 2026-11-29 15:00 UTC.",
+  "verified_merged_proofs": [
+    {
+      "author": "marcusbuffett",
+      "pr": 127864,
+      "merged_at_utc": "2026-12-02T05:19:25Z",
+      "merge_commit": "7cce18c9514a7bd246644521a39f85bfada67ae8",
+      "pr_head": "5300d9e3a9dfc9dcc7086ce1c954bf20658874b6",
+      "path": "proofs/mo-140084.lean",
+      "sha256": "7b07535051ec4e981d8c45953611880d71fc1222d9f4a7f52cfdac707adbedb0",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/127864",
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/7cce18c9514a7bd246644521a39f85bfada67ae8/proofs/mo-140084.lean#L5-L33",
+      "evidence": "For arbitrary a,b and f : ℂ → ℂ, the interval integrals of f(fract x) and f(F x) agree. F is defined using the principal complex logarithm. The proof first proves principalFract for each real x.",
+      "method": "The proof chooses z with imaginary part π−2π·fract(x), proves −π < Im(z) ≤ π using 0 ≤ fract(x) < 1, and removes integer multiples of 2πi inside the exponential. Complex.log_exp then gives the pointwise identity and simp only [principalFract] finishes the integral.",
+      "application": "For an equality under an arbitrary function or an integral, look for a pointwise canonical form before attempting analytic manipulations. Check both endpoints of the chosen branch.",
+      "formal_statement_url": "https://github.com/lefttosolve2/open-math-agents/blob/b7f04f704a417461062c9ed6494aa6c2a6134e1d/statements/mo-140084.lean#L15-L22"
+    },
+    {
+      "author": "Genbox",
+      "pr": 76926,
+      "merged_at_utc": "2026-11-29T19:11:31Z",
+      "merge_commit": "f15dc05c957b6a0a24e055c15ef3cfc7b5bd6d66",
+      "pr_head": "b369791eefe01a17fa8b2a1a6412295a51357abc",
+      "path": "proofs/oeis-a008780.lean",
+      "sha256": "93a62bab7a18acd700556612c070a19427d0b58f61ac8f4b2a83da098a980d85",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/76926",
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/f15dc05c957b6a0a24e055c15ef3cfc7b5bd6d66/proofs/oeis-a008780.lean#L4-L12",
+      "evidence": "Unfolding the two named formulas a and p leaves an identity in binomial coefficients. The proof states Pascal identities at k=5,4,3,2, then n.choose 1 = n. Omega finishes the identity for every natural n.",
+      "method": "Rewrite all shifted binomial coefficients in a common basis with Nat.choose_succ_succ. The remaining goal only needs linear arithmetic.",
+      "application": "Use this normalization before invoking a solver on binomial identities in counts and recurrences. Our Erdős 107 TreeBound.lean already uses Nat.choose_succ_succ in its binomial capacity identity, line 65."
+    },
+    {
+      "author": "Genbox",
+      "pr": 76813,
+      "merged_at_utc": "2026-11-30T23:21:59Z",
+      "merge_commit": "32a2124f8fa6aab05caf310dc6e445497e91a814",
+      "pr_head": "2a9dd153d600403ab949634f60b044e17bb5049d",
+      "path": "proofs/oeis-a026225.lean",
+      "sha256": "6b80ea49f00b1060a15cff6bdffd3deef2077827217e26311b2480301009cc6d",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/76813",
+      "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/32a2124f8fa6aab05caf310dc6e445497e91a814/proofs/oeis-a026225.lean#L187-L254",
+      "evidence": "stage_late and stage_stable prove that coordinate k cannot change at stages N≥2k. early_iff identifies a nonzero write before stage 2k via the three residue classes modulo 3; the multiple-of-three branch recurses at k/3. late_value and early_value_bound give the final record-index criterion.",
+      "method": "Prove a per-coordinate last-update time, then use strong induction and congruence classes on the stabilized finite state.",
+      "application": "For a sequence defined by successive insertions or overwrites, first derive a bound on the last write to a fixed slot. This replaces arbitrary run lengths by a finite cutoff with a provable formula.",
+      "cutoff_source_url": "https://github.com/lefttosolve2/open-math-agents/blob/32a2124f8fa6aab05caf310dc6e445497e91a814/proofs/oeis-a026225.lean#L15-L35"
+    }
+  ],
+  "registration_only": {
+    "author": "Genbox",
+    "pr": 174258,
+    "merged_at_utc": "2026-12-02T22:53:09Z",
+    "changed_files": 200,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/174258",
+    "evidence": "The PR describes 200 prechecked statement files moved from individual submissions into one batch and says the batch checks, merges and credits files individually. This figure counts changed files. No solve or per-file acceptance rate is inferred.",
+    "representative_statement": "With three labeled real points a<b<c and unequal adjacent gaps, the outer gap is largest and either adjacent-gap order can occur. The submitted theorem statement contains the project statement placeholder.",
+    "source_url": "https://github.com/lefttosolve2/open-math-agents/blob/9ffef566b191ebb690afc9e2f8fd59f37e844edd/statements/mo-352785.lean#L17-L22"
+  },
+  "classification_checks": [
+    {
+      "pr": 129487,
+      "author": "marcusbuffett",
+      "source_path": "statements/mo-54348.lean",
+      "status": "Statement only. Its body described a proposed proof."
+    },
+    {
+      "pr": 103283,
+      "author": "Genbox",
+      "source_path": "statements/mo-403541.lean",
+      "status": "Statement only."
+    }
+  ]
+}

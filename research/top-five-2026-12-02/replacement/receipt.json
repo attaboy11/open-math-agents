@@ -1,0 +1,49 @@
+{
+  "utc": "2026-12-02T23:11:48.420569+00:00",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "OMAStatements/S_oeis_a104624.lean": "1a97258a2cf59672e70e507ce9b0f35a9d99840f6a8fd3bd25c5dfccb9c22219",
+    "QuadraticSeries.lean": "3608d57ca8b3cb22f74ae52138024ff7068554401ce53b5831660c4bfae42f6c",
+    "Original.lean": "188abdf39f1d11629f0868d3370d34d74e563226e00da952158f87848e5549d9",
+    "Replacement.lean": "8fbd265f8c6f45e0e0b174ba58815506745079d12d5408478b8be0e53fbcf81c",
+    "Audit.lean": "be5c1960159333c5340a654706a081d5c1fbbe375d313b54e3de14ed5086cbec"
+  },
+  "key_body_lines": {
+    "original": 23,
+    "replacement": 3
+  },
+  "all_other_declarations_preserved": true,
+  "runs": [
+    {
+      "name": "OMAStatements/S_oeis_a104624.lean",
+      "exit": 0,
+      "wall_seconds": 5.098,
+      "output": "OMAStatements/S_oeis_a104624.lean:29:8: warning: declaration uses `sorry`"
+    },
+    {
+      "name": "QuadraticSeries.lean",
+      "exit": 0,
+      "wall_seconds": 1.657,
+      "output": "'QuadraticSeries.rationalize' depends on axioms: [propext, Quot.sound]\n'QuadraticSeries.eliminate' depends on axioms: [propext, Quot.sound]\n'QuadraticSeries.ode' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "name": "Original.lean",
+      "exit": 0,
+      "wall_seconds": 5.387,
+      "output": ""
+    },
+    {
+      "name": "Replacement.lean",
+      "exit": 0,
+      "wall_seconds": 4.948,
+      "output": ""
+    },
+    {
+      "name": "Audit.lean",
+      "exit": 0,
+      "wall_seconds": 5.246,
+      "output": "'A104624Aux.key' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  ]
+}

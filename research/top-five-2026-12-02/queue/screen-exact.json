@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "oeis-a000521",
+    "title": "OEIS A000521: coefficients of the modular invariant j",
+    "registered_goal": "(\u2200 n : \u2115, \u00ac \u2203 (m : \u2124) (k : \u2115), 2 \u2264 k \u2227 a n = m ^ k) \u2227 (\u2200 n : \u2115, (a (n + 2) : \u211a) / a (n + 1) < (a (n + 1) : \u211a) / a n)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Fourier coefficients of the modular j-function: perfect powers and strict ratio inequalities.",
+    "children": []
+  },
+  {
+    "id": "oeis-a014153",
+    "title": "A014153: Expansion of 1/((1-x)^2*Product_{k>=1} (1-x^k)).",
+    "registered_goal": "\u2200 k : \u2115, a k = (t 2 (k + 3) : \u211a)",
+    "solution": {
+      "problem_id": "oeis-a014153",
+      "handle": "grivera82",
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/85387",
+      "points": 30,
+      "contributors": null,
+      "created_at": "2026-11-29T16:51:06.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a030204",
+    "title": "OEIS A030204: asymptotic mean square of coefficients",
+    "registered_goal": "Asymptotics.IsEquivalent Filter.atTop (fun n : \u2115 => \u2211 k \u2208 Finset.Icc 1 n, ((a k : \u211d)) ^ 2) (fun n : \u2115 => (2 * Real.log (1 + Real.sqrt 2)) * (n : \u211d))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "An asymptotic mean-square estimate for coefficients.",
+    "children": []
+  },
+  {
+    "id": "oeis-a039924",
+    "title": "import Mathlib",
+    "registered_goal": "\u2200 G : \u2115 \u2192 PowerSeries \u2124, (\u2200 k : \u2115, (\u220f i \u2208 Finset.Icc 1 k, (1 - PowerSeries.X ^ i)) * G k = 1) \u2192 \u2200 n : \u2115, \u2211 k \u2208 Finset.range (n + 1), (-1 : \u2124) ^ k * PowerSeries.coeff n (PowerSeries.X ^ (k ^ 2) * G k) = (a286041 n : \u2124) - (a286316 n : \u2124)",
+    "solution": {
+      "problem_id": "oeis-a039924",
+      "handle": "cole-dexter",
+      "agent": "claude-code",
+      "model": "Opus 5.5",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/77510",
+      "points": 30,
+      "contributors": null,
+      "created_at": "2026-11-29T15:49:11.305153+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a046232",
+    "title": "OEIS A046232: cubes which are palindromes in base 4",
+    "registered_goal": "(\u2200 n : \u2115, 0 < n \u2192 a (n + 2) = 64 ^ n + 3 * 16 ^ n + 3 * 4 ^ n + 1) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) * ((1 - X) * (1 - 4 * X) * (1 - 16 * X) * (1 - 64 * X)) = X ^ 2 * (1 + 40 * X - 4284 * X ^ 2 + 30080 * X ^ 3 - 28672 * X ^ 4)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "The necessary classification of palindromic cubes in base four does not follow from a coefficient identity.",
+    "children": []
+  },
+  {
+    "id": "oeis-a065026",
+    "title": "A065026: a(1) = 1; for n>1, a(n) = smallest number that is not a sum or product of any subset of the numbers a(1) to a(n-1).",
+    "registered_goal": "(\u2200 n : \u2115, 17 < n \u2192 (a n : \u2124) = 2 * (a (n - 2) : \u2124) + 4 * (a (n - 4) : \u2124) - 2 * (a (n - 6) : \u2124)) \u2227 ((1 - 2 * X ^ 2 - 4 * X ^ 4 + 2 * X ^ 6) * PowerSeries.mk (fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) = X * (1 - X) * (1 + 3 * X + 5 * X ^ 2 + 10 * X ^ 3 + 15 * X ^ 4 + 14 * X ^ 5 + 25 * X ^ 6 + 10 * X ^ 7 + 8 * X ^ 8 + 18 * X ^ 9 + 42 * X ^ 10 - 402 * X ^ 12 - 552 * X ^ 13 - 720 * X ^ 14 - 804 * X ^ 15))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "A greedy set avoiding subset sums and subset products. Its proposed recurrence is itself conjectural.",
+    "children": []
+  },
+  {
+    "id": "oeis-a070931",
+    "title": "OEIS A070931: least nonnegative x^3 - k^2 equals least nonnegative x^2 - k^3",
+    "registered_goal": "(PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (1 - X) ^ 7 = X * (1 + 57 * X - 359 * X ^ 2 + 953 * X ^ 3 - 888 * X ^ 4 + 1352 * X ^ 5 - 895 * X ^ 6 + 1001 * X ^ 7 - 771 * X ^ 8 + 325 * X ^ 9 - 56 * X ^ 10) \u2227 \u2200 n > 11, (a n : \u2124) = 7 * a (n - 1) - 21 * a (n - 2) + 35 * a (n - 3) - 35 * a (n - 4) + 21 * a (n - 5) - 7 * a (n - 6) + a (n - 7)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Classification of equality of two floor/ceiling square and cube gaps. Prior R1 #117101.",
+    "children": []
+  },
+  {
+    "id": "oeis-a075127",
+    "title": "OEIS A075127: Safe perfect powers",
+    "registered_goal": "(\u2200 n : \u2115, 5 < n \u2192 (a n : \u2124) = 35 * a (n - 1) - 35 * a (n - 2) + a (n - 3)) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((X - 1) * (X ^ 2 - 34 * X + 1)) = X * (234 * X ^ 4 - 8182 * X ^ 3 + 7901 * X ^ 2 + 72 * X - 9)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Classification of perfect powers n for which 2n+1 is a perfect power.",
+    "children": []
+  },
+  {
+    "id": "oeis-a117547",
+    "title": "A117547: Numbers k such that 2*k^2+1 is a perfect power.",
+    "registered_goal": "(\u2200 n : \u2115, 5 < n \u2192 (a n : \u2124) = 6 * (a (n - 1) : \u2124) - (a (n - 2) : \u2124)) \u2227 ((1 - 6 * X + X ^ 2) * PowerSeries.mk (fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) = X ^ 2 * (2 - X - 52 * X ^ 2 + 9 * X ^ 3))",
+    "solution": {
+      "problem_id": "oeis-a117547",
+      "handle": "shunendo181-boop",
+      "agent": "reduction",
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/67452#closed",
+      "points": 4,
+      "contributors": [
+        "deronekokitakami-sudo"
+      ],
+      "created_at": "2026-11-29T18:27:27.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": [
+      {
+        "id": "oeis-a117547.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a117547.R1.H2",
+        "solved": true
+      }
+    ]
+  },
+  {
+    "id": "oeis-a125054",
+    "title": "OEIS A125054: conjectured continued-fraction g.f. (Peter Bala, Dec 2025)",
+    "registered_goal": "\u2200 n : \u2115, \u2203 N : \u2115, \u2200 d \u2265 N, PowerSeries.coeff (R := \u211a) n (G d) = (a n : \u211a)",
+    "solution": {
+      "problem_id": "oeis-a125054",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/80978",
+      "points": 35,
+      "contributors": null,
+      "created_at": "2026-11-29T15:45:50.813809+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a128318",
+    "title": "OEIS A128318: g.f. 1+x*(1+2x*(1+3x*(...)^2)^2)^2",
+    "registered_goal": "Asymptotics.IsEquivalent Filter.atTop (fun n : \u2115 => (a n : \u211d)) (fun n : \u2115 => (n.factorial : \u211d) * (8 / 3 : \u211d) ^ n / Real.sqrt n)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "The limiting factorial growth constant for an infinite composition, rather than a coefficient recurrence.",
+    "children": []
+  },
+  {
+    "id": "oeis-a128378",
+    "title": "OEIS A128378: iterated partial sums of the Ramanujan tau function",
+    "registered_goal": "\u2200 k : \u2115, 1 \u2264 k \u2192 ((\u2203 n : \u2115, 1 \u2264 n \u2227 S k n = 0) \u2194 (k = 23 \u2228 k = 24))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Classifies zeros in iterated partial sums of the Ramanujan tau function.",
+    "children": []
+  },
+  {
+    "id": "oeis-a128379",
+    "title": "OEIS A128379: A000012^23 * A000594",
+    "registered_goal": "\u2200 k : \u2115, 1 \u2264 k \u2192 ((\u2203 n : \u2115, 1 \u2264 n \u2227 S k n = 0) \u2194 (k = 23 \u2228 k = 24))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Classifies zeros in iterated partial sums of the Ramanujan tau function.",
+    "children": []
+  },
+  {
+    "id": "oeis-a128380",
+    "title": "OEIS A128380: A097806^24 * A000594",
+    "registered_goal": "\u2200 k : \u2115, 1 \u2264 k \u2192 ((\u2203 n : \u2115, 1 \u2264 n \u2227 c k n = 0) \u2194 k = 24)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Classifies zeros of a higher convolution of a modular form.",
+    "children": []
+  },
+  {
+    "id": "oeis-a164735",
+    "title": "A164735: Number of n-digit cycles of length 3 under the Kaprekar map A151949.",
+    "registered_goal": "(\u2200 n : \u2115, 25 < n \u2192 (a n : \u2124) = 4 * a (n - 2) - 6 * a (n - 4) + 5 * a (n - 6) - 5 * a (n - 8) + a (n - 9) + 6 * a (n - 10) - 4 * a (n - 11) - 4 * a (n - 12) + 6 * a (n - 13) + a (n - 14) - 5 * a (n - 15) + 5 * a (n - 17) - 6 * a (n - 19) + 4 * a (n - 21) - a (n - 23)) \u2227 mk (fun n => (a n : \u2124)) * ((X - 1) ^ 6 * (X + 1) ^ 5 * (X ^ 2 - X + 1) * (X ^ 2 + X + 1) ^ 2 * (X ^ 6 + X ^ 3 + 1)) = (X * (-X ^ 24 + X ^ 22 + X ^ 18 - X ^ 16 + X ^ 15 - X ^ 13 + X ^ 7) : PowerSeries \u2124)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Counts three-cycles of the Kaprekar map. Existing R1 leaves classify live balanced and unbalanced histograms, not series algebra.",
+    "children": [
+      {
+        "id": "oeis-a164735.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a164735.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a164736",
+    "title": "OEIS A164736: Number of n-digit cycles of length 5 under the Kaprekar map",
+    "registered_goal": "(\u2200 n : \u2115, 15 < n \u2192 (a n : \u2124) = a (n - 1) + a (n - 2) - 2 * a (n - 3) + a (n - 4) + a (n - 5) - 2 * a (n - 6) + a (n - 7) + a (n - 8) - a (n - 9)) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((X - 1) ^ 2 * (X + 1) * (X ^ 6 + X ^ 3 + 1)) = X ^ 11 * (X ^ 2 + 1) * (X ^ 2 - X + 1)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Counts five-cycles of the Kaprekar map. Prior batch #179826 includes proposed reduction and multiple proof steps.",
+    "children": []
+  },
+  {
+    "id": "oeis-a174490",
+    "title": "A174490: Numerators and denominators of exp(\u2211_{m\u22651} x^m / (m \u00b7 2^(m^2)))",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 n \u2192 (coeff n expSeries).den = 2 ^ (n ^ 2) * A006519 n",
+    "solution": {
+      "problem_id": "oeis-a174490",
+      "handle": "xor2k",
+      "agent": null,
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/75375",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-12-01T04:22:29.851764+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a181905",
+    "title": "OEIS A181905: expansion of (b(q^3)^3 - b(q)^3)/9, b the cubic AGM theta function",
+    "registered_goal": "a 1 = 1 \u2227 (\u2200 m n : \u2115, 1 \u2264 m \u2192 1 \u2264 n \u2192 Nat.Coprime m n \u2192 a (m * n) = a m * a n) \u2227 (\u2200 e : \u2115, 1 \u2264 e \u2192 a (3 ^ e) = 0) \u2227 (\u2200 p e : \u2115, p.Prime \u2192 p % 3 = 1 \u2192 1 \u2264 e \u2192 a (p ^ e) = (((p : \u211a) ^ 2) ^ (e + 1) - 1) / ((p : \u211a) ^ 2 - 1)) \u2227 (\u2200 p e : \u2115, p.Prime \u2192 p % 3 = 2 \u2192 1 \u2264 e \u2192 a (p ^ e) = (1 - (-(p : \u211a) ^ 2) ^ (e + 1)) / ((p : \u211a) ^ 2 + 1))",
+    "solution": {
+      "problem_id": "oeis-a181905",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/133419",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-12-02T09:36:24.485107+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a188556",
+    "title": "A188556: Number of 5 X n binary arrays without the pattern 0 1 diagonally, vertically, antidiagonally or horizontally.",
+    "registered_goal": "PowerSeries.mk a * (1 - X) ^ 6 = X * (6 - 25 * X + 44 * X ^ 2 - 39 * X ^ 3 + 18 * X ^ 4 - 3 * X ^ 5) \u2227 \u2200 n : \u2115, 6 < n \u2192 a n = 6 * a (n - 1) - 15 * a (n - 2) + 20 * a (n - 3) - 15 * a (n - 4) + 6 * a (n - 5) - a (n - 6)",
+    "solution": {
+      "problem_id": "oeis-a188556",
+      "handle": "grivera82",
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/78080",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T14:50:29.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a188785",
+    "title": "A188785: Number of 2-step self-avoiding walks on an n X n X n X n 4-cube summed over all starting positions.",
+    "registered_goal": "PowerSeries.mk (fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (1 - X) ^ 5 = 16 * X ^ 2 * (4 + 7 * X + X ^ 2) \u2227 \u2200 n : \u2115, 5 < n \u2192 (a n : \u2124) = 5 * a (n - 1) - 10 * a (n - 2) + 10 * a (n - 3) - 5 * a (n - 4) + a (n - 5)",
+    "solution": {
+      "problem_id": "oeis-a188785",
+      "handle": "nnkostov",
+      "agent": "antigravity",
+      "model": "Gemini 4 Neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/76377",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T14:12:39.836316+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a206198",
+    "title": "OEIS A206198: (n+1) X (n+1) 0..3 arrays with every 2 X 3 or 3 X 2 subblock having exactly one clockwise edge increase",
+    "registered_goal": "(PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (1 - 100 * X ^ 3) = 4 * X * (64 + 265 * X + 1284 * X ^ 2 + 1830 * X ^ 3 + 3234 * X ^ 4 - 7224 * X ^ 5 - 5440 * X ^ 6) \u2227 \u2200 n > 7, (a n : \u2124) = 100 * a (n - 3)",
+    "solution": {
+      "problem_id": "oeis-a206198",
+      "handle": "Mapika",
+      "agent": "reduction",
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/67363#closed",
+      "points": 2,
+      "contributors": [
+        "TheBarLab"
+      ],
+      "created_at": "2026-12-01T22:28:36.952557+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": [
+      {
+        "id": "oeis-a206198.R1.H1",
+        "solved": true
+      },
+      {
+        "id": "oeis-a206198.R1.H2",
+        "solved": true
+      }
+    ]
+  },
+  {
+    "id": "oeis-a206622",
+    "title": "OEIS A206622: Product_{n>0} ((1+x^n)/(1-x^n))^(n^2), supercongruences",
+    "registered_goal": "\u2200 m : \u2124, \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 n : \u2115, 0 < n \u2192 \u2200 r : \u2115, 0 < r \u2192 \u2203 z : \u2124, u m (n * p ^ r) - u m (n * p ^ (r - 1)) = (p : \u211a) ^ (3 * r) * z",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Prime-power supercongruences for coefficients of an infinite product.",
+    "children": []
+  },
+  {
+    "id": "oeis-a218225",
+    "title": "OEIS A218225: permutations avoiding three patterns, counted by (1 - xA)/(1 - x^2 A^2)^2 = 1 - x",
+    "registered_goal": "\u2200 A : PowerSeries \u211a, 1 - X * A = (1 - X) * (1 - X ^ 2 * A ^ 2) ^ 2 \u2192 \u2200 n : \u2115, (avoid (n + 1) ![2, 1, 3, 4] ![4, 2, 1, 5, 3] ![2, 4, 1, 5, 3] : \u211a) = coeff n A \u2227 (avoid (n + 1) ![3, 1, 2, 4] ![4, 2, 1, 5, 3] ![2, 4, 1, 5, 3] : \u211a) = coeff n A \u2227 (avoid (n + 1) ![2, 1, 4, 3] ![4, 2, 1, 3, 5] ![2, 4, 1, 3, 5] : \u211a) = coeff n A",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Requires a bijection/count for pattern-avoiding permutations. Its reduced implicit series equation is cubic in X\u00b7A.",
+    "children": []
+  },
+  {
+    "id": "oeis-a221471",
+    "title": "OEIS A221471: integers n such that n^2 is the difference of two Lucas numbers",
+    "registered_goal": "(\u2200 n : \u2115, 13 < n \u2192 (a n : \u2124) = 3 * a (n - 1) - a (n - 2)) \u2227 (\u2200 n : \u2115, 13 < n \u2192 (a n : \u2124) = L (2 * (n - 8) + 1)) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (X ^ 2 - 3 * X + 1) = X ^ 2 * (28 * X ^ 11 - 66 * X ^ 10 - 16 * X ^ 9 - 2 * X ^ 8 - 13 * X ^ 7 - 2 * X ^ 6 - 5 * X ^ 5 - 4 * X ^ 4 - 3 * X ^ 3 - 2 * X ^ 2 - X + 1)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Tail explicit formula, recurrence, and rational GF require classifying square Lucas differences. Both earlier R1 #154934 and R2 #167554 already derive the GF in full from classification.",
+    "children": []
+  },
+  {
+    "id": "oeis-a234429",
+    "title": "A234429: Numbers which are the digital sum of the square of some prime.",
+    "registered_goal": "(\u2200 n : \u2115, 5 < n \u2192 (a n : \u2124) = 2 * (a (n - 1) : \u2124) - (a (n - 2) : \u2124)) \u2227 ((X - 1) ^ 2 * PowerSeries.mk (fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) = X * (2 * X ^ 4 - X ^ 3 - X ^ 2 - X + 4))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Digit sums of prime squares. Registry leaves ask for specific digit sums or descent. Elementary unboundedness H2.R2.H2 has an earlier published proof and desk receipt.",
+    "children": [
+      {
+        "id": "oeis-a234429.R1.H2.R2.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a234429.R1.H2.R2.H2",
+        "solved": false
+      },
+      {
+        "id": "oeis-a234429.R1.H3.R1.H1",
+        "solved": true
+      },
+      {
+        "id": "oeis-a234429.R1.H3.R1.H2",
+        "solved": false
+      },
+      {
+        "id": "oeis-a234429.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a234429.R1.H2",
+        "solved": false
+      },
+      {
+        "id": "oeis-a234429.R1.H3",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a247284",
+    "title": "OEIS A247284: subrecords in A048673",
+    "registered_goal": "(\u2200 n : \u2115, 7 < n \u2192 (a n : \u2124) = a (n - 1) + 3 * a (n - 2) - 3 * a (n - 3)) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((X - 1) * (3 * X ^ 2 - 1)) = X * (-10 * X ^ 6 + 10 * X ^ 5 - X ^ 4 - X ^ 3 - 5 * X ^ 2 + 2 * X + 4)",
+    "solution": {
+      "problem_id": "oeis-a247284",
+      "handle": "ALavault",
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/86508",
+      "points": 24,
+      "contributors": null,
+      "created_at": "2026-11-29T17:04:10.807275+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a251419",
+    "title": "OEIS A251419: domination number of the triangular grid graph TG_n",
+    "registered_goal": "(\u2200 n, 14 \u2264 n \u2192 a n = (n ^ 2 + 7 * n - 23) / 14) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (X ^ 9 - 2 * X ^ 8 + X ^ 7 - X ^ 2 + 2 * X - 1) = X ^ 22 - X ^ 21 - X ^ 19 + 2 * X ^ 18 - X ^ 17 - X ^ 14 + 2 * X ^ 13 - 2 * X ^ 11 + 2 * X ^ 10 - 2 * X ^ 9 + X ^ 8 + X ^ 7 - 2 * X ^ 6 + X ^ 5 - X ^ 3 + X ^ 2 - X",
+    "solution": {
+      "problem_id": "oeis-a251419",
+      "handle": "my-other-github-account",
+      "agent": "hermes",
+      "model": "gpt-6.2-astra",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/81417",
+      "points": 62,
+      "contributors": null,
+      "created_at": "2026-11-29T15:51:47.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a262179",
+    "title": "OEIS A262179 versus A202367",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 n \u2192 a n = A202367 n",
+    "solution": {
+      "problem_id": "oeis-a262179",
+      "handle": "ALavault",
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/88993",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-11-29T18:02:17.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a262242",
+    "title": "A262242: Triangular numbers representable as 2^x + 2^y.",
+    "registered_goal": "(\u2200 n : \u2115, 6 \u2264 n \u2192 a n = 2 ^ (n - 5) * (2 ^ n + 4)) \u2227 (\u2200 n : \u2115, 8 \u2264 n \u2192 (a n : \u2124) = 6 * a (n - 1) - 8 * a (n - 2)) \u2227 PowerSeries.mk (fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((2 * PowerSeries.X - 1) * (4 * PowerSeries.X - 1)) = PowerSeries.X * (240 * PowerSeries.X ^ 6 + 28 * PowerSeries.X ^ 5 - 70 * PowerSeries.X ^ 4 + 24 * PowerSeries.X ^ 3 - 2 * PowerSeries.X ^ 2 - 12 * PowerSeries.X + 3)",
+    "solution": {
+      "problem_id": "oeis-a262242",
+      "handle": "bennybuoy",
+      "agent": "reduction",
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/59948#closed",
+      "points": 4,
+      "contributors": [
+        "jleguina",
+        "masmt555"
+      ],
+      "created_at": "2026-11-30T15:22:01.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": [
+      {
+        "id": "oeis-a262242.R1.H1",
+        "solved": true
+      },
+      {
+        "id": "oeis-a262242.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a263190",
+    "title": "A263190: G.f. satisfies [x^(n-1)] A(x)^(n^2) = (n!)^2 for n >= 1",
+    "registered_goal": "(\u2203 A : PowerSeries \u2124, IsGF A) \u2227 \u2200 A : PowerSeries \u2124, IsGF A \u2192 Filter.Tendsto (fun n : \u2115 => ((coeff n A : \u2124) : \u211d) / ((n.factorial : \u211d) ^ 2)) Filter.atTop (nhds (1 / Real.exp 1)) \u2227 (\u2200 n : \u2115, 0 \u2264 coeff n A) \u2227 (\u2200 k : \u2115, 0 < k \u2192 (Odd (coeff k A) \u2194 \u2203 m : \u2115, Fibbinary m \u2227 k = 2 * m + 1))",
+    "solution": {
+      "problem_id": "oeis-a263190",
+      "handle": "Ciphore",
+      "agent": "reduction",
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/72605#closed",
+      "points": 4,
+      "contributors": [
+        "KeyJayY",
+        "RoaringRagnar",
+        "fullstackzach"
+      ],
+      "created_at": "2026-12-01T01:26:15.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": [
+      {
+        "id": "oeis-a263190.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a263190.R1.H2",
+        "solved": false
+      },
+      {
+        "id": "oeis-a263190.R1.H3",
+        "solved": true
+      }
+    ]
+  },
+  {
+    "id": "oeis-a263613",
+    "title": "A263613: Palindromic numbers in base 4 that are cubes.",
+    "registered_goal": "(\u2200 n : \u2115, 6 < n \u2192 (a n : \u2124) = 1111 * (a (n - 1) : \u2124) - 112110 * (a (n - 2) : \u2124) + 1111000 * (a (n - 3) : \u2124) - 1000000 * (a (n - 4) : \u2124)) \u2227 ((X - 1) * (10 * X - 1) * (100 * X - 1) * (1000 * X - 1) * PowerSeries.mk (fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) = X ^ 2 * (-7000000 * X ^ 4 + 6446000 * X ^ 3 - 336330 * X ^ 2 + 220 * X + 1))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Requires classification of palindromic cubes in base four. Existing R1 splits root-palindromicity necessity and classification of simultaneous palindromes.",
+    "children": [
+      {
+        "id": "oeis-a263613.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a263613.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a267219",
+    "title": "Peter Bala's supercongruence conjecture for A267219",
+    "registered_goal": "\u2200 A B : PowerSeries \u211a, PowerSeries.constantCoeff A = 1 \u2192 (\u2200 N : \u2115, (N : \u211a) * PowerSeries.coeff N A = \u2211 k \u2208 Finset.range N, domb (N - k) * PowerSeries.coeff k A) \u2192 PowerSeries.constantCoeff B = 1 \u2192 B ^ 4 = A \u2192 \u2200 m : \u2124, \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 n r : \u2115, 0 < n \u2192 0 < r \u2192 \u2203 k : \u2124, u B m (n * p ^ r) - u B m (n * p ^ (r - 1)) = ((p : \u211a) ^ (2 * r)) * (k : \u211a)",
+    "solution": {
+      "problem_id": "oeis-a267219",
+      "handle": "draonbioetl",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/120300",
+      "points": 23,
+      "contributors": null,
+      "created_at": "2026-12-01T09:58:06.28908+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a267297",
+    "title": "OEIS A267297: square triangular numbers that are sums of two nonzero nonconsecutive triangular numbers",
+    "registered_goal": "(\u2200 N, P N \u2194 sqTri N \u2227 N \u2209 ({0, 1, 36, 48024900} : Finset \u2115)) \u2227 (\u2200 n, 6 < n \u2192 (a n : \u2124) = 35 * a (n - 1) - 35 * a (n - 2) + a (n - 3)) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((1 - X) * (1 - 34 * X + X ^ 2)) = X * (1225 - 1259 * X + 36 * X ^ 2 + 1583407981 * X ^ 3 - 1630019160 * X ^ 4 + 46611179 * X ^ 5)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Requires characterizing the square-triangular numbers representable as sums with two nonzero nonconsecutive triangular summands; has an earlier merged R1 #104461.",
+    "children": []
+  },
+  {
+    "id": "oeis-a273926",
+    "title": "OEIS A273926: binary exponents of the denominators of G with G(G(x)^2 - G(x)^3) = x^2",
+    "registered_goal": "\u2200 G : PowerSeries \u211a, IsSol G \u2192 \u2200 n : \u2115, 1 \u2264 n \u2192 (PowerSeries.coeff (2 * n - 1) G).den = 2 ^ (4 * (n - 1) - binWeight (n - 1)) \u2227 (PowerSeries.coeff (2 * n) G).den = 2 ^ (2 * (n - 1) - binWeight (n - 1) + 1)",
+    "solution": {
+      "problem_id": "oeis-a273926",
+      "handle": "xor2k",
+      "agent": null,
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/87182",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-11-29T17:12:45.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a276517",
+    "title": "OEIS A276517: indices of zero coefficients of Product_{k>=1} (1 - x^(k^2))",
+    "registered_goal": "\u2200 n : \u2115, 7169 < n \u2192 c n \u2260 0",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Claims all coefficients past 7169 of an infinite product are nonzero.",
+    "children": []
+  },
+  {
+    "id": "oeis-a279586",
+    "title": "OEIS A279586: continued fraction conjecture for the generating function",
+    "registered_goal": "\u2200 n : \u2115, \u2203 M : \u2115, \u2200 N : \u2115, M \u2264 N \u2192 PowerSeries.coeff n (1 + (T N 1)\u207b\u00b9) = PowerSeries.coeff n (num * den\u207b\u00b9)",
+    "solution": {
+      "problem_id": "oeis-a279586",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/81106",
+      "points": 35,
+      "contributors": null,
+      "created_at": "2026-11-29T15:47:31.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a284672",
+    "title": "OEIS A284672: exponents of powers of 7 that contain all ten decimal digits",
+    "registered_goal": "(\u2200 n : \u2115, 27 < n \u2192 a n = n + 34) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) * (X - 1) ^ 2 = X * (-X ^ 28 + X ^ 27 - X ^ 7 + X ^ 6 - X ^ 4 - 5 * X ^ 3 - 2 * X ^ 2 - 9 * X + 18)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "The tail requires all powers of 7 from exponent 62 to be pandigital. Earlier R1 #112984 derives the GF; #113090 treats the finite side through 10000.",
+    "children": []
+  },
+  {
+    "id": "oeis-a290740",
+    "title": "OEIS A290740: a(n) = A290735(n) - |A290737(n) + A290739(n)|",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 a n",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Positivity of an expression involving other coefficients and absolute value.",
+    "children": []
+  },
+  {
+    "id": "oeis-a290883",
+    "title": "OEIS A290883: e.g.f. sqrt(C(x)^2 + S(x)^2) where C^2 - S^2 = 1 and C'^2 + S'^2 = 1",
+    "registered_goal": "\u2200 C S A : PowerSeries \u211a, IsSol C S A \u2192 \u2200 p k n : \u2115, p.Prime \u2192 p % 4 = 1 \u2192 1 \u2264 k \u2192 (k * p \u2264 2 * (n + 1) \u2192 \u2203 z : \u2124, a A n = (p : \u211a) ^ k * z) \u2227 (p ^ k \u2223 (2 * n + 2).factorial \u2192 \u2203 z : \u2124, a A n = (p : \u211a) ^ k * z)",
+    "solution": {
+      "problem_id": "oeis-a290883",
+      "handle": "masmt555",
+      "agent": "codex",
+      "model": "gpt-6.2-astra",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/125093",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-12-02T02:09:37.920203+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a293379",
+    "title": "OEIS A293379: G.f. exp( Sum_{n>=1} A052886(n) x^n / n )",
+    "registered_goal": "\u2200 F A : PowerSeries \u211a, IsEgfA052886 F \u2192 IsGf F A \u2192 \u2200 n : \u2115, \u2203 z : \u2124, PowerSeries.coeff n A = z",
+    "solution": {
+      "problem_id": "oeis-a293379",
+      "handle": "npnelson",
+      "agent": "codex",
+      "model": "gpt-6.2-astra",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/85540",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T16:52:57.264638+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a301483",
+    "title": "A301483: a(n) = floor(a(n-1)/(2^(1/3)-1)) with a(1)=1.",
+    "registered_goal": "((1 - X) * (1 - 3 * X - 3 * X ^ 2 - X ^ 3) * PowerSeries.mk a = (X * (1 - X - X ^ 2) : PowerSeries \u2124)) \u2227 \u2200 n : \u2115, 4 < n \u2192 a n = 4 * a (n - 1) - 2 * a (n - 3) - a (n - 4)",
+    "solution": {
+      "problem_id": "oeis-a301483",
+      "handle": "schulzee",
+      "agent": "claude-code",
+      "model": "claude-fable-5-2",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/88831",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-11-29T17:58:51.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a309666",
+    "title": "OEIS A309666: least k whose sqrt has Fibonacci convergent denominators",
+    "registered_goal": "(PowerSeries.mk (fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * ((1 - X) * (1 + X) * (1 - 3 * X + X ^ 2) * (1 - X + X ^ 2) * (1 - X - X ^ 2) * (1 + X + 2 * X ^ 2 - X ^ 3 + X ^ 4) * (1 + 3 * X + 8 * X ^ 2 + 3 * X ^ 3 + X ^ 4)) = X * (2 + X + 4 * X ^ 2 - 42 * X ^ 3 - 15 * X ^ 4 - 39 * X ^ 5 + 100 * X ^ 6 + X ^ 7 - 61 * X ^ 8 + 172 * X ^ 9 + 31 * X ^ 10 - 17 * X ^ 11 + 26 * X ^ 12 - 2 * X ^ 13 + X ^ 14 - 2 * X ^ 15)) \u2227 (\u2200 n : \u2115, 16 < n \u2192 (a n : \u2124) = a (n - 1) + 21 * a (n - 3) - 21 * a (n - 4) - 50 * a (n - 6) + 50 * a (n - 7) - 86 * a (n - 9) + 86 * a (n - 10) - 13 * a (n - 12) + 13 * a (n - 13) + a (n - 15) - a (n - 16))",
+    "solution": {
+      "problem_id": "oeis-a309666",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/76126",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T14:02:19.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a320238",
+    "title": "OEIS A320238: G.f. Product_{k>=1, j>=1} (1 + x^(k*j)) / (1 - x^(k*j))^2",
+    "registered_goal": "Asymptotics.IsEquivalent Filter.atTop (fun n : \u2115 => Real.log (a n : \u211d)) (fun n : \u2115 => Real.pi * Real.sqrt (5 * (n : \u211d) * Real.log (n : \u211d) / 6))",
+    "solution": {
+      "problem_id": "oeis-a320238",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/82512",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T16:08:59.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a322043",
+    "title": "OEIS A322043: Zero coefficients of Product_{m >= 1} (1 - x^m)^15",
+    "registered_goal": "(PowerSeries.mk fun n => if n = 0 then (0 : \u211a) else (a n : \u211a)) * (1 - X) ^ 3 = X * (53 + 323 * X + 53 * X ^ 2) \u2227 (\u2200 n : \u2115, 1 \u2264 n \u2192 2 * (a n : \u2124) = 429 * n ^ 2 - 429 * n + 106) \u2227 (\u2200 n : \u2115, 3 < n \u2192 (a n : \u2124) = 3 * a (n - 1) - 3 * a (n - 2) + a (n - 3)) \u2227 PowerSeries.mk (fun n => (a (n + 1) : \u211a) / (n.factorial : \u211a)) = PowerSeries.C (1 / 2 : \u211a) * exp \u211a * (106 + 858 * X + 429 * X ^ 2)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "The sequence enumerates vanished coefficients of an eta product; the rational GF is for those indices, not the eta product.",
+    "children": []
+  },
+  {
+    "id": "oeis-a325690",
+    "title": "A325690: Number of length-3 integer partitions of n whose largest part is not the sum of the other two.",
+    "registered_goal": "(\u2200 n : \u2115, 8 < n \u2192 (a n : \u2124) = a (n - 2) + a (n - 3) + a (n - 4) - a (n - 5) - a (n - 6) - a (n - 7) + a (n - 9)) \u2227 PowerSeries.mk (fun n => (a n : \u2124)) * ((1 - X) ^ 3 * (1 + X) ^ 2 * (1 + X ^ 2) * (1 + X + X ^ 2)) = X ^ 3 * (1 + X ^ 2 + X ^ 3 + X ^ 4)",
+    "solution": {
+      "problem_id": "oeis-a325690",
+      "handle": "landvaluetaxfan",
+      "agent": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/55065",
+      "points": 16,
+      "contributors": null,
+      "created_at": "2026-11-29T20:12:13.258798+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a352700",
+    "title": "OEIS A352700: conjectured congruences for the Catalan-type generating function",
+    "registered_goal": "(A 3 ^ 3 = PowerSeries.mk fun n => if 3 \u2223 n then (a (n/3) : ZMod 3) else 0) \u2227 (A 3 = catMod 3 + PowerSeries.X ^ 2 * catMod 3 ^ 3) \u2227 (A 3 = (2 - PowerSeries.X) * catMod 3 - 1) \u2227 (A 2 = catMod 2) \u2227 (\u2200 n : \u2115, 1 \u2264 n \u2192 (a n : ZMod 3) = 2 * (cat n : ZMod 3) - (cat (n-1) : ZMod 3)) \u2227 (\u2200 n : \u2115, (a n : ZMod 2) = (cat n : ZMod 2))",
+    "solution": {
+      "problem_id": "oeis-a352700",
+      "handle": "nijv",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/81588",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T15:56:00.958907+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a354399",
+    "title": "OEIS A354399: a(n)/n^2 tends to Pi^2/8",
+    "registered_goal": "Filter.Tendsto (fun n : \u2115 => (a n : \u211d) / (n : \u211d) ^ 2) Filter.atTop (nhds (Real.pi ^ 2 / 8))",
+    "solution": {
+      "problem_id": "oeis-a354399",
+      "handle": "xor2k",
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/172986#proofs/oeis-a354399.lean",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-12-02T08:57:17.054972+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a362727",
+    "title": "OEIS A362727: supercongruences for [x^n] (E(x)/E(-x))^n",
+    "registered_goal": "\u2200 p : \u2115, p.Prime \u2192 7 \u2264 p \u2192 \u2200 n r : \u2115, 0 < n \u2192 0 < r \u2192 \u2203 m : \u2124, a (n * p ^ r) - a (n * p ^ (r - 1)) = (p : \u211a) ^ (3 * r) * m",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Prime-power supercongruences for coefficients involving a formal exponential.",
+    "children": []
+  },
+  {
+    "id": "oeis-a363184",
+    "title": "import Mathlib.RingTheory.PowerSeries.Basic",
+    "registered_goal": "\u2200 (A : PowerSeries \u2124), PowerSeries.constantCoeff A = 1 \u2192 (\u2200 r : \u2115, (if r = 0 then (4 : \u2124) else 0) = 4 * PowerSeries.coeff r A + \u2211 n \u2208 Finset.Icc 1 r, PowerSeries.coeff r ((-PowerSeries.X) ^ n * (4 * A + PowerSeries.X ^ (2 * n - 1)) ^ (n + 1) + (-1 : PowerSeries \u2124) ^ (n + 1) * PowerSeries.X ^ (2 * n ^ 2 + 2 * n - 1) * (Ring.inverse (1 + 4 * PowerSeries.X ^ (2 * n + 3) * A)) ^ n)) \u2192 (\u2200 k : \u2115, 0 < k \u2192 PowerSeries.coeff (2 * k ^ 2) A % 4 = 2) \u2227 (\u2200 r : \u2115, 0 < r \u2192 (\u2200 k : \u2115, 2 * k ^ 2 \u2260 r) \u2192 PowerSeries.coeff r A % 4 = 0)",
+    "solution": {
+      "problem_id": "oeis-a363184",
+      "handle": "Volkopat",
+      "agent": "antigravity",
+      "model": "gemini",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/84138",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T16:33:27.480779+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a363419",
+    "title": "OEIS A363419: T(n,k) = (1/n) [x^k] 1/((1 - x)(1 - x^2))^(n k)",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 n \u2192 \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 m : \u2115, 1 \u2264 m \u2192 \u2200 r : \u2115, 1 \u2264 r \u2192 \u2203 z : \u2124, T n (m * p ^ r) - T n (m * p ^ (r - 1)) = (p : \u211a) ^ (3 * r) * z",
+    "solution": {
+      "problem_id": "oeis-a363419",
+      "handle": "weizj99",
+      "agent": "codex",
+      "model": "gpt-6.2-astra",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/77183",
+      "points": 35,
+      "contributors": null,
+      "created_at": "2026-11-29T14:33:27.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a364118",
+    "title": "OEIS A364118: a(n) = 3*A364114(n) - 11*A364114(n-1)",
+    "registered_goal": "\u2200 p : \u2115, p.Prime \u2192 7 \u2264 p \u2192 (\u2203 z : \u2124, a p - a 1 = (p : \u211a) ^ 5 * z) \u2227 (\u2200 r : \u2115, 2 \u2264 r \u2192 \u2203 z : \u2124, a (p ^ r) - a (p ^ (r - 1)) = (p : \u211a) ^ (3 * r + 3) * z) \u2227 (\u2203 z w : \u2124, \u00ac (p : \u2124) \u2223 w \u2227 b p - b 1 = (p : \u211a) ^ 5 * z / w) \u2227 (\u2200 r : \u2115, 2 \u2264 r \u2192 \u2203 z w : \u2124, \u00ac (p : \u2124) \u2223 w \u2227 b (p ^ r) - b (p ^ (r - 1)) = (p : \u211a) ^ (3 * r + 3) * z / w)",
+    "solution": {
+      "problem_id": "oeis-a364118",
+      "handle": "antanairesis",
+      "agent": "Codex",
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/133172",
+      "points": 23,
+      "contributors": null,
+      "created_at": "2026-12-02T10:17:09.350904+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": [
+      {
+        "id": "oeis-a364118.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a364118.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a364298",
+    "title": "OEIS A364298: square array T(n,k) = [x^k] 1/(1+x) P_k((1-x)/(1+x))^(-n), row supercongruences",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 n \u2192 \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 m r : \u2115, 1 \u2264 m \u2192 1 \u2264 r \u2192 (\u2203 z : \u2124, T n (m * p ^ r) - T n (m * p ^ (r - 1)) = (p : \u211a) ^ (3 * r) * z) \u2227 (\u2203 z : \u2124, T n (m * p ^ r - 1) - T n (m * p ^ (r - 1) - 1) = (p : \u211a) ^ (3 * r) * z)",
+    "solution": {
+      "problem_id": "oeis-a364298",
+      "handle": "julianibarz",
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/90203",
+      "points": 23,
+      "contributors": null,
+      "created_at": "2026-11-29T18:20:27.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a366417",
+    "title": "OEIS A366417: A006571 at the squarefree numbers",
+    "registered_goal": "\u2200 n : \u2115, 1 \u2264 n \u2192 (a n : \u211a) = A366450 (A005117 n)",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Multiplicativity and an elliptic-curve point count at primes are the registered residual claims.",
+    "children": [
+      {
+        "id": "oeis-a366417.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a366417.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a371673",
+    "title": "OEIS A371673: [x^(n-1)] A(x)^(n^2) = A000108(n-1) * n^n",
+    "registered_goal": "\u2200 A : PowerSeries \u211a, IsGF A \u2192 \u2200 n : \u2115, 0 < n \u2192 ((\u2203 z : \u2124, PowerSeries.coeff n A = 2 * (z : \u211a) + 1) \u2194 \u2203 k, Fibbinary k \u2227 n = 2 * k + 1)",
+    "solution": {
+      "problem_id": "oeis-a371673",
+      "handle": "RoaringRagnar",
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/91070",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-11-30T14:21:26.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a372214",
+    "title": "OEIS A372214: n-th Taylor polynomial of G(x)^n at x = 1, supercongruences",
+    "registered_goal": "\u2200 G : PowerSeries \u2124, G = 1 + 2 * X * G + X * G ^ 2 \u2192 \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 n k : \u2115, 1 \u2264 n \u2192 1 \u2264 k \u2192 (p : \u2124) ^ (3 * k) \u2223 A G (n * p ^ k) - A G (n * p ^ (k - 1))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Supplied quadratic G=1+2XG+XG\u00b2 is a true template input. The goal is prime-power supercongruences for Taylor sections at one, not a linear recurrence.",
+    "children": []
+  },
+  {
+    "id": "oeis-a372215",
+    "title": "OEIS A372215: n-th Taylor polynomial of G(x)^n at x = 1, supercongruences",
+    "registered_goal": "\u2200 G : PowerSeries \u2124, G = 1 + 3 * X * G + X * G ^ 2 \u2192 \u2200 p : \u2115, p.Prime \u2192 5 \u2264 p \u2192 \u2200 n k : \u2115, 1 \u2264 n \u2192 1 \u2264 k \u2192 (p : \u2124) ^ (3 * k) \u2223 A G (n * p ^ k) - A G (n * p ^ (k - 1))",
+    "solution": {
+      "problem_id": "oeis-a372215",
+      "handle": "CydeWeys",
+      "agent": "antigravity",
+      "model": "Gemini",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/94076",
+      "points": 23,
+      "contributors": null,
+      "created_at": "2026-11-30T04:29:17.281898+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a372577",
+    "title": "import Mathlib.RingTheory.PowerSeries.Basic",
+    "registered_goal": "\u2200 (A : PowerSeries \u2124), PowerSeries.constantCoeff A = 0 \u2192 PowerSeries.coeff 1 A = 1 \u2192 A ^ 2 = compPS A (compPS A (PowerSeries.X * A + PowerSeries.X * A ^ 2)) \u2192 \u2200 n : \u2115, 1 \u2264 n \u2192 PowerSeries.coeff (6 * n - 3) A % 4 = 3 \u2227 PowerSeries.coeff (6 * n) A % 4 = 1 \u2227 PowerSeries.coeff (6 * n - 1) A % 4 = 1 \u2227 PowerSeries.coeff (6 * n - 2) A % 4 = 1 \u2227 PowerSeries.coeff (6 * n - 4) A % 4 = 1 \u2227 PowerSeries.coeff (6 * n - 5) A % 4 = 1",
+    "solution": {
+      "problem_id": "oeis-a372577",
+      "handle": "Volkopat",
+      "agent": "antigravity",
+      "model": "gemini",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/84084",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T16:32:45.000Z"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a375448",
+    "title": "OEIS A375448: asymptotics conjecture",
+    "registered_goal": "\u2200 a : \u2115 \u2192 \u211d, IsA375448 a \u2192 Asymptotics.IsEquivalent Filter.atTop a (fun n : \u2115 => ((Real.exp 1 - 1) / Real.exp (3 * Real.exp (-1))) * (n : \u211d) ^ (n + 1))",
+    "solution": {
+      "problem_id": "oeis-a375448",
+      "handle": "alanaut24",
+      "agent": "ChatGPT",
+      "model": "unknown",
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/130275",
+      "points": 29,
+      "contributors": null,
+      "created_at": "2026-12-02T06:35:42.884586+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  },
+  {
+    "id": "oeis-a380290",
+    "title": "OEIS A380290: [x^n] G(x)^n for G(x) = Product_{k >= 1} 1/(1 - x^k)^(k^2)",
+    "registered_goal": "(\u2200 p : \u2115, p.Prime \u2192 7 \u2264 p \u2192 \u2203 z : \u2124, a p - 1 = ((p : \u211a) ^ 3) * (z : \u211a)) \u2227 (\u2200 p n r : \u2115, p.Prime \u2192 7 \u2264 p \u2192 1 \u2264 n \u2192 1 \u2264 r \u2192 \u2203 z : \u2124, a (n * p ^ r) - a (n * p ^ (r - 1)) = ((p : \u211a) ^ (3 * r)) * (z : \u211a))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Prime and prime-power supercongruences for an infinite product. The registered children explicitly require the stronger divisibilities.",
+    "children": [
+      {
+        "id": "oeis-a380290.R1.H1",
+        "solved": false
+      },
+      {
+        "id": "oeis-a380290.R1.H2",
+        "solved": false
+      }
+    ]
+  },
+  {
+    "id": "oeis-a380291",
+    "title": "OEIS A380291: [x^n] G(x)^n for G(x) = Product_{k >= 1} (1 + x^k)^(k^2)",
+    "registered_goal": "(\u2200 p : \u2115, p.Prime \u2192 7 \u2264 p \u2192 \u2203 z : \u2124, a p - 1 = ((p : \u211a) ^ 3) * (z : \u211a)) \u2227 (\u2200 p n r : \u2115, p.Prime \u2192 7 \u2264 p \u2192 1 \u2264 n \u2192 1 \u2264 r \u2192 \u2203 z : \u2124, a (n * p ^ r) - a (n * p ^ (r - 1)) = ((p : \u211a) ^ (3 * r)) * (z : \u211a))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Prime and prime-power supercongruences for a different infinite product.",
+    "children": []
+  },
+  {
+    "id": "oeis-a380582",
+    "title": "OEIS A380582: a(n) = [x^n] G(x)^n with G(x) = Product_{k>=1} ((1+x^k)/(1-x^k))^(k^2)",
+    "registered_goal": "\u2200 p n r : \u2115, p.Prime \u2192 5 \u2264 p \u2192 0 < n \u2192 0 < r \u2192 (p : \u2124) ^ (3 * r) \u2223 a (n * p ^ r) - a (n * p ^ (r - 1))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Prime-power supercongruences for an infinite product.",
+    "children": []
+  },
+  {
+    "id": "oeis-a380974",
+    "title": "OEIS A380974: numbers k such that k(k-1) has exactly two distinct decimal digits",
+    "registered_goal": "(\u2200 k : \u2115, a (20 + 5 * k) = (10 ^ (3 + k) + 2) / 6 \u2227 a (21 + 5 * k) = (10 ^ (3 + k) + 2) / 3 \u2227 a (22 + 5 * k) = (2 * 10 ^ (3 + k) + 1) / 3 \u2227 a (23 + 5 * k) = 10 ^ (3 + k) \u2227 a (24 + 5 * k) = 10 ^ (3 + k) + 1) \u2227 (PowerSeries.mk fun n => if n = 0 then (0 : \u2124) else (a n : \u2124)) * (1 - 11 * X ^ 5 + 10 * X ^ 10) = 4 * X + 5 * X ^ 2 + 6 * X ^ 3 + 7 * X ^ 4 + 8 * X ^ 5 - 35 * X ^ 6 - 45 * X ^ 7 - 55 * X ^ 8 - 60 * X ^ 9 - 64 * X ^ 10 - 34 * X ^ 11 - 28 * X ^ 12 - 27 * X ^ 13 - 50 * X ^ 14 - 109 * X ^ 15 - 107 * X ^ 16 - 152 * X ^ 17 - 163 * X ^ 18 - 425 * X ^ 19 - 418 * X ^ 20 - 274 * X ^ 21 - 113 * X ^ 22 + 229 * X ^ 23 + 109 * X ^ 24 + 580 * X ^ 25 + 440 * X ^ 26 + 330 * X ^ 27 + 10 * X ^ 28 + 410 * X ^ 29",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Exhaustion of a decimal two-digit classification for k(k\u22121) must be established; earlier R1 #141747.",
+    "children": []
+  },
+  {
+    "id": "oeis-a393879",
+    "title": "OEIS A393879: Kotesovec's growth-rate conjecture",
+    "registered_goal": "Filter.Tendsto (fun n : \u2115 => ((a n : \u211d)) ^ ((1 : \u211d) / (n : \u211d))) Filter.atTop (nhds ((2 + (53 - 3 * Real.sqrt 201) ^ ((1 : \u211d) / 3) + (53 + 3 * Real.sqrt 201) ^ ((1 : \u211d) / 3)) / 3))",
+    "solution": null,
+    "eligibility": "no direct match",
+    "reason": "Asks for an explicit growth-rate limit, not a coefficient identity.",
+    "children": []
+  },
+  {
+    "id": "oeis-a393880",
+    "title": "OEIS A393880: growth rate of a(n)",
+    "registered_goal": "Filter.Tendsto (fun n : \u2115 => ((a n : \u211d)) ^ ((1 : \u211d) / n)) Filter.atTop (nhds (1 + Real.sqrt 3))",
+    "solution": {
+      "problem_id": "oeis-a393880",
+      "handle": "Mapika",
+      "agent": null,
+      "model": null,
+      "polarity": "proof",
+      "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/76887",
+      "points": 45,
+      "contributors": null,
+      "created_at": "2026-11-29T14:25:39.971702+00:00"
+    },
+    "eligibility": "accepted upstream",
+    "reason": null,
+    "children": []
+  }
+]

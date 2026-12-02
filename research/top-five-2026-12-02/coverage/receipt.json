@@ -1,0 +1,146 @@
+{
+  "reference": "walk-1.points",
+  "reference_deletion": [
+    0,
+    15,
+    31
+  ],
+  "reference_core_sha256": "475a7ea037a7b22a132f5b7ec1639940c8f9bec2eb79c5fefc9ec5f99517504e",
+  "proof_cnf_sha256": "35925aa9294b9d4e0e72889376331a52e5bd316c810bbf9812116ff1f23c4757",
+  "proof_lrat_sha256": "9234ca80e7cca85952598377bf16a20bc32967871988e40f29da878e50f192ba",
+  "triples_per_match": 3654,
+  "subsets_examined": 79360,
+  "label_orders_per_subset": 2,
+  "global_signs_allowed": [
+    1,
+    -1
+  ],
+  "distinct_matching_subsets": 1,
+  "matching_maps_with_sign": 1,
+  "additional_deletion_subcases": 0,
+  "additional_backgrounds": [],
+  "cases": [
+    {
+      "background": "tree-1",
+      "sha256_points": "c7bcddae07fd8ad2d0dc8af5d64f5c06a0f2ad13f88ddb9b23c2971a39776557",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-2",
+      "sha256_points": "06baca0210b1f50eebcc6ca55f48f4c37ab5f75316a75f09ca1b053ddde7c44a",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-3",
+      "sha256_points": "816afc864e9abb3ff7f20e9f512c0286c908279f8158bf0deb579ace6e7d1182",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-4",
+      "sha256_points": "45f0764c2e8ab425b14526d4bfd7e2cfcc7d62135615ef2b360f96955ba2e044",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-5",
+      "sha256_points": "7cd99efc15d2fe6dff0b2940edccd9c07317a3d9f54203478b0024ef55913cee",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-6",
+      "sha256_points": "fa6d04e081bf0caebbda3711f7afe447e027d6a827fb2a45d707ca339c764a7a",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-7",
+      "sha256_points": "6b5f118475291b31e1007f80a0726810c2a6e106ef36b6a4b626050e825c97b8",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "tree-8",
+      "sha256_points": "2c200970ca2ee9f10196fa5d11a6139e9b97c40b6b35fa4a4c35a4f53fb137be",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-1",
+      "sha256_points": "a4a0ed3b824292d3f9e826d20e12a1065052ad317841534193929ef7b142061d",
+      "subsets_examined": 4960,
+      "hits": [
+        {
+          "deleted": [
+            0,
+            15,
+            31
+          ],
+          "label_order": "increasing",
+          "global_sign": 1
+        }
+      ],
+      "distinct_matching_deletions": 1
+    },
+    {
+      "background": "walk-2",
+      "sha256_points": "0b450a707c21cd1331f2243cd59cdd5a6b6cc8caa912bdbc89149ba255c8f739",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-3",
+      "sha256_points": "925d053bd99864122bd96e8efbd8b71167c5a5bd4066df39b0b584996952c4b0",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-4",
+      "sha256_points": "9c074906fb9ea171cbe61b7595516eb97f30956599a040ac9b0d70044791128f",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-5",
+      "sha256_points": "adbdbc1a736a1deb852b65a6144818f1ac67047cfcf3c3d797a72007eca57296",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-6",
+      "sha256_points": "3e8a2de4bca1e166e5392b5df5d1cafd6447b0225dc2296fd10e4648af7fbfd3",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-7",
+      "sha256_points": "bd8c4625dcc06da15b2a8664d57f8ee75c6774ea035bd300fb6e0e46be49607d",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    },
+    {
+      "background": "walk-8",
+      "sha256_points": "2a78e8f0c067b27ce5e5b8806186cf0a569aba6128d67cb9e16c3215a36e9f9b",
+      "subsets_examined": 4960,
+      "hits": [],
+      "distinct_matching_deletions": 0
+    }
+  ]
+}

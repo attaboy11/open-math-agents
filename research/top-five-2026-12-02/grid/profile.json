@@ -1,0 +1,223 @@
+{
+  "cases": [
+    {
+      "background": "tree-1",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-2",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-3",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-4",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-5",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-6",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-7",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "tree-8",
+      "examined": 906192,
+      "excluded_after_regridding": 0,
+      "first": 0,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": null
+    },
+    {
+      "background": "walk-1",
+      "examined": 906192,
+      "excluded_after_regridding": 30,
+      "first": 19,
+      "second": 11,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        1,
+        2,
+        6,
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "background": "walk-2",
+      "examined": 906192,
+      "excluded_after_regridding": 22,
+      "first": 8,
+      "second": 14,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        0,
+        1,
+        7,
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "background": "walk-3",
+      "examined": 906192,
+      "excluded_after_regridding": 76,
+      "first": 36,
+      "second": 40,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "background": "walk-4",
+      "examined": 906192,
+      "excluded_after_regridding": 102,
+      "first": 102,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        1,
+        2,
+        5,
+        26,
+        27,
+        30
+      ]
+    },
+    {
+      "background": "walk-5",
+      "examined": 906192,
+      "excluded_after_regridding": 128,
+      "first": 123,
+      "second": 5,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        0,
+        4,
+        5,
+        22,
+        27,
+        28
+      ]
+    },
+    {
+      "background": "walk-6",
+      "examined": 906192,
+      "excluded_after_regridding": 118,
+      "first": 118,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        0,
+        1,
+        12,
+        15,
+        16,
+        30
+      ]
+    },
+    {
+      "background": "walk-7",
+      "examined": 906192,
+      "excluded_after_regridding": 57,
+      "first": 35,
+      "second": 22,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        0,
+        3,
+        4,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "background": "walk-8",
+      "examined": 906192,
+      "excluded_after_regridding": 2,
+      "first": 2,
+      "second": 0,
+      "both": 0,
+      "equally_spaced": 87,
+      "first_excluded_labels": [
+        7,
+        8,
+        9,
+        18,
+        19,
+        31
+      ]
+    }
+  ],
+  "total_subsets": 14499072,
+  "excluded_after_regridding": 535,
+  "actual_horizontal_progressions": 1392
+}

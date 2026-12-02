@@ -1,0 +1,32 @@
+{
+  "ode": {
+    "u": "X**4 - 2*X**3 + 9*X**2/8 - X/8",
+    "v": "X**3 - 3*X**2/2 + 3*X/4 - 1/8",
+    "r": "X**3/2 - 3*X**2/4 + X/2 - 1/8"
+  },
+  "recurrence": {
+    "for_every_n_at_least": 4,
+    "terms": [
+      {
+        "lag": 0,
+        "constant": 1,
+        "slope": 1
+      },
+      {
+        "lag": 1,
+        "constant": 3,
+        "slope": -9
+      },
+      {
+        "lag": 2,
+        "constant": -20,
+        "slope": 16
+      },
+      {
+        "lag": 3,
+        "constant": 16,
+        "slope": -8
+      }
+    ]
+  }
+}

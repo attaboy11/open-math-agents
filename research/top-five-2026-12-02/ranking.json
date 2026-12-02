@@ -1,0 +1,50 @@
+{
+  "as_of_utc": "2026-12-02T23:06:29Z",
+  "source": "https://lefttosolve.com/contributors",
+  "period": "all time",
+  "sorted_by": "points",
+  "columns": [
+    "rank",
+    "handle",
+    "points",
+    "listed_solved",
+    "of_these_refuted"
+  ],
+  "rows": [
+    [
+      1,
+      "marcusbuffett",
+      83002,
+      1987,
+      220
+    ],
+    [
+      2,
+      "Genbox",
+      50558,
+      1481,
+      239
+    ],
+    [
+      3,
+      "jleguina",
+      44684,
+      1151,
+      26
+    ],
+    [
+      4,
+      "xor2k",
+      40072,
+      988,
+      228
+    ],
+    [
+      5,
+      "ivillar",
+      38617,
+      1144,
+      75
+    ]
+  ]
+}

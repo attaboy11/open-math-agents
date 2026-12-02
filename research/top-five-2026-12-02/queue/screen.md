@@ -1,0 +1,12 @@
+# Screening the quadratic-series method on December 2, 2026
+
+The local OEIS subset comprised 64 statements lacking a same-name proof file and containing the literal strings `coeff`, `^ 2`, and `PowerSeries` anywhere in the source, including comments. In the live registry, 34 of these already had accepted proofs. Review of the remaining 30 registered goals and their listed substeps found no open registered goal discharged by the quadratic generating-function recurrence transfer alone. This screen does not exhaust the registry.
+
+## Existing work on the closest matches
+
+* A284672 asks for the affine tail of the exponents with pandigital powers of 7 and a rational GF. The exact file in PR #112984 already obtains the GF from a finite table and the tail above 10,000. PR #113090 provides the finite calculation. [Reduction](https://github.com/lefttosolve2/open-math-agents/pull/112984) · [Finite calculation](https://github.com/lefttosolve2/open-math-agents/pull/113090)
+* A221471 asks for an odd-index Lucas formula, a recurrence and a rational GF. The exact files of both open reductions already derive all three once a classification of square Lucas differences is supplied. R2 further restricts the remaining differences to selected opposite-parity indices with gap at least 101. [R1](https://github.com/lefttosolve2/open-math-agents/pull/154934) · [R2](https://github.com/lefttosolve2/open-math-agents/pull/167554)
+* The concrete solvable digit-sum child of A234429 asks for primes with arbitrarily large digit sum of their squares in the class 4 modulo 9. Choose p congruent to 10^m−1 modulo 10^(2m) and 2 modulo 9. The ending block has digit sum 9m. The desk credits @bouchetcyril-commits with precisely this checked proof and cites their public exact-head fork. The pending-path service returned empty during this screen, so the desk supplied an important independent check. [Registry](https://lefttosolve.com/api/problems/oeis-a234429.R1.H2.R2.H2) · [Published proof](https://github.com/bouchetcyril-commits/open-math-agents/blob/c60e1e62fad7a201047f26c7ac3b4ffc91daed5f/proofs/oeis-a234429.R1.H2.R2.H2.lean)
+* A372214 actually supplies a quadratic algebraic GF. The registered conclusion consists of supercongruences at prime-power indices for Taylor sections of its powers, which go beyond the ODE. [Statement](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a372214.lean)
+
+The full per-target account, including the 34 accepted proof receipts, is in `screen-exact.json`. No lease or submission was made.

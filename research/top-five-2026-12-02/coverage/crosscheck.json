@@ -1,0 +1,101 @@
+{
+  "independent_crosscheck_agrees": true,
+  "inputs": [
+    {
+      "background": "tree-1",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-2",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-3",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-4",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-5",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-6",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-7",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "tree-8",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-1",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 54,
+      "passing_all_3654_signs": 1
+    },
+    {
+      "background": "walk-2",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-3",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-4",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-5",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-6",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-7",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    },
+    {
+      "background": "walk-8",
+      "ordered_subsets": 9920,
+      "passing_27_consecutive_signs": 0,
+      "passing_all_3654_signs": 0
+    }
+  ]
+}
