@@ -1,0 +1,11 @@
+{
+  "result": "UNSAT",
+  "premises": 6922,
+  "RUP_steps": 6736,
+  "positive_hints": 125487,
+  "source_sha256": {
+    "recordcore27.json": "46d6ad773c1702939e8696b687f03288085d87d2a0e85ddf26478b08804ae555",
+    "recordcore27.cnf": "dd554b8643cca75329f9b89c8748d09627a9ade387f04b220be31332829858f8",
+    "recordcore27.lrat": "c689d2c0596e78693da68729723fd0d6f3e105002c7acc4da5045505d236925b"
+  }
+}
