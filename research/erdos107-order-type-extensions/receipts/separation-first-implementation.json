@@ -1,0 +1,82 @@
+[
+  {
+    "name": "tree-1",
+    "oriented_projection_intervals": 412,
+    "admitting_any_deep_partition": 236
+  },
+  {
+    "name": "tree-2",
+    "oriented_projection_intervals": 886,
+    "admitting_any_deep_partition": 454
+  },
+  {
+    "name": "tree-3",
+    "oriented_projection_intervals": 890,
+    "admitting_any_deep_partition": 522
+  },
+  {
+    "name": "tree-4",
+    "oriented_projection_intervals": 884,
+    "admitting_any_deep_partition": 76
+  },
+  {
+    "name": "tree-5",
+    "oriented_projection_intervals": 874,
+    "admitting_any_deep_partition": 628
+  },
+  {
+    "name": "tree-6",
+    "oriented_projection_intervals": 754,
+    "admitting_any_deep_partition": 432
+  },
+  {
+    "name": "tree-7",
+    "oriented_projection_intervals": 828,
+    "admitting_any_deep_partition": 552
+  },
+  {
+    "name": "tree-8",
+    "oriented_projection_intervals": 854,
+    "admitting_any_deep_partition": 106
+  },
+  {
+    "name": "walk-1",
+    "oriented_projection_intervals": 974,
+    "admitting_any_deep_partition": 0
+  },
+  {
+    "name": "walk-2",
+    "oriented_projection_intervals": 988,
+    "admitting_any_deep_partition": 44
+  },
+  {
+    "name": "walk-3",
+    "oriented_projection_intervals": 992,
+    "admitting_any_deep_partition": 0
+  },
+  {
+    "name": "walk-4",
+    "oriented_projection_intervals": 988,
+    "admitting_any_deep_partition": 0
+  },
+  {
+    "name": "walk-5",
+    "oriented_projection_intervals": 982,
+    "admitting_any_deep_partition": 0
+  },
+  {
+    "name": "walk-6",
+    "oriented_projection_intervals": 988,
+    "admitting_any_deep_partition": 14
+  },
+  {
+    "name": "walk-7",
+    "oriented_projection_intervals": 988,
+    "admitting_any_deep_partition": 8
+  },
+  {
+    "name": "walk-8",
+    "oriented_projection_intervals": 972,
+    "admitting_any_deep_partition": 54
+  }
+]

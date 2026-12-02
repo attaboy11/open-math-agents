@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "verdict": "unknown",
+    "wall_seconds": 90.053,
+    "vars": 36090,
+    "clauses": 638314,
+    "cnf_bytes": 11428798,
+    "cnf_sha256": "cf6e01a97eb8e74d51e97a0b02ae3af85cbbb9224f5a104acfc71d83d420779b",
+    "conflicts": 86579,
+    "decisions": 400725,
+    "propagations": 257229455,
+    "peak_megabytes": 166.79,
+    "solver_version": "2.1.2"
+  },
+  "four": {
+    "verdict": "unknown",
+    "wall_seconds": 90.054,
+    "vars": 36090,
+    "clauses": 474634,
+    "cnf_bytes": 8490770,
+    "cnf_sha256": "37190f8589721c7ba174d7d29e1fe51486c02d219bf2d12ce1f2987e79287ea4",
+    "conflicts": 115491,
+    "decisions": 565429,
+    "propagations": 333120440,
+    "peak_megabytes": 142.19,
+    "solver_version": "2.1.2"
+  },
+  "comparison": "One wall-time-limited run per encoding at seed 107. Solver counters describe the observed search trajectories."
+}

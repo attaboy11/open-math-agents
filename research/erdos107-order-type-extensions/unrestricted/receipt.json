@@ -1,0 +1,68 @@
+{
+  "start_utc": "2026-12-02T22:46:51.133138+00:00",
+  "wall_seconds": 90.053,
+  "exit_code": 0,
+  "result": "unknown",
+  "command": [
+    "/home/agent/.elan/toolchains/leanprover--lean4---v4.33.1/bin/cadical",
+    "--seed=107",
+    "-t",
+    "90",
+    "-w",
+    "assignment.out",
+    "full.cnf"
+  ],
+  "geometry_result": "No verified geometric counterexample or universal proof.",
+  "sha256": {
+    "encode.py": "dfe85fad6143e9fcb2c97adf3ec4909c04d25040f24bd64f1e580d3561e2aca4",
+    "full.cnf": "cf6e01a97eb8e74d51e97a0b02ae3af85cbbb9224f5a104acfc71d83d420779b",
+    "solver.log": "bee2ccda2c85979eeaa696b1ead105f24f006db37a278dec4bd4e7e1e0d8334a"
+  },
+  "encoding": {
+    "n": 33,
+    "k": 7,
+    "signs": 5456,
+    "fixed_signs": 0,
+    "variables": 36090,
+    "clauses": {
+      "packet": 327360,
+      "extend_chain": 216690,
+      "forbid_full_chain": 54810,
+      "record_endpoints": 37942,
+      "forbid_shared_endpoints": 1512
+    },
+    "total_clauses": 638314,
+    "bytes": 11428798
+  },
+  "small_tests": {
+    "realized_direct_sign_assignments": {
+      "with_convex_four": 70,
+      "without_convex_four": 4
+    },
+    "unrestricted_small": [
+      [
+        4,
+        4,
+        10
+      ],
+      [
+        5,
+        4,
+        20
+      ],
+      [
+        8,
+        5,
+        10
+      ],
+      [
+        9,
+        5,
+        20
+      ]
+    ]
+  },
+  "conflicts": "86579",
+  "decisions": "400725",
+  "propagations": "257229455"
+}

@@ -1,0 +1,16 @@
+{
+  "n": 33,
+  "k": 7,
+  "signs": 5456,
+  "fixed_signs": 0,
+  "variables": 36090,
+  "clauses": {
+    "packet": 327360,
+    "extend_chain": 216690,
+    "forbid_full_chain": 54810,
+    "record_endpoints": 37942,
+    "forbid_shared_endpoints": 1512
+  },
+  "total_clauses": 638314,
+  "bytes": 11428798
+}

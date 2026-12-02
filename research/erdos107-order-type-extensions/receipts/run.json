@@ -1,0 +1,65 @@
+{
+  "utc": "2026-12-02T22:52:45.903607+00:00",
+  "target": "Erdos107.erdos_107",
+  "distinct_assigned_proof_targets": 1,
+  "accepted_root_proofs_or_disproofs": 0,
+  "root_proof_submissions": 0,
+  "unresolved_targets": 1,
+  "directed_worker_seconds_from_closed_intervals": 4488.167,
+  "directed_worker_hours": 1.24671,
+  "intervals": [
+    {
+      "id": 151,
+      "worker": "root",
+      "seconds": 1175.087
+    },
+    {
+      "id": 152,
+      "worker": "setup",
+      "seconds": 494.878
+    },
+    {
+      "id": 153,
+      "worker": "mix-separation-stability",
+      "seconds": 888.047
+    },
+    {
+      "id": 154,
+      "worker": "107-twoextra",
+      "seconds": 793.279
+    },
+    {
+      "id": 155,
+      "worker": "107-obstruction-coprime",
+      "seconds": 459.317
+    },
+    {
+      "id": 156,
+      "worker": "witness",
+      "seconds": 114.286
+    },
+    {
+      "id": 157,
+      "worker": "setup",
+      "seconds": 213.888
+    },
+    {
+      "id": 158,
+      "worker": "witness",
+      "seconds": 151.962
+    },
+    {
+      "id": 159,
+      "worker": "setup",
+      "seconds": 197.423
+    }
+  ],
+  "timing_scope": "Only explicitly recorded complete intervals for this run. Untracked independent review is excluded. Concurrent time is summed.",
+  "mathematical_artifacts": [
+    "16 replayed single-addition order types, with 16 independently audited partial-sign proofs",
+    "2 two-free-point, 1 three-free-point and 1 four-free-point finite certificate",
+    "All-size single-exception consecutive-tree bound with a written proof, independent review and finite arithmetic controls",
+    "Two resource-bounded unrestricted 33-point solver runs, both unknown"
+  ],
+  "next_test": "Advance coverage of the 33-point case beyond the specific 29-point order type, or develop an all-size argument for multiple interacting mixed-triple exceptions; the unrestricted root remains open."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "source": "walk-1.points",
+    "sha256": "a4a0ed3b824292d3f9e826d20e12a1065052ad317841534193929ef7b142061d",
+    "points": 32,
+    "distinct_pair_directions": 487,
+    "oriented_chambers": 974,
+    "chambers_passing_secant_test": 0
+  },
+  {
+    "source": "walk-3.points",
+    "sha256": "925d053bd99864122bd96e8efbd8b71167c5a5bd4066df39b0b584996952c4b0",
+    "points": 32,
+    "distinct_pair_directions": 496,
+    "oriented_chambers": 992,
+    "chambers_passing_secant_test": 0
+  },
+  {
+    "source": "walk-4.points",
+    "sha256": "9c074906fb9ea171cbe61b7595516eb97f30956599a040ac9b0d70044791128f",
+    "points": 32,
+    "distinct_pair_directions": 494,
+    "oriented_chambers": 988,
+    "chambers_passing_secant_test": 0
+  },
+  {
+    "source": "walk-5.points",
+    "sha256": "adbdbc1a736a1deb852b65a6144818f1ac67047cfcf3c3d797a72007eca57296",
+    "points": 32,
+    "distinct_pair_directions": 491,
+    "oriented_chambers": 982,
+    "chambers_passing_secant_test": 0
+  }
+]

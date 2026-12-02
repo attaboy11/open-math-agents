@@ -1,0 +1,12 @@
+{
+  "source": "walk-1-d0-15-31",
+  "sha256": "35925aa9294b9d4e0e72889376331a52e5bd316c810bbf9812116ff1f23c4757",
+  "new_labels": 4,
+  "base_one_copies": 233184,
+  "lex_clauses": 180,
+  "verified": {
+    "gp": 140590,
+    "hull": 182797,
+    "area": 967
+  }
+}

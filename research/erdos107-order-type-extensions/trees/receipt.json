@@ -1,0 +1,18 @@
+{
+  "accepted": true,
+  "scope": "Abstract separated-tree recurrence, universal sharp upper bound and abstract attainment; planar interpretation in README",
+  "reference": "https://doi.org/10.4230/LIPIcs.SoCG.2025.13",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": {
+    "TreeBound.lean": "7e6a5103fe1a24bab5f87edd049568c0f4e6c6e9fa614d169f2ed3ce0a7bf438",
+    "AuditTree.lean": "aba27dc2f0a8b3eddae7ee39c3e51f634ba847e9b0e6602483340449ae57b942"
+  },
+  "axioms": {
+    "SeparatedTree.capacity_split": "propext, Classical.choice, Quot.sound",
+    "SeparatedTree.Tree.leaves_le_capacity": "propext, Classical.choice, Quot.sound",
+    "SeparatedTree.Tree.bound": "propext, Classical.choice, Quot.sound",
+    "SeparatedTree.Tree.exists_optimal": "propext, Classical.choice, Quot.sound",
+    "SeparatedTree.Tree.sharp": "propext, Classical.choice, Quot.sound"
+  }
+}

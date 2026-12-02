@@ -1,0 +1,114 @@
+[
+  {
+    "name": "tree-1",
+    "required": 4257,
+    "possible": 4960,
+    "premises": 4264,
+    "rup": 608
+  },
+  {
+    "name": "tree-2",
+    "required": 4214,
+    "possible": 4960,
+    "premises": 3670,
+    "rup": 602
+  },
+  {
+    "name": "tree-3",
+    "required": 4200,
+    "possible": 4960,
+    "premises": 3808,
+    "rup": 678
+  },
+  {
+    "name": "tree-4",
+    "required": 3857,
+    "possible": 4960,
+    "premises": 3664,
+    "rup": 561
+  },
+  {
+    "name": "tree-5",
+    "required": 3706,
+    "possible": 4960,
+    "premises": 2639,
+    "rup": 439
+  },
+  {
+    "name": "tree-6",
+    "required": 3995,
+    "possible": 4960,
+    "premises": 4410,
+    "rup": 722
+  },
+  {
+    "name": "tree-7",
+    "required": 4071,
+    "possible": 4960,
+    "premises": 3589,
+    "rup": 497
+  },
+  {
+    "name": "tree-8",
+    "required": 3980,
+    "possible": 4960,
+    "premises": 3218,
+    "rup": 524
+  },
+  {
+    "name": "walk-1",
+    "required": 3895,
+    "possible": 4960,
+    "premises": 3603,
+    "rup": 726
+  },
+  {
+    "name": "walk-2",
+    "required": 4276,
+    "possible": 4960,
+    "premises": 4346,
+    "rup": 674
+  },
+  {
+    "name": "walk-3",
+    "required": 3990,
+    "possible": 4960,
+    "premises": 3496,
+    "rup": 542
+  },
+  {
+    "name": "walk-4",
+    "required": 4032,
+    "possible": 4960,
+    "premises": 4104,
+    "rup": 726
+  },
+  {
+    "name": "walk-5",
+    "required": 4176,
+    "possible": 4960,
+    "premises": 4131,
+    "rup": 654
+  },
+  {
+    "name": "walk-6",
+    "required": 4018,
+    "possible": 4960,
+    "premises": 3953,
+    "rup": 663
+  },
+  {
+    "name": "walk-7",
+    "required": 4305,
+    "possible": 4960,
+    "premises": 4376,
+    "rup": 682
+  },
+  {
+    "name": "walk-8",
+    "required": 4266,
+    "possible": 4960,
+    "premises": 3962,
+    "rup": 675
+  }
+]

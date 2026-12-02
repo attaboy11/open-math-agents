@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-02",
+  "core": "walk-1 with zero-based 0,15,31 deleted",
+  "cnf_sha256": "35925aa9294b9d4e0e72889376331a52e5bd316c810bbf9812116ff1f23c4757",
+  "checks": [
+    "Removed labels and source matched the archived point list.",
+    "All four new labels can be sorted by the first 20 old-pair side signs, including ties. The 180 conditional lexicographic clauses admit that ordering.",
+    "The three-term determinant and four-area identities have mixed term signs.",
+    "Each staged exterior-side insertion preserves strict convex position; the order and vertex set are audited.",
+    "No completeness assumption on the generation of lazy geometric cuts is needed to infer geometric impossibility from their refutation.",
+    "The proof covers every realization of the labeled original order type and its mirror under global reflection."
+  ]
+}

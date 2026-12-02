@@ -1,0 +1,1 @@
+{"source": "walk-1-d15", "joint_cnf_sha256": "7ad6407c7ddafc6b1ca46ee808b1a1962dca852fb89664cce883b4c3ed48d689", "base_one_copies": 139366, "swap_clauses": 1, "area_identity_clauses": 930, "added": 15557, "classification": {"rank_two_determinant": 4582, "two_visible_edge_insertions": 10975}}

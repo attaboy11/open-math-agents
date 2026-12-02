@@ -1,0 +1,34 @@
+{
+  "packet_mode": "four",
+  "packet_truth_table": {
+    "assignments": 16,
+    "accepted": 8,
+    "clauses": 4
+  },
+  "realized_direct_sign_assignments": {
+    "with_convex_four": 70,
+    "without_convex_four": 4
+  },
+  "unrestricted_small": [
+    [
+      4,
+      4,
+      10
+    ],
+    [
+      5,
+      4,
+      20
+    ],
+    [
+      8,
+      5,
+      10
+    ],
+    [
+      9,
+      5,
+      20
+    ]
+  ]
+}

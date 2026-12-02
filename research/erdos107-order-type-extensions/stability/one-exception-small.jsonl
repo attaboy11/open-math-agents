@@ -1,0 +1,6 @@
+{"n": 3, "unique_unperturbed": 2, "one_flip_candidates": 2, "one_flip_signotopes": 2, "equalities": 2}
+{"n": 4, "unique_unperturbed": 8, "one_flip_candidates": 16, "one_flip_signotopes": 8, "equalities": 6}
+{"n": 5, "unique_unperturbed": 36, "one_flip_candidates": 272, "one_flip_signotopes": 60, "equalities": 2}
+{"n": 6, "unique_unperturbed": 168, "one_flip_candidates": 2938, "one_flip_signotopes": 454, "equalities": 8}
+{"n": 7, "unique_unperturbed": 808, "one_flip_candidates": 26138, "one_flip_signotopes": 3010, "equalities": 46}
+{"n": 8, "unique_unperturbed": 3984, "one_flip_candidates": 211718, "one_flip_signotopes": 18814, "equalities": 120}
