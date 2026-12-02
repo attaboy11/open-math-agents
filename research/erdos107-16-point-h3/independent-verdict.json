@@ -1,0 +1,28 @@
+{
+  "digest": "f7656a6ecbbd194c803c0f320487fa7efae663bc72ced873e4d8044aec95dadd",
+  "bytes": 426891,
+  "fork_commit": "2985ed6cd0e72df1b06be9b7b6881880a7bac324",
+  "verdict": "accepted",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "target": "OMA.R_Erdos107_erdos_107_R1_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1.H3",
+  "main_at_final_check": "fad632af83f3720a53eeb3140142299ef4c8a61d",
+  "main_path_present": false,
+  "verified_equal_dependencies": [
+    "reductions/Erdos107.erdos_107.R1.lean",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.lean",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.lean",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.lean",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean",
+    "tools/check.sh",
+    "tools/lint.py",
+    "tools/oma_audit.lean"
+  ],
+  "exact_search_open": 6,
+  "related_search_open": 16,
+  "new_named_contenders": []
+}

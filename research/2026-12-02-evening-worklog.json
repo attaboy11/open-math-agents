@@ -1,0 +1,26 @@
+{
+  "utc_date": "2026-12-02",
+  "run": "evening",
+  "registered_targets": [
+    "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+    "oeis-a054979.R1.H2.R2.H1",
+    "opg-seymours-self-minor-conjecture"
+  ],
+  "distinct_registered_assignments": 3,
+  "kernel_checked_exact_proof_candidates": 1,
+  "new_upstream_submissions": 0,
+  "new_upstream_credited_proofs": 0,
+  "unresolved_assigned_proof_targets": 2,
+  "other_accepted_literature_reports": 1,
+  "measured_worker_seconds_by_target": {
+    "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3": 3906.708,
+    "oeis-a054979.R1.H2.R2.H1": 218.433,
+    "opg-seymours-self-minor-conjecture": 860.658
+  },
+  "total_measured_worker_seconds": 4985.799,
+  "total_official_points_observed": 1,
+  "total_credited_steps_observed": 1,
+  "total_credited_reductions_observed": 3,
+  "full_root_proofs_observed": 0,
+  "scope": "Closed directed worker intervals only; excludes waiting and unknown endpoints. Official profile figures are cumulative. A054979 was reported as already proved. The other two assignments have no new credited upstream verdict."
+}
