@@ -1,0 +1,42 @@
+{
+  "smaller_seconds": 2.767,
+  "compile_seconds": 2.151,
+  "network_seconds": 15.911,
+  "mass_seconds": 0.071,
+  "threads": 2,
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": [
+    "-O3",
+    "-std=c++20",
+    "-fopenmp",
+    "-fsanitize=signed-integer-overflow",
+    "-fno-sanitize-recover=all"
+  ],
+  "peak_child_rss_kib": 2627980,
+  "large_certificate": {
+    "n": 32,
+    "k": 23,
+    "common_weight_scale": 7257600,
+    "cap": "110523711088219292/110339065093984667",
+    "total_scaled_demand": "110661531594",
+    "total_scaled_supply": "110661531594",
+    "coarse_shapes": 20160075,
+    "groups": 1725,
+    "edges": 181440675,
+    "residual_error_upper_bound": "13839357433433550610678635947/233887245879947188445698200698880",
+    "every_edge_factor_lower_bound": "227755754314689618714490620404233/233887245879947188445698200698880",
+    "every_edge_above_973_over_1000": true
+  },
+  "output_sha256": {
+    "rank32.ratios.tsv": "64fdc3348fdf06810d57bd15c5ac41dd1e9dd411a892a4bf7f396ca117b1d7fe",
+    "rank32.groups.tsv": "e3ae29faae3228e8b3503a58e3aa9a236a95327c285f17f7850cbe6831113c16",
+    "rank32.residual.json": "63d16ba0e39d13979cd58d0fabb30c5a1a2300dd6bb995d6458a9d5f68bb38e1",
+    "rank32.verified.json": "5b9426aadbe8cd4938a22577fcb4aca704cbf946850240df8d43dcb7f68aebc5"
+  },
+  "source_sha256": {
+    "rank32.cpp": "06285650786ea4172e2255d5e46166fbc82235623cef0e4d8617cbf8ac587f59",
+    "verify21.py": "805dd15bfc4a3d9c012457f093d0b9f8414dca6015e13fe0de734fa9396e2143",
+    "mass32.py": "7e75d69e55af9faebbcc62096f97805de0816cc16b545597678dec69cf276e01",
+    "voltage21.json.gz": "bd18984f7bc9f337b96d7ad0544d95193e2d1a9fa512e283e847dbd46683960c"
+  }
+}

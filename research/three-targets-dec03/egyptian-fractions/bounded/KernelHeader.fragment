@@ -1,0 +1,52 @@
+import Mathlib.Data.Nat.Prime.Basic
+import Lean.Elab.Tactic.Omega
+
+namespace Erdos242Bounded
+
+def Witness (p : ℕ) : Prop :=
+  (∃ a c d : ℕ, 0 < a ∧ 0 < c ∧ 0 < d ∧ 4*a*c*d-1 ∣ c*p+a) ∨
+  (∃ c d k s : ℕ, 0 < c ∧ 0 < d ∧ k*s=4*c*c*d+1 ∧ 4*c*d ∣ p+s)
+
+inductive Record
+  | small
+  | factor (d : ℕ)
+  | left (a c d : ℕ)
+  | right (c d k s : ℕ)
+deriving Inhabited
+
+def Record.check (p : ℕ) : Record → Bool
+  | .small => decide (p < 2)
+  | .factor d => decide (1 < d ∧ d < p ∧ d ∣ p)
+  | .left a c d => decide (0 < a ∧ 0 < c ∧ 0 < d ∧ 4*a*c*d-1 ∣ c*p+a)
+  | .right c d k s => decide (0 < c ∧ 0 < d ∧ k*s=4*c*c*d+1 ∧ 4*c*d ∣ p+s)
+
+theorem Record.sound {p : ℕ} (hp : p.Prime) {r : Record} (h : r.check p = true) :
+    Witness p := by
+  cases r with
+  | small => exact False.elim (Nat.not_lt_of_ge hp.two_le (of_decide_eq_true h))
+  | factor d =>
+    obtain ⟨hd, hdp, hdiv⟩ := of_decide_eq_true h
+    rcases (Nat.dvd_prime hp).mp hdiv with h1 | he <;> omega
+  | left a c d => exact Or.inl ⟨a,c,d,of_decide_eq_true h⟩
+  | right c d k s => exact Or.inr ⟨c,d,k,s,of_decide_eq_true h⟩
+
+def checkBlock (dict : Array Record) (base : ℕ) : ℕ → ℕ → ℕ → Bool
+  | 0, _, _ => true
+  | len+1, p, code =>
+    (dict[code % base]?.getD .small).check p &&
+      checkBlock dict base len (p+24) (code/base)
+
+theorem block_sound {dict : Array Record} {base len p code i : ℕ}
+    (h : checkBlock dict base len p code = true) (hi : i < len)
+    (hp : (p+24*i).Prime) : Witness (p+24*i) := by
+  induction len generalizing i p code with
+  | zero => omega
+  | succ len ih =>
+    simp only [checkBlock, Bool.and_eq_true] at h
+    cases i with
+    | zero => simp at hp ⊢; exact Record.sound hp h.1
+    | succ i =>
+      have he : p+24*(i+1) = (p+24)+24*i := by omega
+      rw [he] at hp ⊢
+      exact ih h.2 (by omega) hp
+

@@ -1,0 +1,6 @@
+'ElectricalFlow.edge_current_le_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.potential_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.verified_voltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFilter.exceptional_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFilter.shape_mass_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankFilter.zero_mass_column' depends on axioms: [propext, Classical.choice, Quot.sound]
