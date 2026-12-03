@@ -1,0 +1,27 @@
+{
+  "center_templates": 32,
+  "centers_per_template": 17,
+  "forbidden_minimum_doubled_classes": 15,
+  "smallest_forbidden_cardinality": 32,
+  "proved_maximum_over_templates": 31,
+  "variables_range": [
+    9476,
+    11962
+  ],
+  "input_clauses_range": [
+    233990,
+    369733
+  ],
+  "total_core_clauses": 17404,
+  "total_rup_additions": 10271,
+  "compressed_bytes": 184032,
+  "certificates_sha256": "31114fedcfff6036b5854780b14e71eecf30d316c5fb57a4cfd43124856d11de",
+  "lower_bound_configuration": "walk-4-even-plus-one",
+  "convex_counts": {
+    "3": 4495,
+    "4": 15519,
+    "5": 21891,
+    "6": 11049,
+    "7": 0
+  }
+}

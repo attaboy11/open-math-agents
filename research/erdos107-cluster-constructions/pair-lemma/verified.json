@@ -1,0 +1,38 @@
+{
+  "centers": 17,
+  "hexagons": 163,
+  "heptagons": 0,
+  "required_singletons": [
+    {
+      "radial_states": 32,
+      "local_label": 0,
+      "source_label": 0,
+      "strict_margin": "73/367",
+      "hexagons": 2
+    },
+    {
+      "radial_states": 32,
+      "local_label": 5,
+      "source_label": 9,
+      "strict_margin": "3/199",
+      "hexagons": 3
+    },
+    {
+      "radial_states": 32,
+      "local_label": 6,
+      "source_label": 10,
+      "strict_margin": "914/1195",
+      "hexagons": 2
+    },
+    {
+      "radial_states": 32,
+      "local_label": 9,
+      "source_label": 14,
+      "strict_margin": "217/2544",
+      "hexagons": 2
+    }
+  ],
+  "no_seven_upper_bound": 30,
+  "max_coordinate_gap": 23759,
+  "coordinate_radius": "1/380160"
+}

@@ -1,0 +1,14 @@
+{
+  "reference_sha256": "475a7ea037a7b22a132f5b7ec1639940c8f9bec2eb79c5fefc9ec5f99517504e",
+  "target_sha256": "2c4786cb054497d548224557c7e6dca215fb9364907608fcd784e7a40bddf142",
+  "target_subsets": 4960,
+  "details": [
+    {
+      "k": 4,
+      "reference_count": 13793,
+      "entering": 4960,
+      "matching": 0
+    }
+  ],
+  "unresolved_complements": []
+}

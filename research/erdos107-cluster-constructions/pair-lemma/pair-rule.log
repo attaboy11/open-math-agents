@@ -1,0 +1,1 @@
+'PairExpansion.exact_rule' depends on axioms: [propext, Classical.choice, Quot.sound]

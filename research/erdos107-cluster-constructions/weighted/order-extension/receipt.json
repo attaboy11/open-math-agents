@@ -1,0 +1,18 @@
+{
+  "result": "verified UNSAT",
+  "seconds": 0.652,
+  "input_sha256": "2c4786cb054497d548224557c7e6dca215fb9364907608fcd784e7a40bddf142",
+  "cnf_sha256": "97fe368728f2b487814702c6be850f0703c4d358e7c00d82d1be7f0b4e5e6dcc",
+  "lrat_sha256": "280b2349e213b14765eab1a53ecee960d253d1127d453cea1957e05d075dae44",
+  "cnf_bytes": 3797855,
+  "lrat_bytes": 245606,
+  "source_sha256": {
+    "encode.cpp": "3cbd6464a3cc93fe56e5513440427bc7e8f602762439d2e97d70997cbc1749fd",
+    "independent.cpp": "c53a2155bf662a9200ecad62aae7ae04f3f62820ec66df924717ee224c266cb1"
+  },
+  "checks": [
+    "complete cone clauses independently matched",
+    "LRAT proof verified"
+  ],
+  "geometry": "old_points=32 pair_signs=496 pivot_flags=32 hexagons=22548 clauses=142168"
+}

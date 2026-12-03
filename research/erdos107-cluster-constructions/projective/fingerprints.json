@@ -1,0 +1,187 @@
+{
+  "distinct_projective_order_types": 26,
+  "hexagon_signatures": [
+    {
+      "name": "four-01",
+      "convex_hexagons_by_clean_chart": [
+        26916
+      ]
+    },
+    {
+      "name": "four-02",
+      "convex_hexagons_by_clean_chart": [
+        29098
+      ]
+    },
+    {
+      "name": "four-03",
+      "convex_hexagons_by_clean_chart": [
+        19103,
+        29774
+      ]
+    },
+    {
+      "name": "four-04",
+      "convex_hexagons_by_clean_chart": [
+        30537
+      ]
+    },
+    {
+      "name": "four-05",
+      "convex_hexagons_by_clean_chart": [
+        19726,
+        32307
+      ]
+    },
+    {
+      "name": "four-06",
+      "convex_hexagons_by_clean_chart": [
+        32810
+      ]
+    },
+    {
+      "name": "four-07",
+      "convex_hexagons_by_clean_chart": [
+        19496,
+        31150
+      ]
+    },
+    {
+      "name": "four-08",
+      "convex_hexagons_by_clean_chart": [
+        19030,
+        29679
+      ]
+    },
+    {
+      "name": "four-09",
+      "convex_hexagons_by_clean_chart": [
+        31581
+      ]
+    },
+    {
+      "name": "four-10",
+      "convex_hexagons_by_clean_chart": [
+        18000,
+        27680
+      ]
+    },
+    {
+      "name": "four-11",
+      "convex_hexagons_by_clean_chart": [
+        34440
+      ]
+    },
+    {
+      "name": "four-12",
+      "convex_hexagons_by_clean_chart": [
+        29120
+      ]
+    },
+    {
+      "name": "four-13",
+      "convex_hexagons_by_clean_chart": [
+        26058
+      ]
+    },
+    {
+      "name": "four-14",
+      "convex_hexagons_by_clean_chart": [
+        32618
+      ]
+    },
+    {
+      "name": "four-15",
+      "convex_hexagons_by_clean_chart": [
+        34005
+      ]
+    },
+    {
+      "name": "four-16",
+      "convex_hexagons_by_clean_chart": [
+        18376,
+        28708
+      ]
+    },
+    {
+      "name": "four-17",
+      "convex_hexagons_by_clean_chart": [
+        32407
+      ]
+    },
+    {
+      "name": "four-18",
+      "convex_hexagons_by_clean_chart": [
+        29322
+      ]
+    },
+    {
+      "name": "four-19",
+      "convex_hexagons_by_clean_chart": [
+        29849
+      ]
+    },
+    {
+      "name": "four-20",
+      "convex_hexagons_by_clean_chart": [
+        31157
+      ]
+    },
+    {
+      "name": "four-21",
+      "convex_hexagons_by_clean_chart": [
+        28433
+      ]
+    },
+    {
+      "name": "four-22",
+      "convex_hexagons_by_clean_chart": [
+        19604,
+        31816
+      ]
+    },
+    {
+      "name": "four-23",
+      "convex_hexagons_by_clean_chart": [
+        18247,
+        28201
+      ]
+    },
+    {
+      "name": "four-24",
+      "convex_hexagons_by_clean_chart": [
+        20921,
+        31903
+      ]
+    },
+    {
+      "name": "six",
+      "convex_hexagons_by_clean_chart": [
+        22548,
+        29848
+      ]
+    },
+    {
+      "name": "weighted",
+      "convex_hexagons_by_clean_chart": [
+        22548,
+        29848
+      ]
+    }
+  ],
+  "unique_hexagon_signatures": 25,
+  "collision": [
+    "six",
+    "weighted"
+  ],
+  "largest_number_of_incident_eight_edges_by_clean_chart": {
+    "six": {
+      "baseline": 6,
+      "other": 6
+    },
+    "weighted": {
+      "baseline": 6,
+      "other": 8
+    }
+  }
+}

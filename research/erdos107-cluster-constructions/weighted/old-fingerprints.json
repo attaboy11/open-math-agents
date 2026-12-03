@@ -1,0 +1,587 @@
+[
+  {
+    "name": "original deletion 0, chart 0",
+    "counts": [
+      22420,
+      43884,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 0, chart 6",
+    "counts": [
+      20920,
+      36384,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 1, chart 1",
+    "counts": [
+      22420,
+      43884,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 1, chart 4",
+    "counts": [
+      20920,
+      36384,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 2, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 2, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 3, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 3, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 4, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 4, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 5, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 5, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 6, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 6, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 7, chart 0",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "original deletion 7, chart 3",
+    "counts": [
+      21395,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 0, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 0, chart 4294967292",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 1, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 1, chart 4294967292",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 2, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 2, chart 4294967290",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 3, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 3, chart 4294967286",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 4, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 4, chart 4294967278",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 5, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 5, chart 4294967262",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 6, chart 0",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 6, chart 4294967230",
+    "counts": [
+      20220,
+      34884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 27, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 27, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 28, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 28, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 29, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 29, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 30, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 30, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 31, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 31, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 32, chart 1",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "alternate deletion 32, chart 64",
+    "counts": [
+      21520,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "tree-1",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "tree-2",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "tree-3",
+    "counts": [
+      21620,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "tree-4",
+    "counts": [
+      18895,
+      30384,
+      17148,
+      0
+    ]
+  },
+  {
+    "name": "tree-5",
+    "counts": [
+      22420,
+      43884,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "tree-6",
+    "counts": [
+      21620,
+      37884,
+      22548,
+      0
+    ]
+  },
+  {
+    "name": "tree-7",
+    "counts": [
+      23220,
+      49884,
+      39648,
+      0
+    ]
+  },
+  {
+    "name": "tree-8",
+    "counts": [
+      21395,
+      41634,
+      29848,
+      0
+    ]
+  },
+  {
+    "name": "walk-1",
+    "counts": [
+      20048,
+      26540,
+      10964,
+      0
+    ]
+  },
+  {
+    "name": "walk-2",
+    "counts": [
+      20455,
+      33659,
+      18295,
+      0
+    ]
+  },
+  {
+    "name": "walk-3",
+    "counts": [
+      20478,
+      30090,
+      14143,
+      0
+    ]
+  },
+  {
+    "name": "walk-4",
+    "counts": [
+      17832,
+      26571,
+      14192,
+      0
+    ]
+  },
+  {
+    "name": "walk-5",
+    "counts": [
+      20013,
+      29569,
+      12853,
+      0
+    ]
+  },
+  {
+    "name": "walk-6",
+    "counts": [
+      21237,
+      36503,
+      20768,
+      0
+    ]
+  },
+  {
+    "name": "walk-7",
+    "counts": [
+      19943,
+      26019,
+      10528,
+      0
+    ]
+  },
+  {
+    "name": "walk-8",
+    "counts": [
+      21778,
+      40850,
+      27220,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 10",
+    "counts": [
+      20432,
+      29290,
+      13196,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 11",
+    "counts": [
+      20305,
+      28657,
+      12750,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 12",
+    "counts": [
+      19978,
+      26035,
+      10408,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 13",
+    "counts": [
+      19990,
+      26020,
+      10227,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 14",
+    "counts": [
+      20039,
+      26425,
+      10633,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 15",
+    "counts": [
+      20064,
+      26562,
+      10756,
+      0
+    ]
+  },
+  {
+    "name": "Dec3 compact deletion 32",
+    "counts": [
+      19987,
+      26068,
+      10413,
+      0
+    ]
+  }
+]
