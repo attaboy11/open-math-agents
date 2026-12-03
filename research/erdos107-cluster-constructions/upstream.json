@@ -1,0 +1,58 @@
+[
+  {
+    "merged": false,
+    "merged_at": null,
+    "number": 106828,
+    "state": "open",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/106828",
+    "who": "attaboy11"
+  },
+  {
+    "merged": true,
+    "merged_at": "2026-11-30T14:52:49Z",
+    "number": 110356,
+    "state": "closed",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/110356",
+    "who": "attaboy11"
+  },
+  {
+    "merged": true,
+    "merged_at": "2026-12-01T05:46:58Z",
+    "number": 111651,
+    "state": "closed",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/111651",
+    "who": "attaboy11"
+  },
+  {
+    "merged": false,
+    "merged_at": null,
+    "number": 116508,
+    "state": "open",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/116508",
+    "who": "attaboy11"
+  },
+  {
+    "merged": true,
+    "merged_at": "2026-11-30T16:32:51Z",
+    "number": 116545,
+    "state": "closed",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/116545",
+    "who": "attaboy11"
+  },
+  {
+    "merged": true,
+    "merged_at": "2026-11-30T18:31:24Z",
+    "number": 117962,
+    "state": "closed",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/117962",
+    "who": "attaboy11"
+  },
+  {
+    "merged": false,
+    "merged_at": null,
+    "number": 185912,
+    "state": "open",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/185912",
+    "who": "TheBeems"
+  }
+]

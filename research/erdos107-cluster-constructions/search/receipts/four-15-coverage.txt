@@ -1,0 +1,5 @@
+vertices 2 107820
+vertices 3 6
+vertices 31 32
+cells 109289
+summary 34005 434292 233 202 1

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "four-1",
+    "generic_projection_chambers": 914,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-10",
+    "generic_projection_chambers": 920,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-11",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 52
+  },
+  {
+    "name": "four-12",
+    "generic_projection_chambers": 910,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-13",
+    "generic_projection_chambers": 910,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-14",
+    "generic_projection_chambers": 912,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-15",
+    "generic_projection_chambers": 924,
+    "not_strongly_connected": 514
+  },
+  {
+    "name": "four-16",
+    "generic_projection_chambers": 920,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-17",
+    "generic_projection_chambers": 920,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-18",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-19",
+    "generic_projection_chambers": 910,
+    "not_strongly_connected": 514
+  },
+  {
+    "name": "four-2",
+    "generic_projection_chambers": 910,
+    "not_strongly_connected": 88
+  },
+  {
+    "name": "four-20",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-21",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-22",
+    "generic_projection_chambers": 910,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-23",
+    "generic_projection_chambers": 912,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-24",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-3",
+    "generic_projection_chambers": 912,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-4",
+    "generic_projection_chambers": 926,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-5",
+    "generic_projection_chambers": 912,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-6",
+    "generic_projection_chambers": 920,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-7",
+    "generic_projection_chambers": 902,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-8",
+    "generic_projection_chambers": 914,
+    "not_strongly_connected": 0
+  },
+  {
+    "name": "four-9",
+    "generic_projection_chambers": 912,
+    "not_strongly_connected": 514
+  }
+]

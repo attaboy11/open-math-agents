@@ -1,0 +1,44 @@
+{
+  "background_search": {
+    "generator_seed": 3891447,
+    "raw": 26000,
+    "distinct_start_patterns": 23,
+    "collinear": 0,
+    "duplicate_patterns": 2916,
+    "no_event_or_x_order": 798,
+    "new_scored_patterns": 22286,
+    "with_heptagon": 7579,
+    "heptagon_free": 14707,
+    "families_with_free_moves": 24
+  },
+  "retained_and_certified_order_types": 24,
+  "distinct_affine_insertion_cells": 2622543,
+  "repeated_edge_side_visits": 10421126,
+  "cells_attaining_exact_minimum": 92416,
+  "minima": [
+    1
+  ],
+  "checked_30_subset_fingerprint_pairs": 64948224,
+  "unlabeled_equal_fingerprint_pairs": 0,
+  "no_deep_below_split_in_any_generic_projection": [
+    "four-1",
+    "four-10",
+    "four-12",
+    "four-13",
+    "four-14",
+    "four-16",
+    "four-17",
+    "four-18",
+    "four-20",
+    "four-21",
+    "four-22",
+    "four-23",
+    "four-24",
+    "four-3",
+    "four-4",
+    "four-5",
+    "four-6",
+    "four-7",
+    "four-8"
+  ]
+}

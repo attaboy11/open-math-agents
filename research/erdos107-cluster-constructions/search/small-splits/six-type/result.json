@@ -1,0 +1,9 @@
+{
+  "points_sha256": "e9019086cde2f436efbba5b5c0d1a00dc0dfae40a0eb558b5ea5387f0648e028",
+  "clauses": 185968,
+  "hexagons": 29848,
+  "old_six_subsets": 906192,
+  "cnf_sha256": "f5c8ed53162c43ed6bff2f8adc510e28e9c8b8abbf8e8b467948818b72d9ad0b",
+  "trace_sha256": "82e0dc7de02e0644dc038be2e64de6d6662077e80327c79131557b9a8aae59a9",
+  "status": "verified UNSAT"
+}

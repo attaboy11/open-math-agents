@@ -1,0 +1,194 @@
+[
+  {
+    "name": "four-13",
+    "cnf_sha256": "46d5172ff0e1c4213257ebbbd9bc849e2345214a565cf348a69fd1cca8da26c3",
+    "lrat_sha256": "f5b19e13ee0de901cbe28715e5568f2763eee536d1b1aa2fe61b9adf1ece7afc",
+    "clauses": 163228,
+    "old_hexagons": 26058,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-1",
+    "cnf_sha256": "dc1cfa0432b1e207983015bd0c6baf59680f66ec53668ea6db50c5b32a262190",
+    "lrat_sha256": "1f61d3d1547ae1229bfcab455e884f97a79fd25edf4bd82568f2079a45e8fdcb",
+    "clauses": 168376,
+    "old_hexagons": 26916,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-10",
+    "cnf_sha256": "7448e2216e7372891f3a988b1dbe34033199446a89de096abf39044bb493f8d8",
+    "lrat_sha256": "b658d09ea0336dec2eef8bbb5ae75d37f34a94b957cda769bcc00e94f7092a85",
+    "clauses": 172960,
+    "old_hexagons": 27680,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-23",
+    "cnf_sha256": "bfbf4f81ce33b8076d03a40d1b37a3a3ad9a93b90a9a42cdfb0a5e243e16b984",
+    "lrat_sha256": "e859b342bfa75798b741c0f83087bc5fc51640790ba1346bcc0359e964c4cef8",
+    "clauses": 176086,
+    "old_hexagons": 28201,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-21",
+    "cnf_sha256": "eb159c74263a9ea874dea452436601460971c33ceee7c7a16af74e7ffece1deb",
+    "lrat_sha256": "e8740b38c77e7b52b9ea142f08111ac84d193589b973fc29d0f79ab573d5313a",
+    "clauses": 177478,
+    "old_hexagons": 28433,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-16",
+    "cnf_sha256": "25c0ef6991ce7874881ffd30e494585d7e8b13d87041a5332c1699226ef06fe9",
+    "lrat_sha256": "f4b4671f9ea2bc15201868f7b541a773525c82b3b7d2284c9371cc603240027e",
+    "clauses": 179128,
+    "old_hexagons": 28708,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-2",
+    "cnf_sha256": "f3b6c2f7bbe06e04faae97a990a3b086a991e6aa3c97a42132b85aa052861e52",
+    "lrat_sha256": "1c21817a36df4103d2599145a36c6146506083a650383656ab53bf2b2914cd8e",
+    "clauses": 181468,
+    "old_hexagons": 29098,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-12",
+    "cnf_sha256": "a5d1c70aa77e6c71042dd3fb473363fdbce0fb1c7999efbd94d78962226145ce",
+    "lrat_sha256": "8a1a7f89729d670f0411e186ca04e6b95b28494a453db7fc27e57378a67ebecf",
+    "clauses": 181600,
+    "old_hexagons": 29120,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-18",
+    "cnf_sha256": "4bd6aef3cf441bf9b7777ba458e9324944dac828c44a975da479ffee33f14789",
+    "lrat_sha256": "2e561d30cd5840797673045620c9fc02bed2c993b396ceb9e108f0ac88a2aa8d",
+    "clauses": 182812,
+    "old_hexagons": 29322,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-8",
+    "cnf_sha256": "dacf464bfae5630e5b65e9501313687f83b62a24d00af6ca55daf3832be98f81",
+    "lrat_sha256": "0dc896e9d2fc7e6e9d2f37ab46f10b22c12e6b7e2b47d5e17ed945a95c004f23",
+    "clauses": 184954,
+    "old_hexagons": 29679,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-3",
+    "cnf_sha256": "06e8f805be12b7088bff766231c373204eb9cd6c905a6d2c0c572dfac2b5c450",
+    "lrat_sha256": "f144672e0cc9a3a9ffcff6aef29577187b63afdcd772fc5ccdc9bfc81270ab47",
+    "clauses": 185524,
+    "old_hexagons": 29774,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-19",
+    "cnf_sha256": "f416c319bd093cc3128e19ccce8aee5dc5cefb4f7f98f65996d526634c438928",
+    "lrat_sha256": "4eb06fc222270b798d865ea8f15e6284b53f8ecfbcdd99d0959264c17c5c0a5e",
+    "clauses": 185974,
+    "old_hexagons": 29849,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-4",
+    "cnf_sha256": "05005127b819a4443f9c02f01efdba22e0032f22c11606332259f6b097e1b7e2",
+    "lrat_sha256": "d9cf0e1f24c3550dda58a37a66b3582fb5bf94df1ea3d482a670269eb595b423",
+    "clauses": 190102,
+    "old_hexagons": 30537,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-7",
+    "cnf_sha256": "9e93e19a5976769cdb49a6653e21427b690ae77b743eabd1e45710f566bb8c75",
+    "lrat_sha256": "418565662ccc789aea581d784820b7580e9382d302e66773c0d2cf250a258417",
+    "clauses": 193780,
+    "old_hexagons": 31150,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-20",
+    "cnf_sha256": "21705977f20060233ca1a8221dadcb018b8082087cc82483874f42a0dac9f1de",
+    "lrat_sha256": "f911a311df8b721d9d8f89aba4c94cf6cc90dce094375bf3327bb6360923fc35",
+    "clauses": 193822,
+    "old_hexagons": 31157,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-9",
+    "cnf_sha256": "b4ca06a436ecaff621fe6dcfc94d100bfa51711a0d611c56c4c442da53734890",
+    "lrat_sha256": "a1ac69e98e8208ffb2beda5865617c93cdc227a827fd18b4a603096453e163e0",
+    "clauses": 196366,
+    "old_hexagons": 31581,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-22",
+    "cnf_sha256": "8d0099c36f9af8d133feeacfbd0eb430c79205a6ecd115e1fcf97a317927cf2e",
+    "lrat_sha256": "3ad7c0f2d1b465112410b167b76c002c46c45843b902f31b21e8fcdbef646786",
+    "clauses": 197776,
+    "old_hexagons": 31816,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-24",
+    "cnf_sha256": "9f5b3d3f34ca7b924072a601f280f241fc3d80ad6336ab098fcd15269750a4e8",
+    "lrat_sha256": "21402f66e30347c69095488f06d7bb076f1dc6520a24573e8cb13c08578856cd",
+    "clauses": 198298,
+    "old_hexagons": 31903,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-5",
+    "cnf_sha256": "6c51f462ec0468a3738d98fc58d103617d38340240a399659589ed7e5940a627",
+    "lrat_sha256": "5a95bf65d850cf5323e0df2175f413ae4ad8c09a9c4547c4df81fba2c195228d",
+    "clauses": 200722,
+    "old_hexagons": 32307,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-17",
+    "cnf_sha256": "782b5cadefe9388714e8fa95b5482477c11ad5c303f578579059ecef6766b03a",
+    "lrat_sha256": "f46ef4ffaf9ca68d198a1b11a1008ff6eb4b69b0b15b519f65172c9a24d9597d",
+    "clauses": 201322,
+    "old_hexagons": 32407,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-14",
+    "cnf_sha256": "da096f862371c2f01cf2c9cf71dbe35a543b2bc62a3dafe22deeb663bf3ed1d7",
+    "lrat_sha256": "30dcb652342a31bc05e3ba300520946eb86fd0f1e0485005756e2e60d3044762",
+    "clauses": 202588,
+    "old_hexagons": 32618,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-6",
+    "cnf_sha256": "87e1dd39848a31c8095871b16f62afdbf7d70c5f29d5fbacb29279b5eb32adab",
+    "lrat_sha256": "479af9b674301e9fa387457de6805413819383940e15cfa0d2cfbead06daee77",
+    "clauses": 203740,
+    "old_hexagons": 32810,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-15",
+    "cnf_sha256": "b3fc6dba11e15dae21fb2e4fe97a1dbdd1f51f24dd7fe96b44ddd24cfaea239a",
+    "lrat_sha256": "5135c5faffa5d34578c7900a542241e08d7f60cba1cd3b217bf3c727ae1a455c",
+    "clauses": 210910,
+    "old_hexagons": 34005,
+    "status": "independently audited geometry and verified UNSAT"
+  },
+  {
+    "name": "four-11",
+    "cnf_sha256": "908571a5f6ad2916893104c9c631c5b395154aebde78ed3fd783c8fe40fc712e",
+    "lrat_sha256": "87d1a63eb63770eb4e9d2c9d440f0e7f8bd1ffc5afd081cda8738b06d94d2ba9",
+    "clauses": 213520,
+    "old_hexagons": 34440,
+    "status": "independently audited geometry and verified UNSAT"
+  }
+]

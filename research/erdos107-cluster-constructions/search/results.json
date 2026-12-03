@@ -1,0 +1,866 @@
+[
+  {
+    "name": "four-13",
+    "minimum": 1,
+    "point": [
+      11908106160203766745744512,
+      -888812823585293881831361375,
+      276399957939131662064
+    ],
+    "hexagons": 26058,
+    "distinct_affine_cells": 109265,
+    "edge_side_visits": 434170,
+    "direct_audit": {
+      "input_sha256": "ba092b64cf5ea8cbb03513ff0588bf66f4f19c045bffda047dc402763a6904f4",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25242,
+        49106,
+        29089,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-1",
+    "minimum": 1,
+    "point": [
+      2537028478246848417360000,
+      88942366512020484745011073,
+      62261207021305636992
+    ],
+    "hexagons": 26916,
+    "distinct_affine_cells": 109280,
+    "edge_side_visits": 434256,
+    "direct_audit": {
+      "input_sha256": "a32b493b0033f1f44e53e0a8a41c080a5ffd5beefecc58e7901e46475751e362",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25522,
+        52098,
+        39216,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-10",
+    "minimum": 1,
+    "point": [
+      241420602107952100732800,
+      -34728639232785670504604799,
+      10626188504412694400
+    ],
+    "hexagons": 27680,
+    "distinct_affine_cells": 109283,
+    "edge_side_visits": 434260,
+    "direct_audit": {
+      "input_sha256": "f55a5b4b3be63623b90f64373d9d5a0f012bed5ef34c70966911117c84f35515",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        24908,
+        49191,
+        34225,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-23",
+    "minimum": 1,
+    "point": [
+      163395401097558573338472,
+      26626829733292936301466313,
+      20192883419737457352
+    ],
+    "hexagons": 28201,
+    "distinct_affine_cells": 109268,
+    "edge_side_visits": 434186,
+    "direct_audit": {
+      "input_sha256": "16a33eb26d6ea080e80163ba795c67ef933bb288a4eb05fa1382c744d4496be7",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25228,
+        51317,
+        37270,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-21",
+    "minimum": 1,
+    "point": [
+      127069964755317810855936,
+      1285513974928139701297153,
+      1940282422562684928
+    ],
+    "hexagons": 28433,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "180fda205a0f1530ae4c6712468eafcba2de268a37cd85e2eea1854093abeb77",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25656,
+        52597,
+        37651,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-16",
+    "minimum": 1,
+    "point": [
+      516998526001873533904000,
+      -60946808361291481135993199,
+      20572894158206824720
+    ],
+    "hexagons": 28708,
+    "distinct_affine_cells": 109283,
+    "edge_side_visits": 434260,
+    "direct_audit": {
+      "input_sha256": "0f2fb306cec06827e89b440ba3425953429aee39c28a534cfd10e6287ca71ff5",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25236,
+        51354,
+        37184,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-2",
+    "minimum": 1,
+    "point": [
+      215837892652957986273280,
+      -6534052118454177809766399,
+      6525937861186130944
+    ],
+    "hexagons": 29098,
+    "distinct_affine_cells": 109265,
+    "edge_side_visits": 434170,
+    "direct_audit": {
+      "input_sha256": "eb1cb6a78d7bf574a578f4a1856980c7a5ce1ac6f6001c13e637aeff19b3e119",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25802,
+        54240,
+        41331,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-12",
+    "minimum": 1,
+    "point": [
+      2834816188385429970048000,
+      195147586872417264413184001,
+      83680171480507104000
+    ],
+    "hexagons": 29120,
+    "distinct_affine_cells": 109269,
+    "edge_side_visits": 434192,
+    "direct_audit": {
+      "input_sha256": "4f53484d0b49d29d835cf48d6e89f8b417d523dcb60a41bd251d5a964af3748e",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25344,
+        50854,
+        36655,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-18",
+    "minimum": 1,
+    "point": [
+      -241933322200311409243968,
+      -35995816242236994362669951,
+      101958903472634352
+    ],
+    "hexagons": 29322,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "46b40511df237dc3164b7cda47086025805e84c7351d7cf308d641ce5f79a0f1",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        24178,
+        46433,
+        31858,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-8",
+    "minimum": 1,
+    "point": [
+      -50844752179499378542752,
+      10434330583697692070213855,
+      200239876015576832
+    ],
+    "hexagons": 29679,
+    "distinct_affine_cells": 109280,
+    "edge_side_visits": 434256,
+    "direct_audit": {
+      "input_sha256": "21140d4be04d8b8125d8d2c45d7ec0b880b37f52cd1d8e98a80e8515123ab00f",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25080,
+        49997,
+        34937,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-3",
+    "minimum": 1,
+    "point": [
+      30053566600519100418331020,
+      -9511087418170614107545426271,
+      1316539128903111894708
+    ],
+    "hexagons": 29774,
+    "distinct_affine_cells": 109268,
+    "edge_side_visits": 434186,
+    "direct_audit": {
+      "input_sha256": "0419c7ef2bce3d866ef2bfa330d08571f2dda3e4944ab22bf715c6f997aca92a",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25362,
+        52327,
+        39110,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-19",
+    "minimum": 1,
+    "point": [
+      179147485147556673216,
+      -46463491959948204480191,
+      96328252344424128
+    ],
+    "hexagons": 29849,
+    "distinct_affine_cells": 109265,
+    "edge_side_visits": 434170,
+    "direct_audit": {
+      "input_sha256": "5e4f08cfdef09caac794a642691747f7b50c75aefd2bfe17bcfd47860ab79229",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25228,
+        51425,
+        37509,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-4",
+    "minimum": 1,
+    "point": [
+      -66024715110432146252800,
+      4967418180526062387132161,
+      281038467091215680
+    ],
+    "hexagons": 30537,
+    "distinct_affine_cells": 109292,
+    "edge_side_visits": 434308,
+    "direct_audit": {
+      "input_sha256": "cf418b86410e9a42f618fb105e4f6f86d68b4a1d50de1ba0b37e7442c40f96a1",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        24522,
+        47266,
+        31143,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-7",
+    "minimum": 1,
+    "point": [
+      -17227170919323464704,
+      9637827970875646282753,
+      42123790051267584
+    ],
+    "hexagons": 31150,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "1c42567b311ed897e25b1c7bbe2f3685b46f0715712e625bcc45a78017e4bbd6",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25546,
+        53299,
+        39685,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-20",
+    "minimum": 1,
+    "point": [
+      35976591922175788492994580,
+      7594344781945747714700121181,
+      1664660733737670909630
+    ],
+    "hexagons": 31157,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "7239d4fc3f77f0585bd3b9abcac013c156dc19f8c0484ab6b59d0323cb6f4dc6",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25576,
+        53426,
+        40305,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-9",
+    "minimum": 1,
+    "point": [
+      124111394778232901865600,
+      -85281747369798840817469439,
+      13465106431170316480
+    ],
+    "hexagons": 31581,
+    "distinct_affine_cells": 109281,
+    "edge_side_visits": 434262,
+    "direct_audit": {
+      "input_sha256": "975b68d4aa51b3000ee9aaabb71206fd40ef022408d3722df3e444c958f24c9f",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25602,
+        54017,
+        41240,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-22",
+    "minimum": 1,
+    "point": [
+      156475837174781785953600,
+      20457343067907093493147199,
+      6832089898730870400
+    ],
+    "hexagons": 31816,
+    "distinct_affine_cells": 109269,
+    "edge_side_visits": 434192,
+    "direct_audit": {
+      "input_sha256": "2bb49751b644f2725035d8a8ce4dcee0b671bf459d0b2bdf379b0694b6f9584e",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25494,
+        52920,
+        39262,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-24",
+    "minimum": 1,
+    "point": [
+      189214198516973380915200,
+      1282267790812196525443201,
+      2965891799014508800
+    ],
+    "hexagons": 31903,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "86790ab752df9ffceb85e921149c6ef2a71a579b9ebf7852f8f1bdfa384f016e",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25332,
+        52375,
+        39321,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-5",
+    "minimum": 1,
+    "point": [
+      15619443930973946880000,
+      -1126082890929041918879999,
+      4938634960254816000
+    ],
+    "hexagons": 32307,
+    "distinct_affine_cells": 109281,
+    "edge_side_visits": 434262,
+    "direct_audit": {
+      "input_sha256": "7124b95842a0ac5caad085350dd2b72cb98bd7b9d68167d4a56eeae6395f9142",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25880,
+        55320,
+        42176,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-17",
+    "minimum": 1,
+    "point": [
+      -3984831845501489664000,
+      176065484508245650585599,
+      10019207942656000
+    ],
+    "hexagons": 32407,
+    "distinct_affine_cells": 109287,
+    "edge_side_visits": 434282,
+    "direct_audit": {
+      "input_sha256": "ddcf8ef1f1dab03fb449b12232f7ea7d7f33e3265c444d560d0fd5431a68f37f",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25128,
+        50783,
+        36546,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-14",
+    "minimum": 1,
+    "point": [
+      49470269819022057984,
+      -23165359459878298798079,
+      38225911023979008
+    ],
+    "hexagons": 32618,
+    "distinct_affine_cells": 109277,
+    "edge_side_visits": 434240,
+    "direct_audit": {
+      "input_sha256": "cc2a6607b74986e014c2aba455bcdb21b123e9e8546a07e0f51ff4271e05654d",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25662,
+        54288,
+        41519,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-6",
+    "minimum": 1,
+    "point": [
+      -381877441789753163165184,
+      -164125948335031555713103871,
+      3282647743163147520
+    ],
+    "hexagons": 32810,
+    "distinct_affine_cells": 109287,
+    "edge_side_visits": 434282,
+    "direct_audit": {
+      "input_sha256": "9f3ad4ff7da5fa0f804981286a1433cb2b72a4bd250abce615e846d40d9093bc",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        24744,
+        49536,
+        35891,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-15",
+    "minimum": 1,
+    "point": [
+      3349539815306801957539200,
+      -518036953356793862315740799,
+      146831018950725364800
+    ],
+    "hexagons": 34005,
+    "distinct_affine_cells": 109289,
+    "edge_side_visits": 434292,
+    "direct_audit": {
+      "input_sha256": "9cf919be99372b4ad10d042d99a691e1f2fe384d36c2082d57a3886f1ac7c0f4",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        25908,
+        56017,
+        44354,
+        1
+      ]
+    }
+  },
+  {
+    "name": "four-11",
+    "minimum": 1,
+    "point": [
+      -2032051390622453714071968,
+      -155723344047767855560104001,
+      2121577983417384144
+    ],
+    "hexagons": 34440,
+    "distinct_affine_cells": 109259,
+    "edge_side_visits": 434150,
+    "direct_audit": {
+      "input_sha256": "841e7199fa637b903fe781f51708444df288911c157ca3981c34396ac8300165",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        24032,
+        48002,
+        35070,
+        1
+      ]
+    }
+  }
+]
