@@ -1,0 +1,72 @@
+{
+  "ordered_triples": "lex, one based IDs",
+  "rules": [
+    {
+      "required": [
+        -19,
+        33,
+        35,
+        41,
+        -46,
+        59,
+        73,
+        -78
+      ],
+      "covers": [
+        6,
+        7
+      ]
+    },
+    {
+      "required": [
+        19,
+        -33,
+        -35,
+        -37,
+        46,
+        -59,
+        -73,
+        78
+      ],
+      "covers": [
+        0,
+        1
+      ]
+    },
+    {
+      "required": [
+        -8,
+        -28,
+        29,
+        -33,
+        -35,
+        46,
+        -59,
+        -73,
+        78
+      ],
+      "covers": [
+        4,
+        5
+      ]
+    },
+    {
+      "required": [
+        8,
+        28,
+        -30,
+        33,
+        35,
+        -46,
+        59,
+        73,
+        -78
+      ],
+      "covers": [
+        2,
+        3
+      ]
+    }
+  ],
+  "note": "Each listed conjunction is impossible for points in increasing x-order. Shortening is heuristic."
+}

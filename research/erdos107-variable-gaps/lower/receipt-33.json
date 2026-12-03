@@ -1,0 +1,9 @@
+{
+  "point_count": 33,
+  "overlapping_windows": 10,
+  "distinct_wall_words": 1024,
+  "distinct_order_types": 1024,
+  "verified_nonzero_areas": 5586944,
+  "generated_order_types_sha256": "e65368f44029181d5a1f8b436e6dfefc20352ad41136e8ead130a7351277bdc4",
+  "source_sha256": "2e18883224ea9726eb83e9c54ca6c34d7c422f53482d97f1f187c3150c7b4e6b"
+}

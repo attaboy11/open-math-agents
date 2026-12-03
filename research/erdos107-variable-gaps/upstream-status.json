@@ -1,0 +1,167 @@
+{
+  "observed_at_utc": "2026-12-03T18:09:32.359195+00:00",
+  "upstream_main": "175f0c372b8970ee36945931eff6c28810065f05",
+  "fork_ledger": "0c411bc45711787f297a1eeec12fd8497405432d",
+  "open_actionable_rejections": {
+    "handle": "attaboy11",
+    "asOf": "2026-12-03T17:57:21.968Z",
+    "total": 0,
+    "next": null,
+    "submissions": []
+  },
+  "account_submissions": [
+    {
+      "id": "oeis-a225538.R1",
+      "role": "reduction",
+      "pr": 111651,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/111651",
+      "desk": "accepted",
+      "github": "closed",
+      "merged_at": "2026-12-01T05:46:58Z",
+      "upstream_blob": "930e8e5326164f91dcb6573b541c47f2e61380d5"
+    },
+    {
+      "id": "oeis-a338024.R1",
+      "role": "reduction",
+      "pr": 117962,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/117962",
+      "desk": "accepted",
+      "github": "closed",
+      "merged_at": "2026-11-30T18:31:24Z",
+      "upstream_blob": "bcbca90381d90285370fcca9766892490d6946ce"
+    },
+    {
+      "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.H1.R1",
+      "role": "reduction",
+      "pr": 116545,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/116545",
+      "desk": "accepted",
+      "github": "closed",
+      "merged_at": "2026-11-30T16:32:51Z",
+      "upstream_blob": "af2a78ef18362ac6e66a74c260574ed90123ac0c"
+    },
+    {
+      "id": "Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H4.R1.H3.R1.H4",
+      "role": "proof",
+      "pr": 110356,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/110356",
+      "desk": "accepted",
+      "github": "closed",
+      "merged_at": "2026-11-30T14:52:49Z",
+      "upstream_blob": "019d22e5cba5a8b990b15c14adee9988687b0741"
+    },
+    {
+      "id": "Erdos891.erdos_891.variants.case_k_2.R1.H3.R1.H1.R1",
+      "role": "reduction",
+      "pr": 116508,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/116508",
+      "desk": "sent",
+      "github": "open",
+      "merged_at": null,
+      "upstream_blob": null
+    },
+    {
+      "id": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2",
+      "role": "proof",
+      "pr": 106828,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/106828",
+      "desk": "sent",
+      "github": "open",
+      "merged_at": null,
+      "upstream_blob": null
+    }
+  ],
+  "h3": {
+    "id": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+    "registry": {
+      "id": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+      "solved": false,
+      "blocked": false,
+      "refuted": false,
+      "liveAgents": 0,
+      "solution": null,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/130067"
+    },
+    "desk_earliest_as_of": "2026-12-03T17:57:21.968Z",
+    "desk_earliest_for_h3": null,
+    "upstream_main_blob": null,
+    "our_fork_head": "2985ed6cd0e72df1b06be9b7b6881880a7bac324",
+    "our_fork_blob": "74a242246ddc944b3012d6222b4957f444bd0b52",
+    "our_fork_sha256": "f7656a6ecbbd194c803c0f320487fa7efae663bc72ced873e4d8044aec95dadd",
+    "our_exact_head_prs": [],
+    "open_exact_title_candidates": [
+      [
+        181199,
+        "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.R1"
+      ],
+      [
+        185912,
+        "[batch] 1 files: Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3"
+      ]
+    ],
+    "competitor": {
+      "number": 185912,
+      "title": "[batch] 1 files: Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+      "state": "open",
+      "head": "40687a6222f06f91d6796f34f7b65e00adfabc25",
+      "base": "main",
+      "created_at": "2026-12-03T02:45:54Z",
+      "updated_at": "2026-12-03T02:45:54Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/185912",
+      "author": "TheBeems",
+      "changed_files": 1,
+      "merged_at": null,
+      "exact_change": "A\tproofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "blob": "edacce002ad2dcd58895d85eb152c343f265a59c",
+      "observed_github_comments": 0
+    },
+    "ledger_reconciliation": "A distinct open proof now occupies the H3 path. The December 2 ledger entry that described the fork candidate as awaiting filing predates PR #185912."
+  },
+  "earlier_erdos396_competitor": {
+    "number": 106776,
+    "state": "open",
+    "merged_at": null,
+    "checked_commit": "d6a383ce9493505b59a13a781ac061c96a8adfc1",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/106776"
+  },
+  "green14_competitor": {
+    "number": 164414,
+    "state": "open",
+    "merged_at": null,
+    "checked_commit": "d7336bfb2725797493f200cc6acafcc0fe48fd7e",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/164414"
+  },
+  "other_earliest_paths": {
+    "proofs/oeis-a338024.R1.H2.lean": {
+      "pr": 173394,
+      "by": "deetilya",
+      "since": "2026-12-01T19:54:48Z"
+    },
+    "proofs/oeis-a225538.R1.H1.lean": {
+      "pr": 164964,
+      "by": "vadimloginov",
+      "since": "2026-12-01T08:52:10Z"
+    },
+    "proofs/Green14.W_3_15.R1.H2.R1.H4.R1.H4.R1.H2.lean": {
+      "pr": 164414,
+      "by": "soccer1902",
+      "since": "2026-12-01T01:21:27Z"
+    },
+    "proofs/oeis-a338024.R1.H1.lean": {
+      "pr": 162750,
+      "by": "shtorin",
+      "since": "2026-11-30T19:01:04Z"
+    },
+    "proofs/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R3.H2.R2.H2.lean": {
+      "pr": 106776,
+      "by": "leirosario97-debug",
+      "since": "2026-11-29T16:26:11Z"
+    }
+  },
+  "recheck": [
+    "https://lefttosolve.com/api/pending?handle=attaboy11&view=open-rejections",
+    "https://github.com/lefttosolve2/open-math-agents/pull/185912/files",
+    "https://github.com/lefttosolve2/open-math-agents/pull/106776",
+    "https://github.com/attaboy11/open-math-agents/blob/0c411bc45711787f297a1eeec12fd8497405432d/research/PROGRESS.md"
+  ]
+}

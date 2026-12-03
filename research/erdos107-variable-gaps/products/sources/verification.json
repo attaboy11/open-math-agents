@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "url": "https://oriented.sourceforge.net/examples/ringel-0.html",
+      "sha256": "982bd3cb69c0cdaf1e4cf850663eb49e5d61d17528e190b63a26bcbe92348908"
+    },
+    {
+      "url": "https://oriented.sourceforge.net/examples/ringel-7.html",
+      "sha256": "a0197190c358c4da66125d3f5e1478dcb0bb95e71bd192f0c11c3188a87ea088"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/techno-optimist/erdos-frontier-atlas/acb2aba3fbe7c65e4d6c465c5f4d688e19e4c6a4/certificates/ringel-nonstretchability/lean/RingelNotStretchable.lean",
+      "sha256": "a82715698d497bae1440296f7d258106ea344e4f63ecfa8ee749f488bcf3f337"
+    }
+  ],
+  "reconstruction_script_sha256": "6d2dccdae96aebebcb4245c2acef56f99f5d17e47de9b7279a1de69bb4160efd",
+  "output_sha256": "512f2cef7b14ecc1fe04b21a64312190ab980c955f53ccac654adcb8f0aff202",
+  "two_projection_signs_agree": true,
+  "every_sign_agrees_with_pinned_lean_table": true,
+  "n_triples": 84,
+  "n_swaps": 36,
+  "n_packets": 126,
+  "rechecked_at_utc": "2026-12-03",
+  "notes": "The upstream Lean declaration was read for the source comparison. The nonstretchability theorem was not recompiled in this extraction."
+}

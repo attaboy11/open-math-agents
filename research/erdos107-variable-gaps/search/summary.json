@@ -1,0 +1,86 @@
+{
+  "archived_seed_hexagon_counts": {
+    "tree-1": 50680,
+    "tree-2": 51660,
+    "tree-3": 23942,
+    "tree-4": 19930,
+    "tree-5": 31080,
+    "tree-6": 30100,
+    "tree-7": 51160,
+    "tree-8": 38130,
+    "walk-1": 14328,
+    "walk-2": 24330,
+    "walk-3": 15895,
+    "walk-4": 17208,
+    "walk-5": 14499,
+    "walk-6": 26975,
+    "walk-7": 14559,
+    "walk-8": 34522
+  },
+  "archived_seed_heptagon_count": 1,
+  "seeded_from": "erdos107-final (eight recursive trees and eight general-position mutations)",
+  "raw_proposals": 67000,
+  "duplicate_labeled_signatures": 4169,
+  "collinear": 96,
+  "no_crossing": 3492,
+  "newly_scored_labeled_signatures": 59243,
+  "with_0_heptagons": 0,
+  "with_1_heptagon": 8147,
+  "with_2_heptagons": 175,
+  "previously_unique_heptagon_destroyed": 21687,
+  "replaced_by_single_different_heptagon": 12,
+  "best_exact": {
+    "input_sha256": "e1dda2d9776117638b15075ff8189e611143f9501bf3169d18d4585cf600f101",
+    "general_position_triples": 5456,
+    "largest_convex_size": 7,
+    "witness": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      32
+    ],
+    "counts": [
+      1,
+      33,
+      528,
+      5456,
+      22870,
+      32030,
+      13908,
+      1
+    ]
+  },
+  "compact": {
+    "input": "compact.points",
+    "matching_triples": 5456,
+    "horizontal_span": 960,
+    "max_abs_y": 154231,
+    "independent_check": {
+      "input_sha256": "97bd48fd4bf84e38ce1e5273d08ccd8560276e64fcc17b72840c9bac8b72ffc2",
+      "general_position_triples": 5456,
+      "largest_convex_size": 7,
+      "witness": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        32
+      ],
+      "counts": [
+        1,
+        33,
+        528,
+        5456,
+        22870,
+        32030,
+        13908,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "assertion": "Each of the four clauses is necessary for a strict planar realization under the verified order and signs. Within the packet system they exclude exactly the eight enumerated nine-label orientations satisfying all nine guards.",
+  "checked_pivot_guard_source_sha256": "b055de05546be9e91a504961686310b77fc73fd49b6d4ffb12b02d2b1ec9b375",
+  "lrats": [
+    {
+      "name": "clause-0",
+      "verified_rup_additions": 85
+    },
+    {
+      "name": "clause-1",
+      "verified_rup_additions": 85
+    },
+    {
+      "name": "clause-2",
+      "verified_rup_additions": 87
+    },
+    {
+      "name": "clause-3",
+      "verified_rup_additions": 86
+    },
+    {
+      "name": "count",
+      "verified_rup_additions": 303
+    }
+  ],
+  "signature_count": 8,
+  "rule_lengths": [
+    8,
+    8,
+    9,
+    9
+  ],
+  "nine_label_packet_blocks": 126,
+  "distinct_33_label_packet_blocks_tested": 3279,
+  "embedded_arithmetic_progressions": 52,
+  "appended_clauses": 208,
+  "unchanged_base_clauses": 474634,
+  "variables": 36090,
+  "base_sha256": "37190f8589721c7ba174d7d29e1fe51486c02d219bf2d12ce1f2987e79287ea4",
+  "guarded_sha256": "0cd2c0fe8c4817652b050288851f034d85c3cc9f693e27484a644a651d81763a",
+  "input_hashes": {
+    "lean/Ringel.lean": "b055de05546be9e91a504961686310b77fc73fd49b6d4ffb12b02d2b1ec9b375",
+    "lean/receipt.json": "f55a0a3d8c30dfe9778aef297499ce4be607173e5c318c51f14c219f21469363",
+    "small-clauses.json": "f7984745af2148fe9cf2fff549a9b5c68870dcca4d6e81eaa4ca512fed93da3e",
+    "negative-signatures.txt": "daa3f476284b1180e6595da41b87f049bfaa74e01de7953635f45ae06d703f51",
+    "clause-0.cnf": "045be39224b50d099ebbe12a8b9235b3417f601bd44af1bbcee619c962d54a71",
+    "clause-0.lrat": "01b4c8a1570afdcb4f5ad56b3cd24cddede1a5ffad596a598122537f44d7e750",
+    "clause-1.cnf": "d7477d18a16355941b707a2ebc659b8dd65216da66e344f7c851cb5e511be1cc",
+    "clause-1.lrat": "26bd54a408851d872e6b1bc3ee659696e26f82727d7d8e5677800197b271f467",
+    "clause-2.cnf": "8558a52a08d7c0323d35aca3d6b59b6bd797764bb428e1f564bbcf50b25565dc",
+    "clause-2.lrat": "7c934a9532ecdf392134f50a0ee16cb82405800d0f0c5322d8a01985f5507e8f",
+    "clause-3.cnf": "a1b3a74f9f9a31cecbc674b02ce96b88fcd421b3bd942664088065389d90832f",
+    "clause-3.lrat": "d07d1fddd7b0be66a62e9ab504a2ed49cab387c59a067c66e14f49d920b27d42",
+    "count.cnf": "81b41f650432ddf0ac8b226798dbe6c26aae7bdf4a33286d64584ffb90f35f9a",
+    "count.lrat": "406d576bdcca2ca90002767cc451f2282dde9bbd527b11a86857cc8de5ff1797"
+  },
+  "verifier_sha256": "1216d5211efec26947c2aeae7835fa2ce380f3d72cb7c2a7d678ea4ff94173d1"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "corruption": "remove final empty clause",
+    "caught": "no proof of contradiction"
+  },
+  {
+    "corruption": "flip guard flag in first parity clause",
+    "caught": "parity/flag polarity mismatch"
+  },
+  {
+    "corruption": "flip one embedded literal",
+    "caught": "embedded clauses or signs differ"
+  }
+]

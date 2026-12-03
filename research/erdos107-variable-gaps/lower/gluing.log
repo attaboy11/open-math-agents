@@ -1,0 +1,5 @@
+'GridGluing.fit_three' depends on axioms: [propext, Quot.sound]
+'GridGluing.fit_area' depends on axioms: [propext, Quot.sound]
+'GridGluing.area_after_quadratic' depends on axioms: [propext, Quot.sound]
+'GridGluing.bounded_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridGluing.templates' depends on axioms: [propext]

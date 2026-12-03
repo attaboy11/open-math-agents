@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-03T18:16:49.096023+00:00",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "exit_code": 0,
+  "elapsed_seconds": 2.866,
+  "kind": "Fresh flattened source, outside project, using pinned Mathlib oleans only.",
+  "proof_sha256": "a8f10aa65a8213c6277673bdef73d18ba49d8d586b2c81aaf19c0f86666686aa",
+  "source_plus_axiom_commands_sha256": "f0aa94d9b237ae5f5a9331b484c8a3980c6ea69d2bdcf0b9d56fcb56705bd753",
+  "inputs": {
+    "Plucker.lean": "608117de8ecd05f6c1393f3df0d0db877d4d3f69e5655d8f35bb7adcf14b95a7",
+    "Ringel.lean": "b055de05546be9e91a504961686310b77fc73fd49b6d4ffb12b02d2b1ec9b375",
+    "Audit.lean": "913c9cb9ea6a2df2da0b3fd9d4f0199218e528c797a449b12b064a7c9fea605c",
+    "build.py": "2c1f9673927d05a387b39d57f7b3f52e9cf8d9b377d5a599a29f150b3f7f13ec",
+    "../best.json": "9ed42a8f9d8cb1b197c8fe0533e1c999b1b18883d4c34c936a359b55529c9731",
+    "../sources/ringel.json": "512f2cef7b14ecc1fe04b21a64312190ab980c955f53ccac654adcb8f0aff202"
+  },
+  "audit": [
+    "'GapProducts.pivot_plucker' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.logPair_lt_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.logPair_lt_of_signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.logPair_lt_of_product_pos' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.Ringel.impossible_of_productGuard' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.Ringel.productGuard_of_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.Ringel.not_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "comparisons": 9,
+  "exact_signed_triangle_assumptions_sufficient": 35,
+  "full_orientation_table_triples": 84
+}

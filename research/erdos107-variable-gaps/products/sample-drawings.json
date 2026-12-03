@@ -1,0 +1,26 @@
+{
+  "drawings": [
+    "tree-1",
+    "tree-2",
+    "tree-3",
+    "tree-4",
+    "tree-5",
+    "tree-6",
+    "tree-7",
+    "tree-8",
+    "walk-1",
+    "walk-2",
+    "walk-3",
+    "walk-4",
+    "walk-5",
+    "walk-6",
+    "walk-7",
+    "walk-8",
+    "primary",
+    "compact"
+  ],
+  "nine_label_subdrawings": 936,
+  "short_clauses_checked": 3744,
+  "violations": 0,
+  "rules_sha256": "f7984745af2148fe9cf2fff549a9b5c68870dcca4d6e81eaa4ca512fed93da3e"
+}

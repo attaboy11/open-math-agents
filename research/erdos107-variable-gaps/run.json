@@ -1,0 +1,61 @@
+{
+  "date_utc": "2026-12-03",
+  "target": "Erdos107.erdos_107",
+  "distinct_assigned_proof_targets": 1,
+  "newly_accepted_proof_targets": 0,
+  "unresolved_assigned_proof_targets": 1,
+  "new_upstream_submissions": 0,
+  "active_worker_seconds": 2373.543,
+  "counting": "Closed, separately recorded intervals in this run. Simultaneous workers count separately. Scouting without a tracked interval and publishing after mathematical work are excluded.",
+  "intervals": [
+    {
+      "id": 161,
+      "worker": "witness-vargap",
+      "start": "2026-12-03T18:07:24.692+00:00",
+      "end": "2026-12-03T18:13:43.043+00:00",
+      "state": "closed",
+      "seconds": 378.351
+    },
+    {
+      "id": 162,
+      "worker": "root",
+      "start": "2026-12-03T18:08:59.771+00:00",
+      "end": "2026-12-03T18:22:57.259+00:00",
+      "state": "closed",
+      "seconds": 837.488
+    },
+    {
+      "id": 163,
+      "worker": "atlas-six",
+      "start": "2026-12-03T18:09:11.060+00:00",
+      "end": "2026-12-03T18:16:31.828+00:00",
+      "state": "closed",
+      "seconds": 440.768
+    },
+    {
+      "id": 164,
+      "worker": "mix-grid-lower",
+      "start": "2026-12-03T18:09:31.094+00:00",
+      "end": "2026-12-03T18:15:57.006+00:00",
+      "state": "closed",
+      "seconds": 385.912
+    },
+    {
+      "id": 165,
+      "worker": "setup",
+      "start": "2026-12-03T18:14:02.014+00:00",
+      "end": "2026-12-03T18:17:20.071+00:00",
+      "state": "closed",
+      "seconds": 198.057
+    },
+    {
+      "id": 166,
+      "worker": "setup",
+      "start": "2026-12-03T18:19:50.177+00:00",
+      "end": "2026-12-03T18:22:03.144+00:00",
+      "state": "closed",
+      "seconds": 132.967
+    }
+  ],
+  "account_standing": "One previously merged proof step and three merged reductions. Two author PRs open. No open actionable rejection returned at the check."
+}

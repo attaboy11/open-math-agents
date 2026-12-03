@@ -1,0 +1,4 @@
+Verified all 908 packet masks and all 18,160 strict integer orientations.
+grid [0, 1, 2, 3, 4, 5] realized 888 refuted 20
+grid [0, 3, 4, 5, 8, 10] realized 892 refuted 16
+grid [0, 4, 5, 6, 7, 15] realized 892 refuted 16

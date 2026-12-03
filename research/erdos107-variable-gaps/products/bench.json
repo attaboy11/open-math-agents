@@ -1,0 +1,23 @@
+{
+  "conflict_budget": 50000,
+  "seed": 107,
+  "version": "2.1.2",
+  "baseline": {
+    "result": "unknown",
+    "wall_seconds": 42.076,
+    "sha256": "37190f8589721c7ba174d7d29e1fe51486c02d219bf2d12ce1f2987e79287ea4",
+    "header": "p cnf 36090 474634",
+    "conflicts": 50000,
+    "decisions": 209968,
+    "propagations": 156341629
+  },
+  "filtered": {
+    "result": "unknown",
+    "wall_seconds": 39.998,
+    "sha256": "0cd2c0fe8c4817652b050288851f034d85c3cc9f693e27484a644a651d81763a",
+    "header": "p cnf 36090 474842",
+    "conflicts": 50000,
+    "decisions": 207216,
+    "propagations": 155853246
+  }
+}
