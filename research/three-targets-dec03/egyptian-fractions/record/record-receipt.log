@@ -1,0 +1,2 @@
+'EgyptianCertificates.Record.attained' depends on axioms: [propext]
+'EgyptianCertificates.Record.no_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]

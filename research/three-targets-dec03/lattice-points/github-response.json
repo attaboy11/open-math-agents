@@ -1,0 +1,1 @@
+{"data": {"createPullRequest": null}, "errors": [{"type": "FORBIDDEN", "path": ["createPullRequest"], "extensions": {"saml_failure": false, "ip_allow_list_failure": false}, "locations": [{"line": 1, "column": 38}], "message": "Resource not accessible by integration"}], "message": null}

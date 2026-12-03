@@ -1,0 +1,119 @@
+{
+  "date_utc": "2026-12-03",
+  "distinct_assigned_proof_targets": 3,
+  "upstream_submissions": 0,
+  "locally_accepted_exact_target_proofs": 1,
+  "desk_queued_and_handed_back_as_submitted": 1,
+  "accepted_merged_proofs": 0,
+  "unresolved_upstream": 3,
+  "open_existing_author_prs": [
+    106828,
+    116508
+  ],
+  "previously_accepted_proof_steps": 1,
+  "previously_merged_reductions": 3,
+  "measured_worker_seconds": 4593.232,
+  "counting": "Each completed directed interval counts once. Concurrent workers add separately. Open intervals, CI waiting and untracked scouting are excluded.",
+  "targets": {
+    "oeis-a014201.R1.H2.R1.H1": {
+      "intervals": [
+        {
+          "worker": "witness-oeis",
+          "interval": 190,
+          "start": "2026-12-03T22:39:06.833+00:00",
+          "end": "2026-12-03T22:53:32.194+00:00",
+          "status": "closed",
+          "seconds": 865.361
+        }
+      ],
+      "seconds": 865.361
+    },
+    "mo-515645.R1.H2.R1.H1": {
+      "intervals": [
+        {
+          "worker": "mix-cap",
+          "interval": 195,
+          "start": "2026-12-03T22:41:29.237+00:00",
+          "end": "2026-12-03T22:52:39.700+00:00",
+          "status": "closed",
+          "seconds": 670.463
+        },
+        {
+          "worker": "setup-mo-rank",
+          "interval": 199,
+          "start": "2026-12-03T22:47:34.375+00:00",
+          "end": "2026-12-03T22:52:20.475+00:00",
+          "status": "closed",
+          "seconds": 286.1
+        }
+      ],
+      "seconds": 956.563
+    },
+    "Erdos242.erdos_242.R1.H1.R2.H2": {
+      "intervals": [
+        {
+          "worker": "setup-egypt",
+          "interval": 191,
+          "start": "2026-12-03T22:39:25.029+00:00",
+          "end": "2026-12-03T22:46:57.626+00:00",
+          "status": "closed",
+          "seconds": 452.597
+        },
+        {
+          "worker": "root-fractions",
+          "interval": 192,
+          "start": "2026-12-03T22:39:28.487+00:00",
+          "end": "2026-12-03T22:50:21.799+00:00",
+          "status": "closed",
+          "seconds": 653.312
+        },
+        {
+          "worker": "xor-egypt",
+          "interval": 193,
+          "start": "2026-12-03T22:39:33.330+00:00",
+          "end": "2026-12-03T22:49:27.559+00:00",
+          "status": "closed",
+          "seconds": 594.229
+        },
+        {
+          "worker": "prior-square",
+          "interval": 194,
+          "start": "2026-12-03T22:40:29.612+00:00",
+          "end": "2026-12-03T22:43:06.649+00:00",
+          "status": "closed",
+          "seconds": 157.037
+        },
+        {
+          "worker": "layers-egypt",
+          "interval": 196,
+          "start": "2026-12-03T22:41:36.553+00:00",
+          "end": "2026-12-03T22:42:46.900+00:00",
+          "status": "closed",
+          "seconds": 70.347
+        },
+        {
+          "worker": "layers-egypt-bounded",
+          "interval": 197,
+          "start": "2026-12-03T22:45:24.028+00:00",
+          "end": "2026-12-03T22:51:13.138+00:00",
+          "status": "closed",
+          "seconds": 349.11
+        },
+        {
+          "worker": "prior-egypt-record",
+          "interval": 198,
+          "start": "2026-12-03T22:47:24.792+00:00",
+          "end": "2026-12-03T22:55:39.468+00:00",
+          "status": "closed",
+          "seconds": 494.676
+        }
+      ],
+      "seconds": 2771.308
+    }
+  },
+  "board_notes": [
+    1153112,
+    1153854,
+    1153743
+  ]
+}

@@ -1,0 +1,2 @@
+'EgyptianCertificates.Record.p_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EgyptianCertificates.Record.divisor_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]

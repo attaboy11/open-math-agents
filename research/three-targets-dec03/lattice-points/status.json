@@ -1,0 +1,15 @@
+{
+  "as_of_utc": "2026-12-03",
+  "target": "oeis-a014201.R1.H2.R1.H1",
+  "parent_pr": 143983,
+  "local_checker": "accepted against its merged prerequisite",
+  "github_author": "attaboy11",
+  "fork_commit": "0d5b308686d1f9142eb87fc48f48e2bfc6c146b0",
+  "proof_git_blob": "47e7e252136bf512e324394d8bb7a5a585d25a98",
+  "proof_sha256": "a337814a1825c174046bf14232fd422cc836285ce18063dfdfffaa299a28d9d4",
+  "signature": "locally verified project Ed25519 signature; GitHub reports unknown_key",
+  "desk_note": 1153112,
+  "upstream_pr": null,
+  "last_attempt": "GitHub REST, GraphQL and the GitHub connector denied PR creation for this integration. The signed fork branch is available.",
+  "upstream_credited": false
+}

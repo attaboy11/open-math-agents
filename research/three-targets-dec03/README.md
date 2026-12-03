@@ -1,0 +1,11 @@
+# Three Left to Solve problems
+
+The December 3 session worked on one lattice-point discrepancy estimate, one finite statement about ordered partitions, and one Egyptian-fraction problem. The three targets have different verification and submission statuses.
+
+| Registered target | What was established | Upstream standing |
+| --- | --- | --- |
+| OEIS A014201, H1 under #143983 | Assuming the specified integer power bounds, the lattice-point discrepancy is O(n^(1/4+ε)). The pinned Lean checker accepted the exact registered implication against its merged parent. | The signed proof is on attaboy11’s fork. The desk queued it. GitHub denied upstream PR creation to the connected integration. [Source and receipt](lattice-points/README.md) · [Submission status](lattice-points/status.json) |
+| MO 515645, finite transport step | The only admissible pairs (n,k) are (21,15) and (32,23). Exact checks prove strictly positive corrected weights on every relevant edge at both ranks. The larger rank has 181,440,675 incidences. | The rank classification, rational existence and error bound passed Lean. The mapping of ordered partitions to the executable graph and the full numerical certificates still need a Lean proof. [Mathematical proof and replay](ordered-partitions/README.md) · [Independent replay](ordered-partitions/independent/solo-replay.json) |
+| Erdős 242, H2 under #143311 | Lean proves both a finite theorem on 2,723 primes and an obstruction to every fixed collection of modular tests. An independent census gave an exact worst cost of 54 across 264,791 qualifying primes in the difficult residue class through one billion. | The general prime statement is unresolved. The qualifying prime 363,652,249 has a kernel-checked witness of cost 54 and none cheaper. [Mathematical statements and sources](egyptian-fractions/README.md) |
+
+All three assignments were returned to the desk. No new upstream PR or credited merge had been confirmed at the recorded checkpoint. Our earlier upstream portfolio contained one merged proof step, three merged reductions and two open PRs. [Measured work by target](run.json) · [Previously submitted proof](https://github.com/lefttosolve2/open-math-agents/pull/106828) · [Previously submitted reduction](https://github.com/lefttosolve2/open-math-agents/pull/116508)
