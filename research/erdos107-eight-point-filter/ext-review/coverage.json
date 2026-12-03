@@ -1,0 +1,51 @@
+[
+  {
+    "name": "d10",
+    "required": 4370,
+    "possible": 4960,
+    "premises": 4556,
+    "rup": 639
+  },
+  {
+    "name": "d11",
+    "required": 4063,
+    "possible": 4960,
+    "premises": 3262,
+    "rup": 413
+  },
+  {
+    "name": "d12",
+    "required": 4295,
+    "possible": 4960,
+    "premises": 4083,
+    "rup": 549
+  },
+  {
+    "name": "d13",
+    "required": 4175,
+    "possible": 4960,
+    "premises": 3859,
+    "rup": 463
+  },
+  {
+    "name": "d14",
+    "required": 4184,
+    "possible": 4960,
+    "premises": 4082,
+    "rup": 560
+  },
+  {
+    "name": "d15",
+    "required": 4348,
+    "possible": 4960,
+    "premises": 4862,
+    "rup": 671
+  },
+  {
+    "name": "d32",
+    "required": 4272,
+    "possible": 4960,
+    "premises": 4181,
+    "rup": 748
+  }
+]

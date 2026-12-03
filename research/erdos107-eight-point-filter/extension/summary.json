@@ -1,0 +1,222 @@
+{
+  "input_sha256": "97bd48fd4bf84e38ce1e5273d08ccd8560276e64fcc17b72840c9bac8b72ffc2",
+  "minimum_over_all_single_moves": 1,
+  "minimum_attained_at_original_placement": true,
+  "counts_by_mobile_label": {
+    "10": {
+      "tested_cells": 109336,
+      "cells_with_one": 395,
+      "min_heptagons": 1,
+      "max_heptagons": 9862,
+      "independent_queries": [
+        {
+          "point": [
+            398,
+            -48281
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1723
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "11": {
+      "tested_cells": 109336,
+      "cells_with_one": 1445,
+      "min_heptagons": 1,
+      "max_heptagons": 9862,
+      "independent_queries": [
+        {
+          "point": [
+            358,
+            -9173
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1723
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "12": {
+      "tested_cells": 109336,
+      "cells_with_one": 174,
+      "min_heptagons": 1,
+      "max_heptagons": 7400,
+      "independent_queries": [
+        {
+          "point": [
+            372,
+            -4699
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1537
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "13": {
+      "tested_cells": 109336,
+      "cells_with_one": 164,
+      "min_heptagons": 1,
+      "max_heptagons": 7056,
+      "independent_queries": [
+        {
+          "point": [
+            403,
+            -5092
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1579
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "14": {
+      "tested_cells": 109336,
+      "cells_with_one": 201,
+      "min_heptagons": 1,
+      "max_heptagons": 7358,
+      "independent_queries": [
+        {
+          "point": [
+            434,
+            -5549
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1651
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "15": {
+      "tested_cells": 109336,
+      "cells_with_one": 426,
+      "min_heptagons": 1,
+      "max_heptagons": 7527,
+      "independent_queries": [
+        {
+          "point": [
+            465,
+            -6124
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1723
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    },
+    "32": {
+      "tested_cells": 109336,
+      "cells_with_one": 177,
+      "min_heptagons": 1,
+      "max_heptagons": 7401,
+      "independent_queries": [
+        {
+          "point": [
+            373,
+            -4688
+          ],
+          "convex7": 1
+        },
+        {
+          "point": [
+            -2000,
+            31234
+          ],
+          "convex7": 1537
+        },
+        {
+          "point": [
+            437,
+            9001
+          ],
+          "convex7": 290
+        }
+      ]
+    }
+  },
+  "sum_cells_with_one_over_seven_deletions": 2982,
+  "files_sha256": {
+    "sweep.cpp": "bf15290fdd1cc11769a8ab46f453c53076f595f26a1e1e9518e132da9312ca2b",
+    "replay.py": "4e4308b987bc9d200d8a3dc2102fc242be7d154f3af0dad1a883301da32de889",
+    "receipt.json": "099a569c6bced9d88067de3ed71bf9848f48d96d3552fa949827cb94ff2822cf",
+    "distribution.cpp": "d7dc98baeed7bfcfd311fdb7890eb8cbd76060987564bca52f53418c9fc39460",
+    "count_cells.py": "9a13e25cea01cf24a3e607f55f2e08da00265abcc5931f1f47beebd32d17903f",
+    "distribution.json": "584e41464388f92db3cc8d8f1c0bb4cafbbb437303be03025f01a4737859d85d",
+    "fingerprints/check.py": "e90f0e8c8fdfae1085b8297d4401dba47dd00d697c6f244d831a102b5d77f435",
+    "fingerprints/receipt.json": "5c4268892c61b0268ea64d168f3a8e71312b63bde777e72510d5c7f29d7e40f2",
+    "compact.points": "97bd48fd4bf84e38ce1e5273d08ccd8560276e64fcc17b72840c9bac8b72ffc2"
+  }
+}

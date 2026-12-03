@@ -1,0 +1,60 @@
+{
+  "rule_number_zero_based": 437,
+  "rule": {
+    "permutation": [
+      3,
+      0,
+      7,
+      1,
+      2,
+      5,
+      8,
+      6,
+      4
+    ],
+    "required": [
+      -3,
+      -18,
+      25,
+      26,
+      32,
+      -46,
+      64,
+      76
+    ],
+    "covered": 2,
+    "new": 2
+  },
+  "labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "root_orientation_units": [
+    -3,
+    -67,
+    148,
+    172,
+    501,
+    -613,
+    1097,
+    1831
+  ],
+  "budget": 5000,
+  "seed": 107,
+  "previous_encoding_sha256": "0cd2c0fe8c4817652b050288851f034d85c3cc9f693e27484a644a651d81763a",
+  "previous": {
+    "status": "UNKNOWN",
+    "elapsed_seconds": 5.125
+  },
+  "with_one_extra_clause": {
+    "status": "UNSAT",
+    "elapsed_seconds": 0.178
+  }
+}

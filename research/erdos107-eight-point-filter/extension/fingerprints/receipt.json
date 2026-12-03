@@ -1,0 +1,96 @@
+{
+  "points_sha256": "97bd48fd4bf84e38ce1e5273d08ccd8560276e64fcc17b72840c9bac8b72ffc2",
+  "comparison_sha256": "d5efa09543957239f3ab930a1cee47d684d9ff366e37a99e8683de64698d77f8",
+  "nonzero_triples": 5456,
+  "whole_counts_4_to_7": [
+    22870,
+    32030,
+    13908,
+    1
+  ],
+  "unique_heptagon": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    32
+  ],
+  "prior_entries": 58,
+  "prior_distinct_count_vectors": 17,
+  "seven_clean_deletions": [
+    {
+      "deleted": 10,
+      "counts_4_to_7": [
+        20432,
+        29290,
+        13196,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 11,
+      "counts_4_to_7": [
+        20305,
+        28657,
+        12750,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 12,
+      "counts_4_to_7": [
+        19978,
+        26035,
+        10408,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 13,
+      "counts_4_to_7": [
+        19990,
+        26020,
+        10227,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 14,
+      "counts_4_to_7": [
+        20039,
+        26425,
+        10633,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 15,
+      "counts_4_to_7": [
+        20064,
+        26562,
+        10756,
+        0
+      ],
+      "prior_equal_count_names": []
+    },
+    {
+      "deleted": 32,
+      "counts_4_to_7": [
+        19987,
+        26068,
+        10413,
+        0
+      ],
+      "prior_equal_count_names": []
+    }
+  ],
+  "new_distinct_count_vectors": 7,
+  "new_repeated_count_vectors": []
+}

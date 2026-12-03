@@ -1,0 +1,104 @@
+{
+  "input_sha256": "97bd48fd4bf84e38ce1e5273d08ccd8560276e64fcc17b72840c9bac8b72ffc2",
+  "sweep_source_sha256": "bf15290fdd1cc11769a8ab46f453c53076f595f26a1e1e9518e132da9312ca2b",
+  "n": 33,
+  "mobile_labels": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    32
+  ],
+  "fixed_pair_lines_per_deletion": 496,
+  "input_general_position_triples": 5456,
+  "results": {
+    "10": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 13196,
+      "edge_side_visits": 434492,
+      "full_scans": 166,
+      "cover_hexagons_used": 161,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "11": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 12750,
+      "edge_side_visits": 434492,
+      "full_scans": 163,
+      "cover_hexagons_used": 161,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "12": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 10408,
+      "edge_side_visits": 434492,
+      "full_scans": 165,
+      "cover_hexagons_used": 160,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "13": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 10227,
+      "edge_side_visits": 434492,
+      "full_scans": 149,
+      "cover_hexagons_used": 149,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "14": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 10633,
+      "edge_side_visits": 434492,
+      "full_scans": 153,
+      "cover_hexagons_used": 151,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "15": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 10756,
+      "edge_side_visits": 434492,
+      "full_scans": 152,
+      "cover_hexagons_used": 152,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    },
+    "32": {
+      "distinct_cells": 109336,
+      "convex_hexagons": 10413,
+      "edge_side_visits": 434492,
+      "full_scans": 162,
+      "cover_hexagons_used": 157,
+      "vertex_count_by_incident_lines": {
+        "2": 107879,
+        "31": 32
+      },
+      "parallel_line_pairs": 1
+    }
+  },
+  "distinct_cells_across_seven_arrangements": 765352,
+  "edge_side_visits": 3041444
+}

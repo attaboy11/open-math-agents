@@ -1,0 +1,10 @@
+{
+  "model_variables": 32746,
+  "prior_clauses_satisfied": 416936,
+  "appended_clause_indices": [
+    416937,
+    416938
+  ],
+  "actual_solver_model_input_replay": "The complete assignment still satisfies every earlier clause and violates both new clauses.",
+  "new_cnf_sha256": "cbbd83b19c45ec09c485539fab333eb44f54a38e3292cb1300d8683093e51106"
+}

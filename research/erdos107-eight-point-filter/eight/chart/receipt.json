@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-03T21:16:32.607001+00:00",
+  "source": "OrderedChart.lean",
+  "sha256": "9c85fc5ac85a90d1d9023f01ace800bd3b7cd1aaf7abd1eca430074b70709fab",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "command": "lean -j 2 -o OrderedChart.olean OrderedChart.lean",
+  "exit_code": 0,
+  "elapsed_seconds": 6.346,
+  "axiom_audit": [
+    "'OrderedChart.weight_from_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OrderedChart.chart_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OrderedChart.normalized_eight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OrderedChart.horizontal_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OrderedChart.homogeneous_to_affine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

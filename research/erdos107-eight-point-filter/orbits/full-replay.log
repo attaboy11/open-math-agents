@@ -1,0 +1,3 @@
+permutations 362880 signed_tests 185794560 admissible_permutations 9900 admissible_transforms 22392 distinct_tables 7464
+rules 4466 distinct_packet_completions 7464 greatest_rule_coverage 4 recursive_nodes 14704
+independently verified LRAT proofs 4462

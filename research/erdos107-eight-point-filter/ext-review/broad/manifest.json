@@ -1,0 +1,1821 @@
+{
+  "model": "All realizations of each prescribed 31-point order type with two arbitrary additional points in general position.",
+  "verified_cases": 181,
+  "related_pair_directly_checked_in_companion": [
+    13,
+    20
+  ],
+  "bytes": 35039152,
+  "receipts": [
+    {
+      "deleted": [
+        0,
+        10
+      ],
+      "file": "certs/00-10.zip",
+      "bytes": 193936,
+      "sha256": "b79f6705400c99d55845ee2aad88adf17440190edd72ef3e36780ecf3bdc21a7",
+      "retained_geometric_cuts": 320
+    },
+    {
+      "deleted": [
+        0,
+        11
+      ],
+      "file": "certs/00-11.zip",
+      "bytes": 160597,
+      "sha256": "a40ecdc7a6eea9b147a5359f99029c093ca25b081cf68c6ffb788af8a95a1aa0",
+      "retained_geometric_cuts": 662
+    },
+    {
+      "deleted": [
+        0,
+        12
+      ],
+      "file": "certs/00-12.zip",
+      "bytes": 187557,
+      "sha256": "a8054ac19db385e5c06cffdb6e4a460ee949aa308ab03fc902adaccfda35f727",
+      "retained_geometric_cuts": 119
+    },
+    {
+      "deleted": [
+        0,
+        13
+      ],
+      "file": "certs/00-13.zip",
+      "bytes": 178938,
+      "sha256": "1466a841db03451563dc37a6ec2fdff9d7083207fc6ce6f54f44c843ec516ab3",
+      "retained_geometric_cuts": 130
+    },
+    {
+      "deleted": [
+        0,
+        14
+      ],
+      "file": "certs/00-14.zip",
+      "bytes": 181321,
+      "sha256": "acd55ebd91e9b34e1aff258a1bc7e961e82e96deb651a119afc575431137b77b",
+      "retained_geometric_cuts": 175
+    },
+    {
+      "deleted": [
+        0,
+        15
+      ],
+      "file": "certs/00-15.zip",
+      "bytes": 180146,
+      "sha256": "0fe2379033700a1b216ce1bc5f8acfa623cbe3386bb2dfef57302bb590a1226c",
+      "retained_geometric_cuts": 575
+    },
+    {
+      "deleted": [
+        0,
+        32
+      ],
+      "file": "certs/00-32.zip",
+      "bytes": 164046,
+      "sha256": "bb75fd0a10683b4016e4279293e54ed2a00e7e5995384f44dbdcc4ecf241a1bf",
+      "retained_geometric_cuts": 188
+    },
+    {
+      "deleted": [
+        1,
+        10
+      ],
+      "file": "certs/01-10.zip",
+      "bytes": 128214,
+      "sha256": "c6377eb2999e7587141b1e6af808e28867eaea36ad88b04a2471c14e5339b1db",
+      "retained_geometric_cuts": 54
+    },
+    {
+      "deleted": [
+        1,
+        11
+      ],
+      "file": "certs/01-11.zip",
+      "bytes": 130234,
+      "sha256": "d7f8d4419e841e93bf20f6739196df1e564275a9092052ad0f29b11885329661",
+      "retained_geometric_cuts": 82
+    },
+    {
+      "deleted": [
+        1,
+        12
+      ],
+      "file": "certs/01-12.zip",
+      "bytes": 150694,
+      "sha256": "ea325ca9b4dd1b73d0ad5966fb95c649852a6f20669255bffc211b50f7c6123c",
+      "retained_geometric_cuts": 88
+    },
+    {
+      "deleted": [
+        1,
+        13
+      ],
+      "file": "certs/01-13.zip",
+      "bytes": 200216,
+      "sha256": "5a56fd7941a529b7a69e85d2bbe9ffa9cf0a08a1b4ab910beaaee98953f2c802",
+      "retained_geometric_cuts": 81
+    },
+    {
+      "deleted": [
+        1,
+        14
+      ],
+      "file": "certs/01-14.zip",
+      "bytes": 120066,
+      "sha256": "3adca3802990e2a052ddeb59a8d421b7c1ca1db83e93a407fe03f3da57d51e6a",
+      "retained_geometric_cuts": 51
+    },
+    {
+      "deleted": [
+        1,
+        15
+      ],
+      "file": "certs/01-15.zip",
+      "bytes": 134370,
+      "sha256": "0b10c13c8e6e6085cfe64fcf3a55869eb728902f0dbdf7811ee6a74188ec00e0",
+      "retained_geometric_cuts": 70
+    },
+    {
+      "deleted": [
+        1,
+        32
+      ],
+      "file": "certs/01-32.zip",
+      "bytes": 164383,
+      "sha256": "17c3cf6be7c489105f096b693addaa9e40b4abe48b8ecc4ee7f40db7cb944b61",
+      "retained_geometric_cuts": 50
+    },
+    {
+      "deleted": [
+        2,
+        10
+      ],
+      "file": "certs/02-10.zip",
+      "bytes": 252700,
+      "sha256": "b0a85b5c675dfff54616e2af2c0a0e0aca5bb0b12a6f65fa1bc73300ac16bccc",
+      "retained_geometric_cuts": 647
+    },
+    {
+      "deleted": [
+        2,
+        11
+      ],
+      "file": "certs/02-11.zip",
+      "bytes": 161424,
+      "sha256": "dcfef2a1eb2d2275a3aa9674e5e65ceabfebbbde75fdc991c26c5e388ccdd0c3",
+      "retained_geometric_cuts": 211
+    },
+    {
+      "deleted": [
+        2,
+        12
+      ],
+      "file": "certs/02-12.zip",
+      "bytes": 195087,
+      "sha256": "518a0b49212241cebd89719f6e5008fcef2a9a9bd901ec0c6fdd55ebf4ceaf30",
+      "retained_geometric_cuts": 328
+    },
+    {
+      "deleted": [
+        2,
+        13
+      ],
+      "file": "certs/02-13.zip",
+      "bytes": 122877,
+      "sha256": "d3376066bf9e7ca45578422e31207bdb2f1f8931a22f06caad1e0ab965e44de4",
+      "retained_geometric_cuts": 161
+    },
+    {
+      "deleted": [
+        2,
+        14
+      ],
+      "file": "certs/02-14.zip",
+      "bytes": 229430,
+      "sha256": "69f335f83ea58bc5ce83870178ff1582754d747449034db58233334a0e1f838f",
+      "retained_geometric_cuts": 283
+    },
+    {
+      "deleted": [
+        2,
+        15
+      ],
+      "file": "certs/02-15.zip",
+      "bytes": 219183,
+      "sha256": "d8fb901e0957899bc57b754d2954d61ca3b9fcf918baccca370df75ad31d85a0",
+      "retained_geometric_cuts": 396
+    },
+    {
+      "deleted": [
+        2,
+        32
+      ],
+      "file": "certs/02-32.zip",
+      "bytes": 198850,
+      "sha256": "3839946a55e7e39b50f06ec36f8b9c8b5e807941669f76e49e70e82fae0404aa",
+      "retained_geometric_cuts": 424
+    },
+    {
+      "deleted": [
+        3,
+        10
+      ],
+      "file": "certs/03-10.zip",
+      "bytes": 166049,
+      "sha256": "89d1adb7df33cd39972e562a15af4fef2e8f20608490029b8a4dfbceae932a91",
+      "retained_geometric_cuts": 19
+    },
+    {
+      "deleted": [
+        3,
+        11
+      ],
+      "file": "certs/03-11.zip",
+      "bytes": 135531,
+      "sha256": "ae99c40272aa6ef1a32d9b83b7ac7c1919bb8f3ffa39993ac988a9b5147ac704",
+      "retained_geometric_cuts": 44
+    },
+    {
+      "deleted": [
+        3,
+        12
+      ],
+      "file": "certs/03-12.zip",
+      "bytes": 127729,
+      "sha256": "13c7e9cceeced76abb8775dd93995c521729684003b2124a89f27b56384c5339",
+      "retained_geometric_cuts": 26
+    },
+    {
+      "deleted": [
+        3,
+        13
+      ],
+      "file": "certs/03-13.zip",
+      "bytes": 146642,
+      "sha256": "447f86adedee8fb44af304a21b3ae1c7c519db3e4d590c6d95a9269975d10b32",
+      "retained_geometric_cuts": 22
+    },
+    {
+      "deleted": [
+        3,
+        14
+      ],
+      "file": "certs/03-14.zip",
+      "bytes": 257239,
+      "sha256": "9c1feff8185f8be79402e29cc2712686222fbd8e3e164fee7a68cdbf280a9da0",
+      "retained_geometric_cuts": 314
+    },
+    {
+      "deleted": [
+        3,
+        15
+      ],
+      "file": "certs/03-15.zip",
+      "bytes": 148180,
+      "sha256": "8f0ad261654f782b56fb2ea566f76fbb069c491635f810cf0382d3425126d976",
+      "retained_geometric_cuts": 149
+    },
+    {
+      "deleted": [
+        3,
+        32
+      ],
+      "file": "certs/03-32.zip",
+      "bytes": 164355,
+      "sha256": "e88b936d2be1601e48c9de6df8e73c31aae4d124a8ab2438f87b2fee3527b1bd",
+      "retained_geometric_cuts": 21
+    },
+    {
+      "deleted": [
+        4,
+        10
+      ],
+      "file": "certs/04-10.zip",
+      "bytes": 210731,
+      "sha256": "d970e6b383cf4689d31aff66290e1665256875d72f715a906207af81d37e63ae",
+      "retained_geometric_cuts": 333
+    },
+    {
+      "deleted": [
+        4,
+        11
+      ],
+      "file": "certs/04-11.zip",
+      "bytes": 249790,
+      "sha256": "bc15a546af7cca33336e819a7372f50ba3c893abe740b1499321eeacf4968033",
+      "retained_geometric_cuts": 926
+    },
+    {
+      "deleted": [
+        4,
+        12
+      ],
+      "file": "certs/04-12.zip",
+      "bytes": 233121,
+      "sha256": "5b0655ecb0e099e812f57b96158fe1ee69502b66dfa47634e69b16b2dc90d042",
+      "retained_geometric_cuts": 279
+    },
+    {
+      "deleted": [
+        4,
+        13
+      ],
+      "file": "certs/04-13.zip",
+      "bytes": 203122,
+      "sha256": "ac71cca90b3a650f3df4dd5416ac32638ac3fabcbcef90be2e5d11d0b06f06f5",
+      "retained_geometric_cuts": 386
+    },
+    {
+      "deleted": [
+        4,
+        14
+      ],
+      "file": "certs/04-14.zip",
+      "bytes": 209242,
+      "sha256": "c0253a3eb3d95c9cfaedec881c99e3ee3de10620d08043af6fd7028337ef2e44",
+      "retained_geometric_cuts": 421
+    },
+    {
+      "deleted": [
+        4,
+        15
+      ],
+      "file": "certs/04-15.zip",
+      "bytes": 202506,
+      "sha256": "3cf68cfac693e79e275b086efdfa932796fee613d1bb25acbe3e3dfe03a98b7f",
+      "retained_geometric_cuts": 567
+    },
+    {
+      "deleted": [
+        4,
+        32
+      ],
+      "file": "certs/04-32.zip",
+      "bytes": 193549,
+      "sha256": "05c5bcf306f884af8f4f0b6663d32f014f13f279a169be314e94e86d5e105a15",
+      "retained_geometric_cuts": 409
+    },
+    {
+      "deleted": [
+        5,
+        10
+      ],
+      "file": "certs/05-10.zip",
+      "bytes": 241106,
+      "sha256": "879e4e2430419d47d13885c3b260124ff024bf564284899504d2298d78466b43",
+      "retained_geometric_cuts": 1021
+    },
+    {
+      "deleted": [
+        5,
+        11
+      ],
+      "file": "certs/05-11.zip",
+      "bytes": 211323,
+      "sha256": "2d5c1200863e61da94c19b003e6711ee1ae0fbb1eb3f91a7e81e81a0a45b9037",
+      "retained_geometric_cuts": 401
+    },
+    {
+      "deleted": [
+        5,
+        12
+      ],
+      "file": "certs/05-12.zip",
+      "bytes": 235006,
+      "sha256": "2c108c1096e2a263e12156d23bc1eaa6eeb9126d71460d4fec2a0707117adeb2",
+      "retained_geometric_cuts": 284
+    },
+    {
+      "deleted": [
+        5,
+        13
+      ],
+      "file": "certs/05-13.zip",
+      "bytes": 247653,
+      "sha256": "02e113670b315875d3f4c002237424b87e197b0065191040233d3e324bed2aa6",
+      "retained_geometric_cuts": 261
+    },
+    {
+      "deleted": [
+        5,
+        14
+      ],
+      "file": "certs/05-14.zip",
+      "bytes": 181731,
+      "sha256": "a6c38655cd98dada209231cf2d8bc005ac78c8dd8c401c13efdc4685e9e3e282",
+      "retained_geometric_cuts": 278
+    },
+    {
+      "deleted": [
+        5,
+        15
+      ],
+      "file": "certs/05-15.zip",
+      "bytes": 242652,
+      "sha256": "2945eb34ab93f1f6cf58ab7432d6f03168d4ac843cbf31ed42f7d07212d1dcfb",
+      "retained_geometric_cuts": 790
+    },
+    {
+      "deleted": [
+        5,
+        32
+      ],
+      "file": "certs/05-32.zip",
+      "bytes": 183178,
+      "sha256": "e7f2e81a3b72e4d2f710affb760c5d800c4bc5b6533fc37154060c30b1a1b84c",
+      "retained_geometric_cuts": 250
+    },
+    {
+      "deleted": [
+        6,
+        10
+      ],
+      "file": "certs/06-10.zip",
+      "bytes": 177181,
+      "sha256": "8190fe7b55adb5732b2e8ba67a7f5958dc46fa93a7d60836dea33a09ab493826",
+      "retained_geometric_cuts": 265
+    },
+    {
+      "deleted": [
+        6,
+        11
+      ],
+      "file": "certs/06-11.zip",
+      "bytes": 415272,
+      "sha256": "a790e6b4f25473cd1a19b824d21d49801ff8a87c2a6d80b905fd1449d12f9dd6",
+      "retained_geometric_cuts": 1429
+    },
+    {
+      "deleted": [
+        6,
+        12
+      ],
+      "file": "certs/06-12.zip",
+      "bytes": 242476,
+      "sha256": "5004eb2f431fe2126632d1fab994ae4bc2f95c87634b29d964b97b29595215ce",
+      "retained_geometric_cuts": 171
+    },
+    {
+      "deleted": [
+        6,
+        13
+      ],
+      "file": "certs/06-13.zip",
+      "bytes": 203789,
+      "sha256": "a3b45964d886f70a66502efec077227cf5ec8b0438360c0ee782bc1f6bb0613b",
+      "retained_geometric_cuts": 580
+    },
+    {
+      "deleted": [
+        6,
+        14
+      ],
+      "file": "certs/06-14.zip",
+      "bytes": 205389,
+      "sha256": "379a6eef6d95b9011385e0e3d6d83df186364b16e14850d705471b1bc5026e56",
+      "retained_geometric_cuts": 432
+    },
+    {
+      "deleted": [
+        6,
+        15
+      ],
+      "file": "certs/06-15.zip",
+      "bytes": 176782,
+      "sha256": "2d40d4657d347460d1467241f68c663017c27d44da4ee33e8ae53448126919e4",
+      "retained_geometric_cuts": 310
+    },
+    {
+      "deleted": [
+        6,
+        32
+      ],
+      "file": "certs/06-32.zip",
+      "bytes": 243892,
+      "sha256": "51b6df96dfc25be21f822acd08442089584ce39c25c1e4b413b9fb822726d29f",
+      "retained_geometric_cuts": 438
+    },
+    {
+      "deleted": [
+        7,
+        10
+      ],
+      "file": "certs/07-10.zip",
+      "bytes": 265363,
+      "sha256": "5bcab867c0ef7fbc293da20fadb90eb1c12665d44c912fb66f54edaeb00f1496",
+      "retained_geometric_cuts": 494
+    },
+    {
+      "deleted": [
+        7,
+        11
+      ],
+      "file": "certs/07-11.zip",
+      "bytes": 217404,
+      "sha256": "3c9d95c88fdeac666267db26eaea3d8dee540938bbab5ec96be0debc2c4ab354",
+      "retained_geometric_cuts": 564
+    },
+    {
+      "deleted": [
+        7,
+        12
+      ],
+      "file": "certs/07-12.zip",
+      "bytes": 184682,
+      "sha256": "cab04dc8eefc093b599966a6e6afc2a893fc4aa615ed50e96db3b107c3da5db6",
+      "retained_geometric_cuts": 290
+    },
+    {
+      "deleted": [
+        7,
+        13
+      ],
+      "file": "certs/07-13.zip",
+      "bytes": 237657,
+      "sha256": "d2cbf3d106b2b3b4a4d2cfa59d908a0e665777367a593383bb0e4ab7ed7fb4be",
+      "retained_geometric_cuts": 500
+    },
+    {
+      "deleted": [
+        7,
+        14
+      ],
+      "file": "certs/07-14.zip",
+      "bytes": 202165,
+      "sha256": "2acc380730d329b5a9b4035fc18820c680de4c229325d88e652ab75b851c247f",
+      "retained_geometric_cuts": 815
+    },
+    {
+      "deleted": [
+        7,
+        15
+      ],
+      "file": "certs/07-15.zip",
+      "bytes": 247930,
+      "sha256": "e2b9c14219a6c55ffc492f6a375ef101f4e99faef5049416d2cc56f7e297d4db",
+      "retained_geometric_cuts": 801
+    },
+    {
+      "deleted": [
+        7,
+        32
+      ],
+      "file": "certs/07-32.zip",
+      "bytes": 215086,
+      "sha256": "aa383216b2832a913db0b1451bc331eccaf7ff7a185460d32a53e6cdde6db6de",
+      "retained_geometric_cuts": 525
+    },
+    {
+      "deleted": [
+        8,
+        10
+      ],
+      "file": "certs/08-10.zip",
+      "bytes": 245133,
+      "sha256": "e931e0b1b711c35790be56597b616e169b10a3ec9d0a028e9bc484615f33049d",
+      "retained_geometric_cuts": 1081
+    },
+    {
+      "deleted": [
+        8,
+        11
+      ],
+      "file": "certs/08-11.zip",
+      "bytes": 339340,
+      "sha256": "1d3ecc4be56a6b2a499a80c7891dccfa4be86573a251990bf67fd0bf2482c01c",
+      "retained_geometric_cuts": 1607
+    },
+    {
+      "deleted": [
+        8,
+        12
+      ],
+      "file": "certs/08-12.zip",
+      "bytes": 283948,
+      "sha256": "77dca32d0965d86f0a6ff140a59056a9b0098047ad384f036b59ce2cee14a838",
+      "retained_geometric_cuts": 921
+    },
+    {
+      "deleted": [
+        8,
+        13
+      ],
+      "file": "certs/08-13.zip",
+      "bytes": 253390,
+      "sha256": "e82b2dea593c2af56e2a2cc84c6376c491b281f2eee1645a3e86f8aabcd35388",
+      "retained_geometric_cuts": 594
+    },
+    {
+      "deleted": [
+        8,
+        14
+      ],
+      "file": "certs/08-14.zip",
+      "bytes": 312960,
+      "sha256": "aac59d9ded1e5194d8e7ca254d27d11e8a29667016535a9f063ec66ec2bf8eb4",
+      "retained_geometric_cuts": 1152
+    },
+    {
+      "deleted": [
+        8,
+        15
+      ],
+      "file": "certs/08-15.zip",
+      "bytes": 511616,
+      "sha256": "498786276f96ed25343f7085c8f5c257653fa14c562f4326e78165f7ff1f90d8",
+      "retained_geometric_cuts": 1516
+    },
+    {
+      "deleted": [
+        8,
+        32
+      ],
+      "file": "certs/08-32.zip",
+      "bytes": 260656,
+      "sha256": "1509118c292da74dbd5ceb40ea28436b11deaa1008e406c2c52685484457d631",
+      "retained_geometric_cuts": 1373
+    },
+    {
+      "deleted": [
+        9,
+        10
+      ],
+      "file": "certs/09-10.zip",
+      "bytes": 517529,
+      "sha256": "885f42d937945c5bcc4b13f9cc35137a77d9f1ab4cb1e8862eab6ab9154b4bc4",
+      "retained_geometric_cuts": 1407
+    },
+    {
+      "deleted": [
+        9,
+        11
+      ],
+      "file": "certs/09-11.zip",
+      "bytes": 225370,
+      "sha256": "aa2c18f87dba50fc7af2c0aee1ce471d4d4c135c6b4934ffc3b6863b0ba39137",
+      "retained_geometric_cuts": 777
+    },
+    {
+      "deleted": [
+        9,
+        12
+      ],
+      "file": "certs/09-12.zip",
+      "bytes": 279947,
+      "sha256": "6a448504cf063afc328f7a25039fdfd408c9a99fb5d9a5fa94ff0e68942104e5",
+      "retained_geometric_cuts": 1285
+    },
+    {
+      "deleted": [
+        9,
+        13
+      ],
+      "file": "certs/09-13.zip",
+      "bytes": 306008,
+      "sha256": "ad4f1d3170771ec420659f99f32ab5b98c97c39ca2348f00930615ccdb6b2c9e",
+      "retained_geometric_cuts": 889
+    },
+    {
+      "deleted": [
+        9,
+        14
+      ],
+      "file": "certs/09-14.zip",
+      "bytes": 227038,
+      "sha256": "2062681024dcdf0a8eb3049a2b8a8afc3d241235ab41c5fa07df8d58a24d9ae4",
+      "retained_geometric_cuts": 1247
+    },
+    {
+      "deleted": [
+        9,
+        15
+      ],
+      "file": "certs/09-15.zip",
+      "bytes": 241010,
+      "sha256": "7b9fd0d8000e17228cb981efb0950c565e53d78d5101116f22bdec6bc7ca0dcb",
+      "retained_geometric_cuts": 1575
+    },
+    {
+      "deleted": [
+        9,
+        32
+      ],
+      "file": "certs/09-32.zip",
+      "bytes": 339071,
+      "sha256": "e0d0f1daf2e2efb48999f658c84a7cda44e3c2b0667f1acf7d7af7f9277d2a24",
+      "retained_geometric_cuts": 987
+    },
+    {
+      "deleted": [
+        10,
+        16
+      ],
+      "file": "certs/10-16.zip",
+      "bytes": 157872,
+      "sha256": "96982bd5afe2900c2e108b2839091a6df6b5050c1daf5744b3e33cbc6d34c231",
+      "retained_geometric_cuts": 491
+    },
+    {
+      "deleted": [
+        10,
+        17
+      ],
+      "file": "certs/10-17.zip",
+      "bytes": 135197,
+      "sha256": "bde7cb6704bd562d96c4e34e28d80cc77b359d7670c3ca80fd8c934cbb89c64b",
+      "retained_geometric_cuts": 318
+    },
+    {
+      "deleted": [
+        10,
+        18
+      ],
+      "file": "certs/10-18.zip",
+      "bytes": 129340,
+      "sha256": "dfd2b2075063d235613124d5c6990f9bd64d18fbb4e58b32f655a1d21e5eeb9c",
+      "retained_geometric_cuts": 165
+    },
+    {
+      "deleted": [
+        10,
+        19
+      ],
+      "file": "certs/10-19.zip",
+      "bytes": 217732,
+      "sha256": "6fbd6b15ca641e1e5795a2decdfc48e863f672ce9513fca31f0aa2a9ffba52ee",
+      "retained_geometric_cuts": 521
+    },
+    {
+      "deleted": [
+        10,
+        20
+      ],
+      "file": "certs/10-20.zip",
+      "bytes": 144900,
+      "sha256": "7d76fa5493b95c55be4f70cc975cc0415c560fbf28b47aec419c724abe170ec8",
+      "retained_geometric_cuts": 83
+    },
+    {
+      "deleted": [
+        10,
+        21
+      ],
+      "file": "certs/10-21.zip",
+      "bytes": 174096,
+      "sha256": "abb19fe4e6576b319d1fc574e95e6875aa7476a802957ede76483d3bb1714e7a",
+      "retained_geometric_cuts": 387
+    },
+    {
+      "deleted": [
+        10,
+        22
+      ],
+      "file": "certs/10-22.zip",
+      "bytes": 111742,
+      "sha256": "555b4168e94700e6e829524c8922cb85f90b82db5a2b3e9b2c0c9ed200f29f6b",
+      "retained_geometric_cuts": 140
+    },
+    {
+      "deleted": [
+        10,
+        23
+      ],
+      "file": "certs/10-23.zip",
+      "bytes": 160404,
+      "sha256": "25a27524b2d7bfa6890d036d42b14c0f8bcafdf4917f8ecb0f0762d94ab5de9a",
+      "retained_geometric_cuts": 45
+    },
+    {
+      "deleted": [
+        10,
+        24
+      ],
+      "file": "certs/10-24.zip",
+      "bytes": 201193,
+      "sha256": "6e3e37f8f58d3065d8307c6530eb12710a484aa5ff15913b7741073829613dea",
+      "retained_geometric_cuts": 128
+    },
+    {
+      "deleted": [
+        10,
+        25
+      ],
+      "file": "certs/10-25.zip",
+      "bytes": 276465,
+      "sha256": "0d42541aee759e02ceb387901fceed607d8ab6e2b46b1416e0a3e9ed46d73662",
+      "retained_geometric_cuts": 1243
+    },
+    {
+      "deleted": [
+        10,
+        26
+      ],
+      "file": "certs/10-26.zip",
+      "bytes": 127849,
+      "sha256": "dd04de2814e3889f435932889e321dfebddc787de61fcb2ae01874f30e14e014",
+      "retained_geometric_cuts": 135
+    },
+    {
+      "deleted": [
+        10,
+        27
+      ],
+      "file": "certs/10-27.zip",
+      "bytes": 191335,
+      "sha256": "316504faef00fb52d72bec83c54a962d94bd243ed31d7f9df9ff041c4ecbf896",
+      "retained_geometric_cuts": 584
+    },
+    {
+      "deleted": [
+        10,
+        28
+      ],
+      "file": "certs/10-28.zip",
+      "bytes": 124145,
+      "sha256": "a43864a83ed9c2e682d37cd4befb0a672b44be4b467adbee274bd9dc81a533f7",
+      "retained_geometric_cuts": 214
+    },
+    {
+      "deleted": [
+        10,
+        29
+      ],
+      "file": "certs/10-29.zip",
+      "bytes": 202472,
+      "sha256": "4e5c10c79eb34ecb733c9d40b8d4bcefbd02c872ca79a39e7c9842c6ec3dc9e5",
+      "retained_geometric_cuts": 712
+    },
+    {
+      "deleted": [
+        10,
+        30
+      ],
+      "file": "certs/10-30.zip",
+      "bytes": 266915,
+      "sha256": "c12a724181f5cd24ec62c5db2735dc622b06f3d17a95ef8403bdaa30049e0f62",
+      "retained_geometric_cuts": 1370
+    },
+    {
+      "deleted": [
+        10,
+        31
+      ],
+      "file": "certs/10-31.zip",
+      "bytes": 383381,
+      "sha256": "6b14de7a034deeec68131f1ca5b6f7cc3633b25506d1da86eaa2b5b0ae0955b1",
+      "retained_geometric_cuts": 1609
+    },
+    {
+      "deleted": [
+        11,
+        16
+      ],
+      "file": "certs/11-16.zip",
+      "bytes": 159323,
+      "sha256": "48357f0ea95eb0c110fcfa142203f729bb4994b74f940ea0e3916f49572a729d",
+      "retained_geometric_cuts": 219
+    },
+    {
+      "deleted": [
+        11,
+        17
+      ],
+      "file": "certs/11-17.zip",
+      "bytes": 109249,
+      "sha256": "dbe0def15f5d1b4b8769cb7fd066a28e66dfccf44f74d401cd4e16157aa98c45",
+      "retained_geometric_cuts": 326
+    },
+    {
+      "deleted": [
+        11,
+        18
+      ],
+      "file": "certs/11-18.zip",
+      "bytes": 147635,
+      "sha256": "fce22461c5b16e765b8b9491d68f5f1b432bbd23ec9560cddca372a7aa4e22c2",
+      "retained_geometric_cuts": 264
+    },
+    {
+      "deleted": [
+        11,
+        19
+      ],
+      "file": "certs/11-19.zip",
+      "bytes": 160629,
+      "sha256": "9c12ee8f16535df3d93d03972b2b7745407afd803bb981787febf6dfd5dd3048",
+      "retained_geometric_cuts": 221
+    },
+    {
+      "deleted": [
+        11,
+        20
+      ],
+      "file": "certs/11-20.zip",
+      "bytes": 132938,
+      "sha256": "4a91671b6c703e5a13d9978536d98665627c5bb1f8f237d791a54da8387246d9",
+      "retained_geometric_cuts": 199
+    },
+    {
+      "deleted": [
+        11,
+        21
+      ],
+      "file": "certs/11-21.zip",
+      "bytes": 145996,
+      "sha256": "89ae9935fb21e85771b4254b975bd51d13f74612bbf8039b2950566ac6e1eff5",
+      "retained_geometric_cuts": 183
+    },
+    {
+      "deleted": [
+        11,
+        22
+      ],
+      "file": "certs/11-22.zip",
+      "bytes": 128191,
+      "sha256": "78c86d13e8d19be58e5b6178a37d86dd8913e46ace29673775c0a56cd500cac4",
+      "retained_geometric_cuts": 106
+    },
+    {
+      "deleted": [
+        11,
+        23
+      ],
+      "file": "certs/11-23.zip",
+      "bytes": 106939,
+      "sha256": "902f6f7d0c087a666c222003f1036a31400155f8281fd2735091b2c8ee685cf8",
+      "retained_geometric_cuts": 14
+    },
+    {
+      "deleted": [
+        11,
+        24
+      ],
+      "file": "certs/11-24.zip",
+      "bytes": 126506,
+      "sha256": "12db9a4db39df5602e97f7ff612d39386572fb178522521e8250845d7ea069bc",
+      "retained_geometric_cuts": 60
+    },
+    {
+      "deleted": [
+        11,
+        25
+      ],
+      "file": "certs/11-25.zip",
+      "bytes": 247478,
+      "sha256": "1cb5d9ef59d7f60c4876c3cf5fddc1ede5950dd83b6f8e456edfd2ca53608f27",
+      "retained_geometric_cuts": 701
+    },
+    {
+      "deleted": [
+        11,
+        26
+      ],
+      "file": "certs/11-26.zip",
+      "bytes": 188363,
+      "sha256": "cb001b3021113f828d38780dc000fc1d9021f013659936738748a2ea20ffacb8",
+      "retained_geometric_cuts": 403
+    },
+    {
+      "deleted": [
+        11,
+        27
+      ],
+      "file": "certs/11-27.zip",
+      "bytes": 181180,
+      "sha256": "14f03c7f7e207c91cabd74e0d072452616d89264e87286898805c7579e6a72bf",
+      "retained_geometric_cuts": 743
+    },
+    {
+      "deleted": [
+        11,
+        28
+      ],
+      "file": "certs/11-28.zip",
+      "bytes": 168136,
+      "sha256": "fc661954ca46733ee0b16d8087654768a04928fd4fbce9a283f4c125bef235aa",
+      "retained_geometric_cuts": 204
+    },
+    {
+      "deleted": [
+        11,
+        29
+      ],
+      "file": "certs/11-29.zip",
+      "bytes": 198396,
+      "sha256": "aff05757acf977b0a7f3eaba29a52a366e63d397dab1fc698f6fe6107fe1878a",
+      "retained_geometric_cuts": 692
+    },
+    {
+      "deleted": [
+        11,
+        30
+      ],
+      "file": "certs/11-30.zip",
+      "bytes": 464358,
+      "sha256": "8e944d1976a073c389c9a10c604111069aa1841367a77be7968658a338f176c2",
+      "retained_geometric_cuts": 1754
+    },
+    {
+      "deleted": [
+        11,
+        31
+      ],
+      "file": "certs/11-31.zip",
+      "bytes": 295860,
+      "sha256": "ae82f13440270e92a609abceb043ec2ad4bfcb88765905113091e8386a444787",
+      "retained_geometric_cuts": 1452
+    },
+    {
+      "deleted": [
+        12,
+        16
+      ],
+      "file": "certs/12-16.zip",
+      "bytes": 145804,
+      "sha256": "b2bdbb27be3d7b222276648d975dcaccef8f2c636835d4c2748c68e8c7303c6a",
+      "retained_geometric_cuts": 344
+    },
+    {
+      "deleted": [
+        12,
+        17
+      ],
+      "file": "certs/12-17.zip",
+      "bytes": 162129,
+      "sha256": "791d685b833ffe14c1f2e2609615f3d6d24322497cac26b10d0a6df8b36d3ff2",
+      "retained_geometric_cuts": 377
+    },
+    {
+      "deleted": [
+        12,
+        18
+      ],
+      "file": "certs/12-18.zip",
+      "bytes": 149220,
+      "sha256": "e977cad21385db96f084a6134186cea346af0dc61702c3f53c92092880489615",
+      "retained_geometric_cuts": 258
+    },
+    {
+      "deleted": [
+        12,
+        19
+      ],
+      "file": "certs/12-19.zip",
+      "bytes": 158612,
+      "sha256": "bf526cfb992e6f4e5b1fa53093ee672dedb88fd1ed783ed12207f419810e5f74",
+      "retained_geometric_cuts": 366
+    },
+    {
+      "deleted": [
+        12,
+        20
+      ],
+      "file": "certs/12-20.zip",
+      "bytes": 139234,
+      "sha256": "bdc9350d03889cfda2287b5cfdc3b9aa3e14b013cd9787320a8b14707d0f0bcb",
+      "retained_geometric_cuts": 110
+    },
+    {
+      "deleted": [
+        12,
+        21
+      ],
+      "file": "certs/12-21.zip",
+      "bytes": 139541,
+      "sha256": "879b70b936f2dff2b7d6bec8e29401db9eb2a01b2320cecee8119e66bf558587",
+      "retained_geometric_cuts": 187
+    },
+    {
+      "deleted": [
+        12,
+        22
+      ],
+      "file": "certs/12-22.zip",
+      "bytes": 122923,
+      "sha256": "775dddb4ddb9f1e2a6e88f4084aad6db62f7f33214ceadd0d47d40190ab1c407",
+      "retained_geometric_cuts": 29
+    },
+    {
+      "deleted": [
+        12,
+        23
+      ],
+      "file": "certs/12-23.zip",
+      "bytes": 122659,
+      "sha256": "cf9207f733cab128ef0f7478cbc6af43f0f95ef6fae89ac9b7d5fc4687a01e1f",
+      "retained_geometric_cuts": 22
+    },
+    {
+      "deleted": [
+        12,
+        24
+      ],
+      "file": "certs/12-24.zip",
+      "bytes": 161000,
+      "sha256": "84e07fd6feb6f7b0b44c8575e3e758dfb80666881a51a42e4c77a90020ef740a",
+      "retained_geometric_cuts": 234
+    },
+    {
+      "deleted": [
+        12,
+        25
+      ],
+      "file": "certs/12-25.zip",
+      "bytes": 258955,
+      "sha256": "ba6cac09a07693ea8bc710f60b261ecd19fb9447aa97fc94777f157dfe39269b",
+      "retained_geometric_cuts": 646
+    },
+    {
+      "deleted": [
+        12,
+        26
+      ],
+      "file": "certs/12-26.zip",
+      "bytes": 126647,
+      "sha256": "94d1223b639e5c04411e4d6e2579f0e3a0dcc96ca8d3d8fae651bbdd01d847b6",
+      "retained_geometric_cuts": 250
+    },
+    {
+      "deleted": [
+        12,
+        27
+      ],
+      "file": "certs/12-27.zip",
+      "bytes": 178142,
+      "sha256": "f4ca6dac9b96cc5db3f5bfe324fd279a225e4b5d77873e81b255cea2263c03c6",
+      "retained_geometric_cuts": 490
+    },
+    {
+      "deleted": [
+        12,
+        28
+      ],
+      "file": "certs/12-28.zip",
+      "bytes": 145464,
+      "sha256": "bffc2f1f82431beb58ff9d20351f17517ebbb703d0b4506fb9d8f14717b4696d",
+      "retained_geometric_cuts": 350
+    },
+    {
+      "deleted": [
+        12,
+        29
+      ],
+      "file": "certs/12-29.zip",
+      "bytes": 190061,
+      "sha256": "06f880dc02f4cb5b4031a00f3ac577f8bed503e26314fa4d7ab0ddb7acfe0286",
+      "retained_geometric_cuts": 1125
+    },
+    {
+      "deleted": [
+        12,
+        30
+      ],
+      "file": "certs/12-30.zip",
+      "bytes": 217037,
+      "sha256": "8e7346dda15c957b5072c59242b403158d0a84c32c596a66fd3a7a00fae09d05",
+      "retained_geometric_cuts": 1419
+    },
+    {
+      "deleted": [
+        12,
+        31
+      ],
+      "file": "certs/12-31.zip",
+      "bytes": 333020,
+      "sha256": "0b1e98f69581e28b6e6203c8d2832d19ead1bd60809bf2a5875fa126ef8e8207",
+      "retained_geometric_cuts": 1444
+    },
+    {
+      "deleted": [
+        13,
+        16
+      ],
+      "file": "certs/13-16.zip",
+      "bytes": 137156,
+      "sha256": "d936a59a04788540a9f1852ecf2ee6e6e9daaaba2b653f78a6f82179f23be977",
+      "retained_geometric_cuts": 450
+    },
+    {
+      "deleted": [
+        13,
+        17
+      ],
+      "file": "certs/13-17.zip",
+      "bytes": 135120,
+      "sha256": "ad1a3ebbed91d5159967a048859d4757e755f65ab06e771b3dcc46b449cb577f",
+      "retained_geometric_cuts": 284
+    },
+    {
+      "deleted": [
+        13,
+        18
+      ],
+      "file": "certs/13-18.zip",
+      "bytes": 147190,
+      "sha256": "f97591158d80163c3cb628875f73320773248d4b828b30cb98d6262d31c2570a",
+      "retained_geometric_cuts": 88
+    },
+    {
+      "deleted": [
+        13,
+        19
+      ],
+      "file": "certs/13-19.zip",
+      "bytes": 112300,
+      "sha256": "b2cf6139bbde4fa5b269890046230b2c860427b3d2835dbe11fc963afeba40d8",
+      "retained_geometric_cuts": 228
+    },
+    {
+      "deleted": [
+        13,
+        21
+      ],
+      "file": "certs/13-21.zip",
+      "bytes": 166268,
+      "sha256": "4efa936cca61fa643f4d59827b01847bccf712ec3de5c2eaa0eefea50d2fdd39",
+      "retained_geometric_cuts": 225
+    },
+    {
+      "deleted": [
+        13,
+        22
+      ],
+      "file": "certs/13-22.zip",
+      "bytes": 154984,
+      "sha256": "d82811625b7acf59e7aeeeb8ab851d109b99e44b52e0150d6b382202e7a97d1f",
+      "retained_geometric_cuts": 226
+    },
+    {
+      "deleted": [
+        13,
+        23
+      ],
+      "file": "certs/13-23.zip",
+      "bytes": 127171,
+      "sha256": "17002d3f396c60cf4b3e3dc9394667b5978c9088c7bb233722935619a0bbd9ea",
+      "retained_geometric_cuts": 16
+    },
+    {
+      "deleted": [
+        13,
+        24
+      ],
+      "file": "certs/13-24.zip",
+      "bytes": 118664,
+      "sha256": "b7cf9581e507f1aad0e5e4108af365252b30e75d2880194abbbef6278770ffb1",
+      "retained_geometric_cuts": 76
+    },
+    {
+      "deleted": [
+        13,
+        25
+      ],
+      "file": "certs/13-25.zip",
+      "bytes": 238661,
+      "sha256": "a5a69d2bdcb4c6b721bd8043150f87afc3c8615da2c2237d61c6a9ed5663276e",
+      "retained_geometric_cuts": 935
+    },
+    {
+      "deleted": [
+        13,
+        26
+      ],
+      "file": "certs/13-26.zip",
+      "bytes": 156798,
+      "sha256": "65078194636eef66de2c2e847a1a44e8a2878a1622be790b200ce50a963b1b34",
+      "retained_geometric_cuts": 253
+    },
+    {
+      "deleted": [
+        13,
+        27
+      ],
+      "file": "certs/13-27.zip",
+      "bytes": 192302,
+      "sha256": "db241d1172638daaca7da705cd11948b3d71216e81ee4406153cee7391fd98a4",
+      "retained_geometric_cuts": 717
+    },
+    {
+      "deleted": [
+        13,
+        28
+      ],
+      "file": "certs/13-28.zip",
+      "bytes": 142242,
+      "sha256": "2c2a1dd50eef8d4117309f61005266b5b35b928dab5afad19f3b9356dc2ea6fd",
+      "retained_geometric_cuts": 296
+    },
+    {
+      "deleted": [
+        13,
+        29
+      ],
+      "file": "certs/13-29.zip",
+      "bytes": 257788,
+      "sha256": "a5165e5051eff05bc3ebd1e895709856ed2c01f76cd1fbd06a0f738b81e27ea5",
+      "retained_geometric_cuts": 1162
+    },
+    {
+      "deleted": [
+        13,
+        30
+      ],
+      "file": "certs/13-30.zip",
+      "bytes": 266966,
+      "sha256": "5a84546d77c166529b1fb0126a71adeda507cf28e9d05e7c7175eeaf7bec949a",
+      "retained_geometric_cuts": 1281
+    },
+    {
+      "deleted": [
+        13,
+        31
+      ],
+      "file": "certs/13-31.zip",
+      "bytes": 437117,
+      "sha256": "f4c0751f4aaccf8b998bc53f57629d94ceb0eff7151d94400393189aabf724f3",
+      "retained_geometric_cuts": 2890
+    },
+    {
+      "deleted": [
+        14,
+        16
+      ],
+      "file": "certs/14-16.zip",
+      "bytes": 144908,
+      "sha256": "4f0f16234908e9aba2d1c4020734958ded8cc77b03d0793cf1f796af32883b09",
+      "retained_geometric_cuts": 488
+    },
+    {
+      "deleted": [
+        14,
+        17
+      ],
+      "file": "certs/14-17.zip",
+      "bytes": 136669,
+      "sha256": "21d2441827cba110ac48939ee5721081e0c6dbb9afc54c2aadf8f81a6bc1ddee",
+      "retained_geometric_cuts": 186
+    },
+    {
+      "deleted": [
+        14,
+        18
+      ],
+      "file": "certs/14-18.zip",
+      "bytes": 139440,
+      "sha256": "93f4aa2ccb5d51e4fece32738be53532dfe5edc894da1283b338dfd6fcd280cf",
+      "retained_geometric_cuts": 127
+    },
+    {
+      "deleted": [
+        14,
+        19
+      ],
+      "file": "certs/14-19.zip",
+      "bytes": 155282,
+      "sha256": "23b09014713be0ef6ff9b48c5334bc2e533a3162879d73f2b054170957302f3d",
+      "retained_geometric_cuts": 346
+    },
+    {
+      "deleted": [
+        14,
+        20
+      ],
+      "file": "certs/14-20.zip",
+      "bytes": 152742,
+      "sha256": "ab45a72df86a583976ed05df63521edd768fbc7e6da725d14ea29135ddcc1f4d",
+      "retained_geometric_cuts": 186
+    },
+    {
+      "deleted": [
+        14,
+        21
+      ],
+      "file": "certs/14-21.zip",
+      "bytes": 126131,
+      "sha256": "1916135f068767808dbcac281957db8ca6691a70ba25dea518ad6bd65b11d2bc",
+      "retained_geometric_cuts": 70
+    },
+    {
+      "deleted": [
+        14,
+        22
+      ],
+      "file": "certs/14-22.zip",
+      "bytes": 146415,
+      "sha256": "50acbf4d45f14c3a8d15aeb6eb28ff1bee28b25320918769f445e2d99527a290",
+      "retained_geometric_cuts": 52
+    },
+    {
+      "deleted": [
+        14,
+        23
+      ],
+      "file": "certs/14-23.zip",
+      "bytes": 124245,
+      "sha256": "6810725c816bec8218ebae6de924360ce74eb5ee100bab2b52b29e05f3a5fba9",
+      "retained_geometric_cuts": 50
+    },
+    {
+      "deleted": [
+        14,
+        24
+      ],
+      "file": "certs/14-24.zip",
+      "bytes": 110970,
+      "sha256": "ef177556d663484ab7afcf1e7ec189a2dffecf5ae1beba6be6af56c9a682e627",
+      "retained_geometric_cuts": 98
+    },
+    {
+      "deleted": [
+        14,
+        25
+      ],
+      "file": "certs/14-25.zip",
+      "bytes": 251466,
+      "sha256": "d840ceabb6c3c1e945738a78253a0de63f767d404ea64a763f94d2cea6e428cb",
+      "retained_geometric_cuts": 764
+    },
+    {
+      "deleted": [
+        14,
+        26
+      ],
+      "file": "certs/14-26.zip",
+      "bytes": 159748,
+      "sha256": "e7ea04364767f4fa5cbbf12422e5e1874deadf11861ff957f0b76d5b8edbd07c",
+      "retained_geometric_cuts": 168
+    },
+    {
+      "deleted": [
+        14,
+        27
+      ],
+      "file": "certs/14-27.zip",
+      "bytes": 190289,
+      "sha256": "d7de4566a8a2d84d3f315c5eb5d717d6415c49b2d2952e96a71858b8163518e0",
+      "retained_geometric_cuts": 981
+    },
+    {
+      "deleted": [
+        14,
+        28
+      ],
+      "file": "certs/14-28.zip",
+      "bytes": 158966,
+      "sha256": "c0f70f660736f7e0a7c56dec496399a72aa74bd3d0caecbf65e75dad0aee73f2",
+      "retained_geometric_cuts": 588
+    },
+    {
+      "deleted": [
+        14,
+        29
+      ],
+      "file": "certs/14-29.zip",
+      "bytes": 221273,
+      "sha256": "c26b54320f646103dfa5e9b2f469127d68bd2d8ba229c8ea0c003a50e363174a",
+      "retained_geometric_cuts": 781
+    },
+    {
+      "deleted": [
+        14,
+        30
+      ],
+      "file": "certs/14-30.zip",
+      "bytes": 242526,
+      "sha256": "1f1a751832212c1bad8affd63865aba76eb5f3771764be41d0bba52871b5e8da",
+      "retained_geometric_cuts": 809
+    },
+    {
+      "deleted": [
+        14,
+        31
+      ],
+      "file": "certs/14-31.zip",
+      "bytes": 267066,
+      "sha256": "8fc291ec0538e291fdff67f2862842a207d2790af6a3f21a5edefdb805dd8295",
+      "retained_geometric_cuts": 1149
+    },
+    {
+      "deleted": [
+        15,
+        16
+      ],
+      "file": "certs/15-16.zip",
+      "bytes": 142245,
+      "sha256": "43e8b9265ca6330deddc47f66d11c77d9fc2ff7090cbdb2054b1f1492556a8aa",
+      "retained_geometric_cuts": 354
+    },
+    {
+      "deleted": [
+        15,
+        17
+      ],
+      "file": "certs/15-17.zip",
+      "bytes": 143055,
+      "sha256": "0970f0fd4e001f96b1b0f3f9321d6390073a77887d19c27c11c204e80f78fc5a",
+      "retained_geometric_cuts": 428
+    },
+    {
+      "deleted": [
+        15,
+        18
+      ],
+      "file": "certs/15-18.zip",
+      "bytes": 142357,
+      "sha256": "6298a026f9c56e7d4912bdfbced00e3fe71f085b0fb91304e22a0820f41b907d",
+      "retained_geometric_cuts": 206
+    },
+    {
+      "deleted": [
+        15,
+        19
+      ],
+      "file": "certs/15-19.zip",
+      "bytes": 184338,
+      "sha256": "bca94524714d58bc5112acf25a059772dec656760fbd6f190ad821e816064d87",
+      "retained_geometric_cuts": 189
+    },
+    {
+      "deleted": [
+        15,
+        20
+      ],
+      "file": "certs/15-20.zip",
+      "bytes": 133338,
+      "sha256": "075a81ec8a286fa921376c1784467e0307007da0e6cab23eff45552738e72505",
+      "retained_geometric_cuts": 175
+    },
+    {
+      "deleted": [
+        15,
+        21
+      ],
+      "file": "certs/15-21.zip",
+      "bytes": 127147,
+      "sha256": "696262f605beee0909fa9cd04a3b40f5c82fafe938b148ae6a53577dfd969248",
+      "retained_geometric_cuts": 113
+    },
+    {
+      "deleted": [
+        15,
+        22
+      ],
+      "file": "certs/15-22.zip",
+      "bytes": 124455,
+      "sha256": "91e5a98f75a8e06a8ff9b81cc3225d62d60a1ba7f41d94bd418847da893d8770",
+      "retained_geometric_cuts": 50
+    },
+    {
+      "deleted": [
+        15,
+        23
+      ],
+      "file": "certs/15-23.zip",
+      "bytes": 113931,
+      "sha256": "65b08a621ea17429b5ab703d281480189fa268bdcf9cf4884c90c4164092c63f",
+      "retained_geometric_cuts": 10
+    },
+    {
+      "deleted": [
+        15,
+        24
+      ],
+      "file": "certs/15-24.zip",
+      "bytes": 147129,
+      "sha256": "1356a8c808d1baa45f1fa117715244c972fb2824f2e46c82b59d0a214c3e3562",
+      "retained_geometric_cuts": 237
+    },
+    {
+      "deleted": [
+        15,
+        25
+      ],
+      "file": "certs/15-25.zip",
+      "bytes": 222512,
+      "sha256": "21bd5903db900ae1571fe27d1af7ad65cdc4c2fec80c48a40a6cc61a57d6ae92",
+      "retained_geometric_cuts": 589
+    },
+    {
+      "deleted": [
+        15,
+        26
+      ],
+      "file": "certs/15-26.zip",
+      "bytes": 137661,
+      "sha256": "b31995063fc8b91efd497abbc968cb6d9dcc126524beb959650173d3c31e638a",
+      "retained_geometric_cuts": 379
+    },
+    {
+      "deleted": [
+        15,
+        27
+      ],
+      "file": "certs/15-27.zip",
+      "bytes": 138079,
+      "sha256": "b17c0f29aac13b20c5249da52901c8c48484a1b343facb8de0a7daf6d925b22e",
+      "retained_geometric_cuts": 474
+    },
+    {
+      "deleted": [
+        15,
+        28
+      ],
+      "file": "certs/15-28.zip",
+      "bytes": 167913,
+      "sha256": "f6615087e41b90c1887f0cb058447f89ddf17a39cbaff637f441d04a4109a414",
+      "retained_geometric_cuts": 277
+    },
+    {
+      "deleted": [
+        15,
+        29
+      ],
+      "file": "certs/15-29.zip",
+      "bytes": 239187,
+      "sha256": "008fba50b341b54fb4f828a0a091ccc770ddc986bb1cb6ac96588ba94be36d0b",
+      "retained_geometric_cuts": 1647
+    },
+    {
+      "deleted": [
+        15,
+        30
+      ],
+      "file": "certs/15-30.zip",
+      "bytes": 165850,
+      "sha256": "043dbd7e56f1a5a7e14d1af4771dd46832cc04da98a150497849b830eebc2569",
+      "retained_geometric_cuts": 640
+    },
+    {
+      "deleted": [
+        15,
+        31
+      ],
+      "file": "certs/15-31.zip",
+      "bytes": 250783,
+      "sha256": "f00da8ecb677ffda39e2f073fb9f8b41d31e0c34b80e61f08e3eefe471febe43",
+      "retained_geometric_cuts": 1494
+    },
+    {
+      "deleted": [
+        16,
+        32
+      ],
+      "file": "certs/16-32.zip",
+      "bytes": 153151,
+      "sha256": "12de49d2a2da1602537c09198a2ca3be63bd0c750376c77dfe96790026374e5b",
+      "retained_geometric_cuts": 329
+    },
+    {
+      "deleted": [
+        17,
+        32
+      ],
+      "file": "certs/17-32.zip",
+      "bytes": 189740,
+      "sha256": "1d93edd4033c0ab748c6a3d2930729a820161d3e90460188862ff1c36dbcb693",
+      "retained_geometric_cuts": 294
+    },
+    {
+      "deleted": [
+        18,
+        32
+      ],
+      "file": "certs/18-32.zip",
+      "bytes": 190431,
+      "sha256": "0d904b9699c1e3d041e1e8330d904170fc49bad11e0b9c013fbe48b5edfe243c",
+      "retained_geometric_cuts": 1019
+    },
+    {
+      "deleted": [
+        19,
+        32
+      ],
+      "file": "certs/19-32.zip",
+      "bytes": 125561,
+      "sha256": "fddf536624bb86472ee0432ec22d3b00730878eaea8437a8f86635e705931c52",
+      "retained_geometric_cuts": 208
+    },
+    {
+      "deleted": [
+        20,
+        32
+      ],
+      "file": "certs/20-32.zip",
+      "bytes": 156902,
+      "sha256": "6c534e53be97da9c08fbee948f525ffa85ced728273dc651ec88d2c224ac5e92",
+      "retained_geometric_cuts": 206
+    },
+    {
+      "deleted": [
+        21,
+        32
+      ],
+      "file": "certs/21-32.zip",
+      "bytes": 121599,
+      "sha256": "f77b1aeedf6d8e5142a85d8565f51fc4b863a423b0f93771a4448c18ae3b1b10",
+      "retained_geometric_cuts": 166
+    },
+    {
+      "deleted": [
+        22,
+        32
+      ],
+      "file": "certs/22-32.zip",
+      "bytes": 197988,
+      "sha256": "a3e5a8ee1163d295b4efc6b63029e196425a46f50aca74c0ee4976c12039e2e3",
+      "retained_geometric_cuts": 182
+    },
+    {
+      "deleted": [
+        23,
+        32
+      ],
+      "file": "certs/23-32.zip",
+      "bytes": 144200,
+      "sha256": "fe23478ed436b40c426b93f56e42e681821424044153dce73973e1ef1d75f92e",
+      "retained_geometric_cuts": 23
+    },
+    {
+      "deleted": [
+        24,
+        32
+      ],
+      "file": "certs/24-32.zip",
+      "bytes": 109495,
+      "sha256": "68d0e8400df1fc43454cc6df84429cd66acce8319f9ab1aa4aca572a45bf6c2a",
+      "retained_geometric_cuts": 66
+    },
+    {
+      "deleted": [
+        25,
+        32
+      ],
+      "file": "certs/25-32.zip",
+      "bytes": 243601,
+      "sha256": "bbacd17ab5212876b94c46a47bcd3f1ddbf7b09865a546b9748e9040a64d4b94",
+      "retained_geometric_cuts": 440
+    },
+    {
+      "deleted": [
+        26,
+        32
+      ],
+      "file": "certs/26-32.zip",
+      "bytes": 126306,
+      "sha256": "d32c364ab8e83cb36fa9e670d985fd684d540f6a00693e2937122807d1c04e47",
+      "retained_geometric_cuts": 305
+    },
+    {
+      "deleted": [
+        27,
+        32
+      ],
+      "file": "certs/27-32.zip",
+      "bytes": 143285,
+      "sha256": "6f36967e1a8275da87f820204982af0d73490bac063fcb2a37dcf659b94fe112",
+      "retained_geometric_cuts": 410
+    },
+    {
+      "deleted": [
+        28,
+        32
+      ],
+      "file": "certs/28-32.zip",
+      "bytes": 154793,
+      "sha256": "23abd55b937c59c93d9210465875d580c6f47f1c2a51ee060049d3a4711c6f7d",
+      "retained_geometric_cuts": 168
+    },
+    {
+      "deleted": [
+        29,
+        32
+      ],
+      "file": "certs/29-32.zip",
+      "bytes": 218444,
+      "sha256": "5161a51fead25ad4211756a3759cc5fc028f3ff1f99f91a0570b54f4cd56fe9c",
+      "retained_geometric_cuts": 1081
+    },
+    {
+      "deleted": [
+        30,
+        32
+      ],
+      "file": "certs/30-32.zip",
+      "bytes": 185178,
+      "sha256": "31bcf80060ba47287a57d5b6ba3cf3329778ac7c9c721811422d44baa5d876a6",
+      "retained_geometric_cuts": 904
+    },
+    {
+      "deleted": [
+        31,
+        32
+      ],
+      "file": "certs/31-32.zip",
+      "bytes": 340184,
+      "sha256": "a56fed099955fa2a8b83e04c1226778293226c41c2676c8ab82dcc6ab631b606",
+      "retained_geometric_cuts": 1919
+    }
+  ]
+}

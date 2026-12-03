@@ -1,0 +1,23 @@
+{
+  "changed_labeled_triples": 123,
+  "pair_restrictions": 528,
+  "minimum_disagreements_any_pair_core": 20,
+  "mask_disagreements": {
+    "full 0,10,13,20,32": 70,
+    "full 10,11,13": 57,
+    "full 10,12,32": 43,
+    "full 10,13,20,32": 72,
+    "full 10,14,15": 66,
+    "full 11,12,14": 20,
+    "full 11,15,32": 57,
+    "full 12,13,15": 58,
+    "full 13,14,32": 105,
+    "partial 10": 84,
+    "partial 11": 62,
+    "partial 12": 71,
+    "partial 13": 117,
+    "partial 14": 110,
+    "partial 15": 103,
+    "partial 32": 113
+  }
+}

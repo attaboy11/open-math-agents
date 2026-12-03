@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-03T21:12:06.064262+00:00",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "pinned_mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "exit": 0,
+  "elapsed_seconds": 3.595,
+  "checked_sources": {
+    "Plucker.lean": "608117de8ecd05f6c1393f3df0d0db877d4d3f69e5655d8f35bb7adcf14b95a7",
+    "Ringel.lean": "b055de05546be9e91a504961686310b77fc73fd49b6d4ffb12b02d2b1ec9b375",
+    "High.lean": "f1c7d8e712f698ea5ebc6d0117012c65f5d367aeacba8d48ba027b19eb648564",
+    "Transfer.lean": "aef28b33567be200c668ec38762f495306441897c202339c51aa4e96679eac34",
+    "Audit.lean": "a4a3aa98d426cd4c7ef919f04d987cd05481a3f42da1db672380e552b0ae47a9"
+  },
+  "flattened_source_sha256": "8cf0c7dd11bb187eaf76aa8b73d92ecb8faaeb19f7512437f4abca47255035ef",
+  "axiom_audit": [
+    "'GapProducts.High.above_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.below_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.right_extension' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.not_ringel_tail_in_order' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.extend_common_last' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'GapProducts.High.forbidden_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

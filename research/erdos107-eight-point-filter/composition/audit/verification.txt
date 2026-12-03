@@ -1,0 +1,24 @@
+model_sha256 0191f6919789a3d4974747dd3e1b0cbc8c102049a7fff8487f2b558814739ead
+witness_positions [0, 1, 2, 3, 4, 6, 7, 8, 9] permutation [3, 0, 7, 1, 2, 5, 8, 6, 4] reorientation_mask 9
+matched_signed_triples 84 previous_rule_hits_on_witness []
+guards_(big,small,remaining) [[1, -1, -1], [-1, 1, 1], [-1, 1, 1], [-1, 1, 1], [1, -1, -1], [1, -1, -1], [1, -1, -1], [1, -1, -1], [-1, 1, 1]] balanced_bracket_types 18
+four_subsets 35960 packet_violations 0 nonconvex_four 16368
+grassmann_plucker_tests 1006880 failures 0
+six_subsets 906192 convex_six 17088
+seven_subsets 3365856 convex_seven 0
+nine_rule_mask 0 occurrences 28048800 equal_step 48
+nine_rule_mask 1 occurrences 0 equal_step 0
+nine_rule_mask 2 occurrences 0 equal_step 0
+nine_rule_mask 3 occurrences 0 equal_step 0
+nine_rule_mask 4 occurrences 0 equal_step 0
+nine_rule_mask 5 occurrences 0 equal_step 0
+nine_rule_mask 6 occurrences 0 equal_step 0
+nine_rule_mask 7 occurrences 0 equal_step 0
+nine_rule_mask 8 occurrences 0 equal_step 0
+nine_rule_mask 9 occurrences 0 equal_step 0
+nine_rule_mask 10 occurrences 0 equal_step 0
+nine_rule_mask 11 occurrences 0 equal_step 0
+nine_rule_mask 12 occurrences 0 equal_step 0
+nine_rule_mask 13 occurrences 0 equal_step 0
+nine_rule_mask 14 occurrences 0 equal_step 0
+nine_rule_mask 15 occurrences 0 equal_step 0

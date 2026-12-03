@@ -1,0 +1,15 @@
+{
+  "labels": 32,
+  "triangle_signs": 4960,
+  "variables": 32746,
+  "clause_families": {
+    "packet": 143840,
+    "extend_chain": 189660,
+    "forbid_full_chain": 47502,
+    "record_endpoints": 34338,
+    "forbid_shared_endpoints": 1404
+  },
+  "previous_geometric_clauses": 192,
+  "total_satisfied": 416936,
+  "complete_model_ascii01_sha256": "cdde44111a27215900ad81d20ea7f72fdd035a1130b7c677f13e4bdbe5f0d00c"
+}

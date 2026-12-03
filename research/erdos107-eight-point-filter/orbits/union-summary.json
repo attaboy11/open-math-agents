@@ -1,0 +1,8 @@
+{
+  "distinct_triggers": 7464,
+  "distinct_orbit": 7464,
+  "extra": 0,
+  "missed": 0,
+  "maximum_new_tables_for_one_rule": 4,
+  "signs_sha256": "ed4b16a294765f51af15491c65f19c704cce062d7ac42ebe467bde309f7c6312"
+}

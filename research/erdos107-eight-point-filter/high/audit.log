@@ -1,0 +1,7 @@
+'GapProducts.High.above_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.below_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.right_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.not_ringel_tail_in_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.extend_common_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapProducts.High.forbidden_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+{
+  "+": {
+    "distinct": 96,
+    "prior_rule_hits": 0,
+    "new_rule_hits": 96,
+    "active_new_rules": 64,
+    "projected_sha256": "29494c44c7e68e6aadf342b71b2ae14bdb76bf338348fb5b8c7ea6ee1c115aff"
+  },
+  "-": {
+    "distinct": 96,
+    "prior_rule_hits": 0,
+    "new_rule_hits": 96,
+    "active_new_rules": 64,
+    "projected_sha256": "29494c44c7e68e6aadf342b71b2ae14bdb76bf338348fb5b8c7ea6ee1c115aff"
+  }
+}

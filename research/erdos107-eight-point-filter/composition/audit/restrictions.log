@@ -1,0 +1,21 @@
+n32.json 0191f6919789a3d4974747dd3e1b0cbc8c102049a7fff8487f2b558814739ead
+eight-rules.json 1d5a0d4ccb6c3327a985d3b08d890e2ee873d2b381d25f956d6e25d54f34a51c
+tables.txt b178a42330eaf85e53898d7b04a922150acebe5fed28c381e6d12dad3b848a3f
+8_subsets 10518300 full_signatures_hit 2 short_clause_hit 2 short_only 0
+9_subsets 28048800
+9_category orbit 0 contained_eight_exact 0 contained_eight_short 0 count 28048753
+9_category orbit 0 contained_eight_exact 2 contained_eight_short 2 count 1
+9_category orbit 1 contained_eight_exact 1 contained_eight_short 1 count 46
+first_match_8 table_id 41 0 1 2 4 5 7 8 9
+signature_8 40 1
+signature_8 41 1
+first_match_9 table_id 2680 0 1 2 3 4 5 7 8 9
+signature_9 2665 1
+signature_9 2680 1
+signature_9 2997 6
+signature_9 3078 6
+signature_9 3115 16
+signature_9 3126 16
+verified_eight (0, 1, 2, 4, 5, 7, 8, 9) table 41 compressed_rules [24]
+verified_eight (0, 1, 2, 4, 6, 7, 8, 9) table 40 compressed_rules [24]
+both_eights_outside_nine_orbit (0, 1, 2, 4, 5, 6, 7, 8, 9)

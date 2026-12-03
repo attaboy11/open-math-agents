@@ -1,0 +1,12 @@
+{"bytes": 412800, "case": "compact-d10-11-13", "clauses": 15682, "retained_origins": 1627, "sha256": "2a338054fb967c0706b804dc9549ad5899adc978d98a8c96f173f8a712d652aa"}
+{"bytes": 194776, "case": "compact-d10-12-32", "clauses": 11611, "retained_origins": 1165, "sha256": "4df2d2d28c6c5489de10c60c4864d6abf69259c982d61b4c468518cd3c195048"}
+{"bytes": 219092, "case": "compact-d10-13-20-32", "clauses": 17290, "retained_origins": 1468, "sha256": "e7527a13bd65a6c12045604acf4125c2eb66b21705d0414b4c310fb33d28e8b4"}
+{"bytes": 382776, "case": "compact-d10-14-15", "clauses": 16720, "retained_origins": 2384, "sha256": "2479fd1d95a8b0ee6c6bf7336429b3f7071b8c7990445e1cefd3983bdbda1836"}
+{"bytes": 149000, "case": "compact-d10-32", "clauses": 10566, "retained_origins": 1045, "sha256": "b61bc4ddcfdc0415f335850a3ec8b0ea9de5815b09f71f1232be4f50778dd3ae"}
+{"bytes": 203360, "case": "compact-d11-12-14", "clauses": 16864, "retained_origins": 1045, "sha256": "1b8d8beb5928f9c9c1ad88274f81ee9ec76507c9aa7dc12e959ab6a0d3f66743"}
+{"bytes": 299768, "case": "compact-d11-15-32", "clauses": 13532, "retained_origins": 1281, "sha256": "0ce88cf5a60df5bc6bb3454fd69c46a6e4be8368109fe65fdd01fbc9b72bf354"}
+{"bytes": 237848, "case": "compact-d12-13-15", "clauses": 12473, "retained_origins": 777, "sha256": "1ba0b23155b1d03497703cc469d9d3328429037ef9b0343a2d87ead54df4722d"}
+{"bytes": 100200, "case": "compact-d12-14", "clauses": 6433, "retained_origins": 189, "sha256": "2decba1d6cf33720d469e1b7013b3a5b3eb1d1b60398938375f17245217b17de"}
+{"bytes": 184988, "case": "compact-d13-14-32", "clauses": 15000, "retained_origins": 2256, "sha256": "8b0491bceed6fad9762da392751ceb1d939a28f0ff9fbaf7237789c2102e07cf"}
+{"bytes": 133636, "case": "compact-d13-20", "clauses": 9420, "retained_origins": 673, "sha256": "8e2fcca5454386b5ce111a991fc9ebcfe36b98e0f66a108096729fc7e4077c49"}
+{"bytes": 718488, "case": "compact-d0-10-13-20-32", "clauses": 23128, "retained_origins": 3142, "sha256": "2a97db9d25947a1ca74a4a9d70da68e4db5761cc282273330057dd32680bb383"}

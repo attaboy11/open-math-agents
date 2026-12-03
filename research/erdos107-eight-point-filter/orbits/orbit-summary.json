@@ -1,0 +1,32 @@
+{
+  "label_count": 9,
+  "permutations": 362880,
+  "reorientations_per_permutation": 512,
+  "signed_transformations": 185794560,
+  "packet_compatible_signed_transformations": 22392,
+  "distinct_signed_tables": 7464,
+  "duplicates_per_table_histogram": {
+    "3": 7464
+  },
+  "prior_rules_hit": 8,
+  "additional_to_previous": 7456,
+  "witness_file_sha256": "b178a42330eaf85e53898d7b04a922150acebe5fed28c381e6d12dad3b848a3f",
+  "first_new_pattern": {
+    "signs": "+++++++++++++++++++++++++++++++++++++++++++++++--+-+------+---------+++---++++------",
+    "new_to_old": [
+      3,
+      1,
+      4,
+      6,
+      8,
+      5,
+      7,
+      0,
+      2
+    ],
+    "reorientation_mask": 508,
+    "all_126_packets": true,
+    "permuted_product_guards": 9,
+    "prior_rules_triggered": 0
+  }
+}
