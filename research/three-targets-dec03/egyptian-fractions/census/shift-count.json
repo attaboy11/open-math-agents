@@ -1,0 +1,5 @@
+{
+  "cutoff": 1000000000,
+  "guarded_primes": 264791,
+  "positive_t3_divisor_criterion": 135181
+}

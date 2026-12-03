@@ -1,0 +1,3 @@
+'EgyptianShift.left_of_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EgyptianShift.of_divisor_at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EgyptianShift.right_mod_five' depends on axioms: [propext, Quot.sound]

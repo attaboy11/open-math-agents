@@ -1,0 +1,22 @@
+{
+  "Normalization": {
+    "sha256": "6b2d3cc94c4b1930822ff32ce0ff04d3dab88d36fc891dbfd645922ed3a17c5f",
+    "audit": "'EgyptianCertificates.squarefree_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EgyptianCertificates.first_iff_factors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EgyptianCertificates.first_iff_one_factor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "FirstSquare": {
+    "sha256": "9ab030441f041d86fdc62aa9c31cfbb2358399f00fc224059d82c7ab0d64eb94",
+    "audit": "'Erdos242Obstruction.square_not_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos242Obstruction.first_square_residue_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SecondSquare": {
+    "sha256": "ee3e01987d31b0ba0da610e77ecf513697d5067359a5882b5174946f3aca4a34",
+    "audit": "'Erdos242Obstruction.jacobi_of_neg_square_mod' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos242Obstruction.second_square_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos242Obstruction.second_square_residue_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "SquareGuards": {
+    "sha256": "67d5ee26f3b3b0c96098c4a6e30acf5044d459aff03a6b60ba35717078e484ba",
+    "audit": "'Erdos242SquareGuards.no_three_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Erdos242SquareGuards.square_guards' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "Boundary": {
+    "sha256": "e0bf58ae5b03b1c6737463b51a55b4a916e5d4e38231c6ba4d34440d0ffa7693",
+    "audit": "'EgyptianCertificates.cost_iff' depends on axioms: [propext]\n'EgyptianCertificates.modulus_five' depends on axioms: [propext, Quot.sound]\n'EgyptianCertificates.square_counterexample_without_prime' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

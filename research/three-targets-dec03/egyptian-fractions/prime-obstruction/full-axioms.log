@@ -1,0 +1,8 @@
+'Erdos242Obstruction.first_outside_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos242Obstruction.first_square_residue_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos242Obstruction.second_square_residue_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos242SquareGuards.square_guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos242Obstruction.primes_in_square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos242Obstruction.arbitrarily_large_primes_escape_finite_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

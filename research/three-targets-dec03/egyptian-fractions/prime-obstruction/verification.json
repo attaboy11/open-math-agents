@@ -1,0 +1,21 @@
+{
+  "standalone_source": "FiniteCertificateBarrier.lean",
+  "sha256": "d9880df10247efabdac9fa64a17969e46d03ae3cb1361bad358bd4122d9642e9",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "compile_exit": 0,
+  "compile_messages": 0,
+  "axioms_log_sha256": "afb8bcb463ae1be2a5d1d1ea7f6ee247f73ea7fd053cd882ecd38e7f7384d694",
+  "audited_declarations": 6,
+  "all_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "residue_classes": [
+    169,
+    289,
+    529
+  ],
+  "quantifiers": "For every finite modulus bound B and size threshold N, separately for each residue; local divisor guards only through B."
+}
