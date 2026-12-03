@@ -1,0 +1,170 @@
+[
+  {
+    "name": "four-13",
+    "minimum": 1,
+    "max_heptagons": 23849,
+    "minimizing_cells": 5448,
+    "distinct_cells": 109265
+  },
+  {
+    "name": "four-1",
+    "minimum": 1,
+    "max_heptagons": 20485,
+    "minimizing_cells": 133,
+    "distinct_cells": 109280
+  },
+  {
+    "name": "four-10",
+    "minimum": 1,
+    "max_heptagons": 26550,
+    "minimizing_cells": 271,
+    "distinct_cells": 109283
+  },
+  {
+    "name": "four-23",
+    "minimum": 1,
+    "max_heptagons": 27216,
+    "minimizing_cells": 602,
+    "distinct_cells": 109268
+  },
+  {
+    "name": "four-21",
+    "minimum": 1,
+    "max_heptagons": 22111,
+    "minimizing_cells": 4038,
+    "distinct_cells": 109259
+  },
+  {
+    "name": "four-16",
+    "minimum": 1,
+    "max_heptagons": 28124,
+    "minimizing_cells": 189,
+    "distinct_cells": 109283
+  },
+  {
+    "name": "four-2",
+    "minimum": 1,
+    "max_heptagons": 27363,
+    "minimizing_cells": 3979,
+    "distinct_cells": 109265
+  },
+  {
+    "name": "four-12",
+    "minimum": 1,
+    "max_heptagons": 23896,
+    "minimizing_cells": 6431,
+    "distinct_cells": 109269
+  },
+  {
+    "name": "four-18",
+    "minimum": 1,
+    "max_heptagons": 28574,
+    "minimizing_cells": 2727,
+    "distinct_cells": 109259
+  },
+  {
+    "name": "four-8",
+    "minimum": 1,
+    "max_heptagons": 29034,
+    "minimizing_cells": 5079,
+    "distinct_cells": 109280
+  },
+  {
+    "name": "four-3",
+    "minimum": 1,
+    "max_heptagons": 29135,
+    "minimizing_cells": 298,
+    "distinct_cells": 109268
+  },
+  {
+    "name": "four-19",
+    "minimum": 1,
+    "max_heptagons": 29205,
+    "minimizing_cells": 9467,
+    "distinct_cells": 109265
+  },
+  {
+    "name": "four-4",
+    "minimum": 1,
+    "max_heptagons": 28934,
+    "minimizing_cells": 3233,
+    "distinct_cells": 109292
+  },
+  {
+    "name": "four-7",
+    "minimum": 1,
+    "max_heptagons": 30012,
+    "minimizing_cells": 5069,
+    "distinct_cells": 109259
+  },
+  {
+    "name": "four-20",
+    "minimum": 1,
+    "max_heptagons": 27532,
+    "minimizing_cells": 182,
+    "distinct_cells": 109259
+  },
+  {
+    "name": "four-9",
+    "minimum": 1,
+    "max_heptagons": 30967,
+    "minimizing_cells": 422,
+    "distinct_cells": 109281
+  },
+  {
+    "name": "four-22",
+    "minimum": 1,
+    "max_heptagons": 30490,
+    "minimizing_cells": 9227,
+    "distinct_cells": 109269
+  },
+  {
+    "name": "four-24",
+    "minimum": 1,
+    "max_heptagons": 29312,
+    "minimizing_cells": 4390,
+    "distinct_cells": 109259
+  },
+  {
+    "name": "four-5",
+    "minimum": 1,
+    "max_heptagons": 31547,
+    "minimizing_cells": 3553,
+    "distinct_cells": 109281
+  },
+  {
+    "name": "four-17",
+    "minimum": 1,
+    "max_heptagons": 31517,
+    "minimizing_cells": 7870,
+    "distinct_cells": 109287
+  },
+  {
+    "name": "four-14",
+    "minimum": 1,
+    "max_heptagons": 31905,
+    "minimizing_cells": 10691,
+    "distinct_cells": 109277
+  },
+  {
+    "name": "four-6",
+    "minimum": 1,
+    "max_heptagons": 31744,
+    "minimizing_cells": 2356,
+    "distinct_cells": 109287
+  },
+  {
+    "name": "four-15",
+    "minimum": 1,
+    "max_heptagons": 25279,
+    "minimizing_cells": 196,
+    "distinct_cells": 109289
+  },
+  {
+    "name": "four-11",
+    "minimum": 1,
+    "max_heptagons": 32859,
+    "minimizing_cells": 6565,
+    "distinct_cells": 109259
+  }
+]

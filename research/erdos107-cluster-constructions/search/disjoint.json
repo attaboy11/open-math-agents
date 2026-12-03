@@ -1,0 +1,197 @@
+{
+  "reference_30_subsets": 5456,
+  "backgrounds": [
+    {
+      "name": "four-1",
+      "convex4": 22000,
+      "convex5": 40666,
+      "convex6": 26916,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-10",
+      "convex4": 21882,
+      "convex5": 41534,
+      "convex6": 27680,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-11",
+      "convex4": 22660,
+      "convex5": 46401,
+      "convex6": 34440,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-12",
+      "convex4": 22288,
+      "convex5": 42832,
+      "convex6": 29120,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-13",
+      "convex4": 22495,
+      "convex5": 43879,
+      "convex6": 26058,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-14",
+      "convex4": 22464,
+      "convex5": 45144,
+      "convex6": 32618,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-15",
+      "convex4": 22575,
+      "convex5": 45985,
+      "convex6": 34005,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-16",
+      "convex4": 22023,
+      "convex5": 42281,
+      "convex6": 28708,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-17",
+      "convex4": 22443,
+      "convex5": 45064,
+      "convex6": 32407,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-18",
+      "convex4": 22119,
+      "convex5": 42779,
+      "convex6": 29322,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-19",
+      "convex4": 22114,
+      "convex5": 43011,
+      "convex6": 29849,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-2",
+      "convex4": 22355,
+      "convex5": 43265,
+      "convex6": 29098,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-20",
+      "convex4": 22315,
+      "convex5": 44048,
+      "convex6": 31157,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-21",
+      "convex4": 22278,
+      "convex5": 42508,
+      "convex6": 28433,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-22",
+      "convex4": 22442,
+      "convex5": 44882,
+      "convex6": 31816,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-23",
+      "convex4": 21956,
+      "convex5": 41884,
+      "convex6": 28201,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-24",
+      "convex4": 22370,
+      "convex5": 44651,
+      "convex6": 31903,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-3",
+      "convex4": 22115,
+      "convex5": 42920,
+      "convex6": 29774,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-4",
+      "convex4": 22407,
+      "convex5": 44412,
+      "convex6": 30537,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-5",
+      "convex4": 22484,
+      "convex5": 45122,
+      "convex6": 32307,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-6",
+      "convex4": 22540,
+      "convex5": 45347,
+      "convex6": 32810,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-7",
+      "convex4": 22321,
+      "convex5": 44164,
+      "convex6": 31150,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-8",
+      "convex4": 22181,
+      "convex5": 43148,
+      "convex6": 29679,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    },
+    {
+      "name": "four-9",
+      "convex4": 22298,
+      "convex5": 44271,
+      "convex6": 31581,
+      "compared_30_subsets": 496,
+      "matching_reference_subset_pairs": 0
+    }
+  ]
+}
