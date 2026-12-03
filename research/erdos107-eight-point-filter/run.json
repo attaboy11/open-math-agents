@@ -1,0 +1,109 @@
+{
+  "date_utc": "2026-12-03",
+  "target": "Erdos107.erdos_107",
+  "distinct_assigned_proof_targets": 1,
+  "newly_accepted_proof_targets": 0,
+  "unresolved_assigned_proof_targets": 1,
+  "new_upstream_submissions": 0,
+  "active_worker_seconds": 4349.946,
+  "counting": "Closed, separately recorded intervals in this run. Simultaneous workers count separately. Scouting without a tracked interval and publishing after mathematical work are excluded.",
+  "intervals": [
+    {
+      "id": 167,
+      "worker": "root",
+      "start": "2026-12-03T21:02:12.283+00:00",
+      "end": "2026-12-03T21:22:02.961+00:00",
+      "state": "closed",
+      "seconds": 1190.678
+    },
+    {
+      "id": 168,
+      "worker": "mix-orbit",
+      "start": "2026-12-03T21:02:21.910+00:00",
+      "end": "2026-12-03T21:10:35.334+00:00",
+      "state": "closed",
+      "seconds": 493.424
+    },
+    {
+      "id": 169,
+      "worker": "setup-fp",
+      "start": "2026-12-03T21:02:33.504+00:00",
+      "end": "2026-12-03T21:04:27.328+00:00",
+      "state": "closed",
+      "seconds": 113.824
+    },
+    {
+      "id": 170,
+      "worker": "setup-ext",
+      "start": "2026-12-03T21:02:38.262+00:00",
+      "end": "2026-12-03T21:06:47.842+00:00",
+      "state": "closed",
+      "seconds": 249.58
+    },
+    {
+      "id": 171,
+      "worker": "witness-ext",
+      "start": "2026-12-03T21:02:48.429+00:00",
+      "end": "2026-12-03T21:13:40.050+00:00",
+      "state": "closed",
+      "seconds": 651.621
+    },
+    {
+      "id": 172,
+      "worker": "layers-two",
+      "start": "2026-12-03T21:03:10.791+00:00",
+      "end": "2026-12-03T21:10:51.564+00:00",
+      "state": "closed",
+      "seconds": 460.773
+    },
+    {
+      "id": 173,
+      "worker": "xor-model",
+      "start": "2026-12-03T21:06:32.336+00:00",
+      "end": "2026-12-03T21:08:19.824+00:00",
+      "state": "closed",
+      "seconds": 107.488
+    },
+    {
+      "id": 174,
+      "worker": "setup-high",
+      "start": "2026-12-03T21:09:23.765+00:00",
+      "end": "2026-12-03T21:12:29.414+00:00",
+      "state": "closed",
+      "seconds": 185.649
+    },
+    {
+      "id": 175,
+      "worker": "layers-classify",
+      "start": "2026-12-03T21:11:34.377+00:00",
+      "end": "2026-12-03T21:17:51.116+00:00",
+      "state": "closed",
+      "seconds": 376.739
+    },
+    {
+      "id": 176,
+      "worker": "xor-model",
+      "start": "2026-12-03T21:12:04.941+00:00",
+      "end": "2026-12-03T21:13:56.782+00:00",
+      "state": "closed",
+      "seconds": 111.841
+    },
+    {
+      "id": 177,
+      "worker": "mix-dehomogenize",
+      "start": "2026-12-03T21:13:04.557+00:00",
+      "end": "2026-12-03T21:16:32.675+00:00",
+      "state": "closed",
+      "seconds": 208.118
+    },
+    {
+      "id": 178,
+      "worker": "witness-multimove",
+      "start": "2026-12-03T21:18:52.119+00:00",
+      "end": "2026-12-03T21:22:12.330+00:00",
+      "state": "closed",
+      "seconds": 200.211
+    }
+  ],
+  "account_standing": "One previously merged proof step and three merged reductions. Two author PRs open. No open actionable rejection returned at the check."
+}

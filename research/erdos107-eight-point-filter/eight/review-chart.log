@@ -1,0 +1,2 @@
+'SentinelChart.terminal_positive_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SentinelChart.ordered_iff_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

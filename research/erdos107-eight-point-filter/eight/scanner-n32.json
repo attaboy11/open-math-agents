@@ -1,0 +1,54 @@
+{
+  "n": 32,
+  "eight_subsets_tested": 10518300,
+  "violations": 2,
+  "cases": [
+    {
+      "labels": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "table": 41,
+      "rule": 24,
+      "blocking_clause": [
+        3,
+        -4,
+        -166,
+        -470,
+        553,
+        -1031,
+        -1687
+      ]
+    },
+    {
+      "labels": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "table": 40,
+      "rule": 24,
+      "blocking_clause": [
+        3,
+        -5,
+        -166,
+        -470,
+        578,
+        -1031,
+        -1712
+      ]
+    }
+  ],
+  "sorted_signs_sha256": "bea72cd2efaed84cbc59545c27c617f6d904cfa4f551a8a46d53c491e684f8b2"
+}

@@ -1,0 +1,50 @@
+{
+  "total_unordered_deleted_pairs": 528,
+  "automatically_keep_unique_heptagon": 325,
+  "new_direct_cross_pairs": 181,
+  "companion_direct_cross_pairs": 1,
+  "internal_pairs_from_seven_three_deletion_certificates": 21,
+  "certified_nontrivial": 203,
+  "companion": [
+    {
+      "case": "compact-d10-11-13",
+      "trim_cnf_sha256": "ff5e33ce716f69f91adbf80e540cc2ed3eca5b5c3a1243ae19397f06f78262aa",
+      "trim_lrat_sha256": "33a9d01bba79dd6ad2bfe99bc816789819c9b2962d274e1253ca3bc3d19f1539"
+    },
+    {
+      "case": "compact-d10-12-32",
+      "trim_cnf_sha256": "18150ffd30619afa6b70a4768e45ede9c0402ccb5b918a075755694372e5615f",
+      "trim_lrat_sha256": "516b3d861e231c2c6a0e242fcbe5e2c2d650be82520c84840ec717bdb1662444"
+    },
+    {
+      "case": "compact-d10-14-15",
+      "trim_cnf_sha256": "21224511ccb0d59051912caddceff5837475becceb43e5636e6f008ba288de31",
+      "trim_lrat_sha256": "515707ed34f3a216d4cac6fe1c62a51811d32f2e76d06775b149fa59fa5f1446"
+    },
+    {
+      "case": "compact-d11-12-14",
+      "trim_cnf_sha256": "50329b6f007966769f61cf319b1eaca92d2967f4bbadb94bc141c148c700c990",
+      "trim_lrat_sha256": "51921f927a5779e1060665f2f3658d591c87fa1fc7c82c042d2a246d4ba683c2"
+    },
+    {
+      "case": "compact-d11-15-32",
+      "trim_cnf_sha256": "89375b22b3cb71a08fd524f9da8bb87394c5a7c5ea4e17324e4098a8ccbc83c0",
+      "trim_lrat_sha256": "1eb58b5031716fed5066d1e0d2aeccd493a8ea1c610ef699b5b6c7ecc6b6163f"
+    },
+    {
+      "case": "compact-d12-13-15",
+      "trim_cnf_sha256": "710f3dc3907d62d3950109fbd10f1fd2d52ddd15da46e28a9a33fa46656bea6b",
+      "trim_lrat_sha256": "553f13e63bc98b4a49e51f52d0b05676caed91b115d7d182dc343a41d11bd7e8"
+    },
+    {
+      "case": "compact-d13-14-32",
+      "trim_cnf_sha256": "3f8bd08430bc2fe284b4a21f5763ca8ce0812984be1fe3ddbe6fe7fda1d7d159",
+      "trim_lrat_sha256": "2a79e8741091c620037a92e2a016f9f9c45fa504338a0b227c595404e86b2242"
+    },
+    {
+      "case": "compact-d13-20",
+      "trim_cnf_sha256": "43726910f6766398c2fe9e7424f7c1e57fe85d02b77dec79941654f2f8a2e430",
+      "trim_lrat_sha256": "dafc3e2fe9aef671bca9df30588d274cdee586c7c292c2d524319205c9ad0f60"
+    }
+  ]
+}

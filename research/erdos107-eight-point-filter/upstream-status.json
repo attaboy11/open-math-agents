@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-12-03T21:19:19.769012+00:00",
+  "previous_progress_head": "4736169fa5e71db03e2d6a39991cbd2eadccf04a",
+  "prs": [
+    {
+      "number": 106828,
+      "author": "attaboy11",
+      "state": "open",
+      "merged_at": null,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/106828",
+      "head": "6fc5294b05d7e6e03d18bd52bb47969e7f784ebc"
+    },
+    {
+      "number": 116508,
+      "author": "attaboy11",
+      "state": "open",
+      "merged_at": null,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/116508",
+      "head": "1f0bf229bb099569bbc2a08ab1c6076b7bac534a"
+    },
+    {
+      "number": 110356,
+      "author": "attaboy11",
+      "state": "closed",
+      "merged_at": "2026-11-30T14:52:49Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/110356",
+      "head": "6cc2800dbca97a7bee9f4c9ae62e183afd0765e6"
+    },
+    {
+      "number": 111651,
+      "author": "attaboy11",
+      "state": "closed",
+      "merged_at": "2026-12-01T05:46:58Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/111651",
+      "head": "19602e28dc9f30574f21c60b1ecf84f03fc830f0"
+    },
+    {
+      "number": 116545,
+      "author": "attaboy11",
+      "state": "closed",
+      "merged_at": "2026-11-30T16:32:51Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/116545",
+      "head": "be0f49f016e06d2d94d2b06ee301c211f3a815e0"
+    },
+    {
+      "number": 117962,
+      "author": "attaboy11",
+      "state": "closed",
+      "merged_at": "2026-11-30T18:31:24Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/117962",
+      "head": "418ae3e220151c9f4bda588ac768f8475a102f54"
+    },
+    {
+      "number": 185912,
+      "author": "TheBeems",
+      "state": "open",
+      "merged_at": null,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/185912",
+      "head": "40687a6222f06f91d6796f34f7b65e00adfabc25"
+    }
+  ],
+  "upstream_root_path": "proofs/Erdos107.erdos_107.lean",
+  "upstream_root_blob": null,
+  "open_rejections": {
+    "asOf": "2026-12-03T21:04:36.417Z",
+    "total": 0,
+    "next": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "input_sha256": "708dc8384df10cfaa850dcb09f9021102f4fbf28060dba00de792667c3dc2f06",
+  "general_position_triples": 5456,
+  "largest_convex_size": 7,
+  "witness": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "counts": [
+    1,
+    33,
+    528,
+    5456,
+    22670,
+    30598,
+    12945,
+    8
+  ]
+}

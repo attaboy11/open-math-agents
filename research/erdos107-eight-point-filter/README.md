@@ -1,0 +1,5 @@
+# Eight-point checker and two-point replacement results
+
+The exhaustive eight-point census contains 1,232,944 packet-consistent triangle-sign assignments. Exactly 96 fail straight-line realization in the specified horizontal order. The construction uses Richter's projective classification of uniform rank-three oriented matroids on nine elements. Run `python3 eight/census.py` to check the count. Run `python3 eight/separate.py --orientation composition/n32.json` to find two impossible restrictions in the 32-label model. [Published classification](https://doi.org/10.1007/s00454-012-9470-0)
+
+The checked coverage includes all 528 choices of two labels to remove from our 33-point drawing. Every general-position replacement still forces a convex heptagon. We tested 92,000 larger simultaneous moves and found no counterexample. The unrestricted Erdős 107 problem remains open. [Coverage receipt](ext-review/two-point-coverage.json) · [Search outcomes](joint-search/final.json) · [Measured work](run.json)
