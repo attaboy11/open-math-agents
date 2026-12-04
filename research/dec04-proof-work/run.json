@@ -4,7 +4,7 @@
   "investigated_mathematically": 3,
   "handed_back_before_proof_due_to_prior_receipt": 1,
   "exact_assigned_target_checked_by_project_kernel": 1,
-  "new_upstream_PRs": 0,
+  "new_upstream_PRs": 1,
   "new_direct_submission_receipts": 0,
   "new_upstream_credited_proof_solves": 0,
   "unresolved_for_owner": 4,
@@ -264,5 +264,22 @@
     "oeis-a358692.R1.H3.R1.H1": 1331510
   },
   "a014201_competitor": 189543,
-  "oeis_a289273_prior_direct_receipt": 22933
+  "oeis_a289273_prior_direct_receipt": 22933,
+  "gilbreath_upstream_PR": {
+    "author": "attaboy11",
+    "base_ref": "main",
+    "created_at": "2026-12-04T23:38:33Z",
+    "head": "773d82f4a5bd4da7b724cef53778bab2ce18d0c6",
+    "merged_at": null,
+    "number": 194458,
+    "state": "open",
+    "url": "https://github.com/lefttosolve2/open-math-agents/pull/194458"
+  },
+  "current_open_owner_PRs": [
+    194458,
+    194189,
+    116508,
+    106828
+  ],
+  "a014201_owner_PR": 194189
 }
