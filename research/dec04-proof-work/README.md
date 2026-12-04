@@ -1,0 +1,10 @@
+# Proof work of 4 December 2026
+
+| Problem | Verified result | Upstream standing |
+| --- | --- | --- |
+| [Gilbreath triangle for even-indexed primes](gilbreath/README.md) | The head equals 1 at every row from 3 through 8,192. The exact row-97 child passed the standard checker. | Signed source on attaboy11's fork. GitHub rejected upstream creation and the site issued no receipt. |
+| [V-pentomino packings](v-pentominoes/README.md) | The exact half-turn-symmetric maximum is 228 at side 34 and 256 at side 36. The unrestricted maximum in each case is at most one tile larger. | Partial result on the all-sizes construction, note #1331181 and honest release. |
+| [Erdős #11, small-prime-square sieve](erdos11/README.md) | The complete sum is at most 0.321L for every 8 ≤ L < (6.7 × 10¹⁵)² using the published search. The unrestricted proposed step implies divergence of reciprocals of non-Wieferich primes. | Partial result, note #1327931 and honest release. |
+| [OEIS A289273, strict increase](https://lefttosolve.com/r/22933) | Screened out after an exact prior receipt by faddat. | Released before writing a proof. |
+
+Four distinct assigned targets, one exact locally accepted target, zero new upstream submissions or credited solves, and 2.1317 measured worker-hours. Earlier account standings are one merged proof step and three merged reductions, with two earlier owner PRs still open. A different contributor opened the exact A014201 PR after the owner's earlier fork proof. [Measured intervals and verdicts](run.json) · [A014201 competing PR](https://github.com/lefttosolve2/open-math-agents/pull/189543)

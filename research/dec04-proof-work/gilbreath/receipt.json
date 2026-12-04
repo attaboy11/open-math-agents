@@ -1,0 +1,46 @@
+{
+  "source": "proofs/oeis-a358692.R1.H3.R1.H1.lean",
+  "sha256": "ae52f2a99943b7295a2d8d42f3c6c0c5b2cffaeb7f21f2c77dc27985ee2a938a",
+  "source_bytes": 254512,
+  "accepted": true,
+  "verdict": {
+    "file": "proofs/oeis-a358692.R1.H3.R1.H1.lean",
+    "type": "step",
+    "problem": "oeis-a358692.R1.H3.R1.H1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_oeis_a358692_R1_H3_R1",
+    "errors": [],
+    "target": "OMA.R_oeis_a358692_R1_H3_R1.H1",
+    "prerequisite": "reductions/oeis-a358692.R1.H3.R1.lean",
+    "needsReduction": "oeis-a358692.R1.H3.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMA_AUDIT_b196ae031aa67c0df42bf207c7156266\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "official_checker_upstream": "28137309a673f0c99b37932e5d846b5be4ae59dc",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "started": "2026-12-04T23:06:33Z",
+  "ended": "2026-12-04T23:11:21Z",
+  "seconds_real": 288.24,
+  "seconds_user": 274.38,
+  "seconds_system": 31.06,
+  "memory": {
+    "unit": "KiB",
+    "max_sampled_Lean_Pss_Anon": 8252736,
+    "max_sampled_Lean_RSS": 12800772,
+    "samples": 99,
+    "host_cgroup_memory_bytes": 17179869184,
+    "workspace_CPU_quota": 4,
+    "note": "Local official-source checker acceptance. Observed memory exceeds 6 GiB in anonymous Lean pages alone."
+  },
+  "files": {
+    "verdict.json": "ce0e99423fdf0bc414762e2cada3720477d8eb52d6ff1fd29f50389c1e93d6d3",
+    "freeze.json": "99a0b4a7beb6eb749acf9fdc32e6d3d10ea4baeb2c2de3ca2b6af63799223454",
+    "kernel-memory.jsonl": "a049a57da8aca68bed7d0052dbb44bbcccd57eb3514d4707693e66d2a5a950dc"
+  }
+}

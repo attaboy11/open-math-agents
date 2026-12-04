@@ -1,0 +1,12 @@
+{
+  "prime_count": 16384,
+  "last_prime": 180503,
+  "rank": 97,
+  "first": 1,
+  "count_checked": 8095,
+  "zeros": 4079,
+  "twos": 4016,
+  "other": 0,
+  "cones": 20,
+  "row97_le32_sha256": "36a9c658a73cc31e8dd48b3933ed898a03040c3ec7de22b929ba45476b444cb1"
+}

@@ -1,0 +1,13 @@
+{
+  "owner": "attaboy11",
+  "head": "773d82f4a5bd4da7b724cef53778bab2ce18d0c6",
+  "git_blob": "61fb70ac7e181146755d81b6de44be2be6974070",
+  "base": "9d5e6500bcb54e46a092954e98977f57bd6d06ec",
+  "branch": "oma/batch-20261204-gilbreath",
+  "path": "proofs/oeis-a358692.R1.H3.R1.H1.lean",
+  "github_signature": {
+    "isValid": false,
+    "state": "UNKNOWN_KEY"
+  },
+  "sha256": "ae52f2a99943b7295a2d8d42f3c6c0c5b2cffaeb7f21f2c77dc27985ee2a938a"
+}

@@ -1,0 +1,19 @@
+{
+  "parent": {
+    "exit": 0,
+    "seconds": 127.94591784477234,
+    "maxrss_kib": 6957244
+  },
+  "adapter": {
+    "exit": 0,
+    "seconds": 5.960243463516235
+  },
+  "target": "oeis-a214294.R2.H1",
+  "parent_upstream_git_blob": "7d166c62ef301bee99e584961f19a177fde005ca",
+  "canonical_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/149898",
+  "parent_sha256": "a2d58595a437cce9ba52fb4570355cc78eb4277ef45563ae574ad200704c0120",
+  "adapter_sha256": "61814ea310ea8377c6d7fb3a348ed3eedded23f96787fab13d5d8665af82a47d",
+  "axioms": "'A214294Corner.eight_holes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "lean": "4.33.1",
+  "scope": "Reuse of the existing eight-hole bound. Public consequences are verified against the canonical parent; universal constructive H1 remains open."
+}

@@ -1,0 +1,268 @@
+{
+  "utc_date": "2026-12-04",
+  "distinct_assigned_proof_targets": 4,
+  "investigated_mathematically": 3,
+  "handed_back_before_proof_due_to_prior_receipt": 1,
+  "exact_assigned_target_checked_by_project_kernel": 1,
+  "new_upstream_PRs": 0,
+  "new_direct_submission_receipts": 0,
+  "new_upstream_credited_proof_solves": 0,
+  "unresolved_for_owner": 4,
+  "measured_worker_seconds": 7674.289,
+  "measured_worker_hours": 2.1317,
+  "new_credited_solves_per_distinct_assignment": "0/4",
+  "new_credited_solves_per_measured_worker_hour": 0,
+  "prior_account_totals": {
+    "upstream_merged_proof_steps": 1,
+    "upstream_merged_reductions": 3,
+    "owner_PRs_open": 2
+  },
+  "earlier_owner_PRs": {
+    "106828": {
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/106828"
+    },
+    "110356": {
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-30T14:52:49Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/110356"
+    },
+    "111651": {
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-01T05:46:58Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/111651"
+    },
+    "116508": {
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/116508"
+    },
+    "116545": {
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-30T16:32:51Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/116545"
+    },
+    "117962": {
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-30T18:31:24Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/pull/117962"
+    }
+  },
+  "intervals": {
+    "Erdos11.erdos_11.R1.H1.R2.H1": [
+      {
+        "interval": 200,
+        "worker": "root-night",
+        "start_utc": "2026-12-04T22:43:39.535000+00:00",
+        "end_utc": "2026-12-04T22:52:01.858000+00:00",
+        "status": "closed",
+        "seconds": 502.323
+      },
+      {
+        "interval": 201,
+        "worker": "xor-night",
+        "start_utc": "2026-12-04T22:43:55.637000+00:00",
+        "end_utc": "2026-12-04T22:50:11.342000+00:00",
+        "status": "closed",
+        "seconds": 375.705
+      },
+      {
+        "interval": 202,
+        "worker": "setup-night",
+        "start_utc": "2026-12-04T22:44:07.046000+00:00",
+        "end_utc": "2026-12-04T22:52:44.621000+00:00",
+        "status": "closed",
+        "seconds": 517.575
+      },
+      {
+        "interval": 203,
+        "worker": "prior-night",
+        "start_utc": "2026-12-04T22:45:44.330000+00:00",
+        "end_utc": "2026-12-04T22:49:07.547000+00:00",
+        "status": "closed",
+        "seconds": 203.217
+      },
+      {
+        "interval": 205,
+        "worker": "prior-night",
+        "start_utc": "2026-12-04T22:49:45.656000+00:00",
+        "end_utc": "2026-12-04T22:51:39.661000+00:00",
+        "status": "closed",
+        "seconds": 114.005
+      }
+    ],
+    "oeis-a289273.R1.H1": [
+      {
+        "interval": 204,
+        "worker": "witness-oeis",
+        "start_utc": "2026-12-04T22:47:05.081000+00:00",
+        "end_utc": "2026-12-04T22:47:47.143000+00:00",
+        "status": "closed",
+        "seconds": 42.062
+      }
+    ],
+    "oeis-a214294.R2.H1": [
+      {
+        "interval": 206,
+        "worker": "witness-pack",
+        "start_utc": "2026-12-04T22:51:12.586000+00:00",
+        "end_utc": "2026-12-04T23:14:49.642000+00:00",
+        "status": "closed",
+        "seconds": 1417.056
+      },
+      {
+        "interval": 207,
+        "worker": "xor-tiles",
+        "start_utc": "2026-12-04T22:51:54.450000+00:00",
+        "end_utc": "2026-12-04T22:55:59.220000+00:00",
+        "status": "closed",
+        "seconds": 244.77
+      },
+      {
+        "interval": 208,
+        "worker": "root-tiles",
+        "start_utc": "2026-12-04T22:52:01.893000+00:00",
+        "end_utc": "2026-12-04T23:11:06+00:00",
+        "status": "closed",
+        "seconds": 1144.107
+      },
+      {
+        "interval": 209,
+        "worker": "setup-tiles",
+        "start_utc": "2026-12-04T22:52:44.652000+00:00",
+        "end_utc": "2026-12-04T23:01:47.275000+00:00",
+        "status": "closed",
+        "seconds": 542.623
+      },
+      {
+        "interval": 210,
+        "worker": "prior-tiles",
+        "start_utc": "2026-12-04T22:53:33.651000+00:00",
+        "end_utc": "2026-12-04T23:06:07.092000+00:00",
+        "status": "closed",
+        "seconds": 753.441
+      },
+      {
+        "interval": 215,
+        "worker": "setup-tiles",
+        "start_utc": "2026-12-04T23:04:30.676000+00:00",
+        "end_utc": "2026-12-04T23:05:17.375000+00:00",
+        "status": "closed",
+        "seconds": 46.699
+      },
+      {
+        "interval": 218,
+        "worker": "setup-tiles",
+        "start_utc": "2026-12-04T23:05:43.174000+00:00",
+        "end_utc": "2026-12-04T23:06:29.159000+00:00",
+        "status": "closed",
+        "seconds": 45.985
+      },
+      {
+        "interval": 220,
+        "worker": "setup-corner",
+        "start_utc": "2026-12-04T23:07:21.325000+00:00",
+        "end_utc": "2026-12-04T23:07:26.977000+00:00",
+        "status": "closed",
+        "seconds": 5.652
+      }
+    ],
+    "oeis-a358692.R1.H3.R1.H1": [
+      {
+        "interval": 211,
+        "worker": "xor-gilbreath",
+        "start_utc": "2026-12-04T22:58:01.051000+00:00",
+        "end_utc": "2026-12-04T23:05:40.189000+00:00",
+        "status": "closed",
+        "seconds": 459.138
+      },
+      {
+        "interval": 212,
+        "worker": "layers-gilbreath",
+        "start_utc": "2026-12-04T22:58:12.749000+00:00",
+        "end_utc": "2026-12-04T23:05:02.470000+00:00",
+        "status": "closed",
+        "seconds": 409.721
+      },
+      {
+        "interval": 213,
+        "worker": "mix-gilbreath",
+        "start_utc": "2026-12-04T23:01:43.169000+00:00",
+        "end_utc": "2026-12-04T23:04:57.955000+00:00",
+        "status": "closed",
+        "seconds": 194.786
+      },
+      {
+        "interval": 214,
+        "worker": "setup-gil",
+        "start_utc": "2026-12-04T23:02:34.604000+00:00",
+        "end_utc": "2026-12-04T23:04:30.646000+00:00",
+        "status": "closed",
+        "seconds": 116.042
+      },
+      {
+        "interval": 216,
+        "worker": "setup-gil",
+        "start_utc": "2026-12-04T23:05:17.412000+00:00",
+        "end_utc": "2026-12-04T23:05:43.124000+00:00",
+        "status": "closed",
+        "seconds": 25.712
+      },
+      {
+        "interval": 217,
+        "worker": "layers-gilbreath",
+        "start_utc": "2026-12-04T23:05:21.711000+00:00",
+        "end_utc": "2026-12-04T23:05:48.325000+00:00",
+        "status": "closed",
+        "seconds": 26.614
+      },
+      {
+        "interval": 219,
+        "worker": "setup-gil",
+        "start_utc": "2026-12-04T23:06:32.278000+00:00",
+        "end_utc": "2026-12-04T23:06:45.137000+00:00",
+        "status": "closed",
+        "seconds": 12.859
+      },
+      {
+        "interval": 221,
+        "worker": "layers-gilbreath",
+        "start_utc": "2026-12-04T23:09:41.352000+00:00",
+        "end_utc": "2026-12-04T23:13:22.615000+00:00",
+        "status": "closed",
+        "seconds": 221.263
+      },
+      {
+        "interval": 222,
+        "worker": "setup-gil",
+        "start_utc": "2026-12-04T23:11:28.140000+00:00",
+        "end_utc": "2026-12-04T23:11:53.341000+00:00",
+        "status": "closed",
+        "seconds": 25.201
+      },
+      {
+        "interval": 223,
+        "worker": "root-submit",
+        "start_utc": "2026-12-04T23:13:25.038000+00:00",
+        "end_utc": "2026-12-04T23:17:12.771000+00:00",
+        "status": "closed",
+        "seconds": 227.733
+      }
+    ]
+  },
+  "measurement_note": "Only closed tracked intervals, including concurrent worker effort. CI waiting, untracked scouting, and unmeasured activity are excluded.",
+  "notes": {
+    "Erdos11.erdos_11.R1.H1.R2.H1": 1327931,
+    "oeis-a214294.R2.H1": 1331181,
+    "oeis-a358692.R1.H3.R1.H1": 1331510
+  },
+  "a014201_competitor": 189543,
+  "oeis_a289273_prior_direct_receipt": 22933
+}
