@@ -1,0 +1,3 @@
+'Erdos11Euler.h1_exceptional_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos11Euler.h1_infinite_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos11Euler.h1_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]

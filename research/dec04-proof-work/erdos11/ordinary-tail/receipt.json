@@ -1,0 +1,31 @@
+{
+  "exclusive_prime_cutoff": 1048576,
+  "number_odd_primes": 82024,
+  "known_wieferich_and_orders": [
+    [
+      1093,
+      364
+    ],
+    [
+      3511,
+      1755
+    ]
+  ],
+  "ordinary_model_prefix_lower": "0.317336473094",
+  "ordinary_model_prefix_upper": "0.317336473095",
+  "ordinary_model_tail_upper_exact": "9/10240",
+  "ordinary_model_total_upper": "0.318215379345",
+  "known_wieferich_excess_exact": "12719/3837523",
+  "full_sum_except_unknown_excess_upper": "0.321529756875",
+  "sufficient_unknown_wieferich_excess_max_rounded_down": "0.078469766288",
+  "necessary_unknown_wieferich_excess_max_rounded_up": "0.079349149376",
+  "first_range_checked_inclusive": [
+    8,
+    63
+  ],
+  "max_ratio_first_range": "15/49",
+  "attained_first_range": [
+    49
+  ],
+  "unconditional_L_below_exclusive": 1099511627776
+}

@@ -1,0 +1,29 @@
+{
+  "prime_cutoff": 16777216,
+  "odd_prime_count": 1077870,
+  "wieferich_primes_and_square_orders": [
+    [
+      1093,
+      364
+    ],
+    [
+      3511,
+      1755
+    ]
+  ],
+  "order_table_sha256_ascii_decimal_p_space_r_lf": "97a0bf29dd20f580f24945d448fe803a0e214dcc10abf6f6b1daee37d90c0dc5",
+  "reciprocal_sum_upper_numerator": 320651532371215,
+  "reciprocal_sum_upper_denominator": 1000000000000000,
+  "small_L_verified_inclusive": [
+    8,
+    2249999
+  ],
+  "small_L_maximizing_first_L": 2247001,
+  "small_L_maximum_numerator": 718370,
+  "uniform_bound_numerator": 321,
+  "uniform_bound_denominator": 1000,
+  "untruncated_L_verified_inclusive": [
+    8,
+    281475010265088
+  ]
+}

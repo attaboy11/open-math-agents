@@ -1,0 +1,1 @@
+odd primes 1077870, upward-rounded sum 320651532371215 / 1000000000000000, checked intervals 8292

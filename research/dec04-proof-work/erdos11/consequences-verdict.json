@@ -1,0 +1,19 @@
+{
+  "checked_utc": "2026-12-04T22:48:59Z",
+  "source": "H1Consequences.lean",
+  "source_sha256": "6a6e7c7bbf71d8122aebb3c93416573ff07eddab157df7882cefa429f19bb2b5",
+  "lean": "4.33.1",
+  "parent_module": "OMAReductions.R_Erdos11_erdos_11_R1_H1_R2",
+  "parent_sha256": "d0f211d8e3dbb69671e895f11fe32ab186f64b31b5a05617010e4540b33bac91",
+  "command": "./replay.sh",
+  "exit_code": 0,
+  "wall_seconds": 15.508,
+  "audit": [
+    "'Erdos11Euler.h1_exceptional_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos11Euler.h1_infinite_nonWieferich' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Erdos11Euler.h1_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "interval": 203,
+  "directed_worker_seconds": 203.217,
+  "scope": "Consequences of registered H1, using Euler\u2019s divergence of prime reciprocals."
+}
