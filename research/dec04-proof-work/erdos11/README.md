@@ -4,7 +4,7 @@ Alewawa’s first hypothesis in reduction `Erdos11.erdos_11.R1.H1.R2` asks wheth
 
 $$B(L)=\sum_{p\le\sqrt L,\ p\text{ odd prime}}\lceil L/r_p\rceil.$$
 
-The two independent integer computations in this directory establish $B(L)\le321L/1000$ for every integer $8\le L\le281475010265088$. Combined with a published search for Wieferich primes and the tail estimate below, the same bound holds throughout $8\le L<(6.7\times10^{15})^2$. The unrestricted bound remains open. [Registered step](https://lefttosolve.com/p/Erdos11.erdos_11.R1.H1.R2.H1) · [Parent reduction](https://lefttosolve.com/r/12478)
+The two independent integer computations in this directory establish $B(L)\le321L/1000$ for every integer $8\le L\le281475010265088$. Combined with a published search for Wieferich primes and the tail estimate below, the same bound holds throughout $8\le L<(6.7\times10^{15})^2$. For every integer $L\ge8$, with no upper cutoff on $L$, the same 0.321 bound holds for the contributions of ordinary primes together with 1093 and 3511. The contribution from any further Wieferich primes remains open. [Registered step](https://lefttosolve.com/p/Erdos11.erdos_11.R1.H1.R2.H1) · [Parent reduction](https://lefttosolve.com/r/12478)
 
 ## Finite computation
 
@@ -22,9 +22,11 @@ In $[4^j,4^{j+1})$ put $X=4^j$. For any fixed $d$, each prime of order $d$ divid
 
 $$\sum_{p>P}\frac1{p d_p}\le\sum_{j\ge12}(2/j+1/4)2^{-j}\le 5/24576.$$
 
-For $(P+1)^2\le L<K^2$, all primes in the remaining range are ordinary by the published search. The complete normalized budget is consequently at most
+The verified small-prime sum accounts for both known Wieferich primes. For every $L\ge(P+1)^2$, the ordinary-prime tail contributes at most the reciprocal-order estimate, plus rounding already accounted for once across all included primes. The resulting normalized budget, counting the known small primes and every ordinary prime, is at most
 
 $$0.320651532371215+5/24576+1/(2(P+1))<0.321.$$
+
+For $L<K^2$, the published search establishes that this accounts for every prime in the target.
 
 ## An implication for infinitely many primes
 

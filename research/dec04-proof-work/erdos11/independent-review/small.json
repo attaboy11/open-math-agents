@@ -1,0 +1,14 @@
+{
+  "cutoff": 16777216,
+  "published_prime_bound_strict": 6700000000000000,
+  "small_L_maximum": [
+    718370,
+    2247001
+  ],
+  "raw_small_contributions_at_maximum": 718370,
+  "moderate_bound": "192590919422729/600000000000000",
+  "large_bound": "3229832504106709477693/10066330200000000000000",
+  "dyadic_tail": "5/24576",
+  "prefix_end_inclusive": 281475010265088,
+  "published_end_exclusive": 44890000000000000000000000000000
+}

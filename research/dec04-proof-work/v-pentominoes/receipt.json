@@ -1,0 +1,92 @@
+{
+  "accepted": true,
+  "scope": "exact finite canonical IsPacking and uncovered-card results, with a(34) and a(36) lower bounds",
+  "boards": [
+    {
+      "n": 27,
+      "tiles": 143,
+      "holes": 14,
+      "fourfold": false,
+      "witness": "zaman-27.json",
+      "witness_sha256": "f3813b29952be56fe7e9ddb73d779433e9d7b685c6a840fcf50008a80c73edbc"
+    },
+    {
+      "n": 31,
+      "tiles": 189,
+      "holes": 16,
+      "fourfold": false,
+      "witness": "zaman-31.json",
+      "witness_sha256": "011b573321cc769d4336b0a23f3b98dc951abaf541884f37775948465cd64670"
+    },
+    {
+      "n": 34,
+      "tiles": 228,
+      "holes": 16,
+      "fourfold": true,
+      "witness": "found-34.json",
+      "witness_sha256": "8dce4edda0555bda77f3657558840249a71f47e20109cc6bff4ccea3ce318d16"
+    },
+    {
+      "n": 36,
+      "tiles": 256,
+      "holes": 16,
+      "fourfold": true,
+      "witness": "found-36.json",
+      "witness_sha256": "da81669edd6be5a94a75a1474a089d5e4726298384c5f0f2861a7fbcd7020664"
+    }
+  ],
+  "standalone": "Packings.lean",
+  "standalone_sha256": "67dbde6f61030c7770c71af6a90c044edb369a73a134510e49b314fa0f13215f",
+  "statement_sha256": "25bfbaabd622fca54b35b71a17311b81a8c59ce21db9e8dc1223b03ecd8c99f5",
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": {
+    "A214294Finite.cert_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.count_of_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.accepted_length_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.packing27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.packing31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.packing34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.packing36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.sequence34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A214294Finite.sequence36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_log_sha256": "fa23249128ac4a00117eefe0e4324c8ac3f25cb8b2561b7d46afa01d23ddfb89",
+  "coordinate_audit_sha256": "99e1459fd5845e6999dbf59e82034e34de70f0219373ef9f61f39f6344a3d351"
+}

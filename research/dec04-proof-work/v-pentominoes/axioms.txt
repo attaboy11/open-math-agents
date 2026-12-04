@@ -1,0 +1,5 @@
+'A214294Glue.translate_isPacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A214294Glue.glue_isPacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A214294Glue.frame_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A214294Glue.fill_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A214294Glue.all_sizes_from_frames' depends on axioms: [propext, Classical.choice, Quot.sound]

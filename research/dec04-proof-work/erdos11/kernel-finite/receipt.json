@@ -1,0 +1,26 @@
+{
+  "prime_cutoff": 100,
+  "odd_primes": 24,
+  "first_L": 8,
+  "exclusive_upper_L": 10201,
+  "universal_truncated_support": true,
+  "accepted": true,
+  "sources": {
+    "OrderCore.lean": "d015c98633a7d6580e070667e5c9a16a477303f37e8f833465b7e41a0f265aa6",
+    "Orders.lean": "de27c09c8f4e382ee6660b36f96c9777ce214fcff4d2a2351b1e049f34b97c60",
+    "Budget.lean": "b2b14ec8fc10960c2a8cbd47cfe1361800d437286e661249172079c1d13e4afe",
+    "OMAReductions/R_Erdos11_erdos_11_R1.lean": "bf4e1f44b234526ce8e6c3e57c3068dc0d279574d9db5495c1b714015f08cfb6",
+    "OMAReductions/R_Erdos11_erdos_11_R1_H1_R2.lean": "d0f211d8e3dbb69671e895f11fe32ab186f64b31b5a05617010e4540b33bac91"
+  },
+  "axioms": [
+    "'SmallSieve.order_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Audit.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.",
+    "",
+    "Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`",
+    "'SmallSieve.capped_budget' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SmallSieve.initial_range' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SmallSieve.parent_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "standalone_sha256": "c2f41e8137e200265f73a1d4943d37c69aa57713603b83a301902e0d5d494319",
+  "standalone_compiled": true
+}
