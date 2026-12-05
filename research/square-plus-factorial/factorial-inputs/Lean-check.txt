@@ -1,0 +1,22 @@
+Lean verification for PrimeObstruction.lean
+
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Pinned Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+Source SHA-256 a080e88edbb98f3954f48cc6f7f98facd9e7a9ccbd7753ac5d8ee661a2314b94
+
+The source compiled with exit status 0. Appending the following commands and
+checking the combined input in the identical environment also returned 0.
+
+#print axioms SquarePlusFactorial.prime_dvd_other_of_square
+#print axioms SquarePlusFactorial.prime_dvd_quotient_sub_one
+
+'SquarePlusFactorial.prime_dvd_other_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarePlusFactorial.prime_dvd_quotient_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mathematical source
+P. Erdős and R. Obláth (1937), §6, pp. 254–255.
+https://www.renyi.hu/~p_erdos/1937-09.pdf#page=14
+
+Scope
+The first theorem treats arbitrary natural-number factors and a prime dividing
+the first factor exactly once. The second applies it to i! times (Q − 1).
