@@ -1,0 +1,34 @@
+{
+  "34": {
+    "wzwzwz9394": {
+      "tiles": 228,
+      "holes": 16,
+      "vacant_board_corners": 0,
+      "orbit_size": 2
+    },
+    "attaboy11": {
+      "tiles": 228,
+      "holes": 16,
+      "vacant_board_corners": 4,
+      "orbit_size": 2
+    },
+    "inequivalent": true,
+    "distinct_labelled_arrangements_exhibited": 4
+  },
+  "36": {
+    "wzwzwz9394": {
+      "tiles": 256,
+      "holes": 16,
+      "vacant_board_corners": 4,
+      "orbit_size": 2
+    },
+    "attaboy11": {
+      "tiles": 256,
+      "holes": 16,
+      "vacant_board_corners": 0,
+      "orbit_size": 2
+    },
+    "inequivalent": true,
+    "distinct_labelled_arrangements_exhibited": 4
+  }
+}

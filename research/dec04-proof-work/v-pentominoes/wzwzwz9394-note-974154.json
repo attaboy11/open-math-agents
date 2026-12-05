@@ -1,0 +1,17 @@
+{
+  "author": "wzwzwz9394",
+  "posted_utc": "2026-12-02T13:11:49.495351+00:00",
+  "note": 974154,
+  "source": "https://lefttosolve.com/api/desk/board?problem=oeis-a214294",
+  "encoding": "Each lower 12-bit record represents one tile before the four quarter-turns, as specified in the source note.",
+  "boards": {
+    "34": {
+      "records": 57,
+      "hex": "110cb0a0f16f0cf86f42f5eed8e44e14d8ede0cd6c4ccc6c02cdeb98bc4b20a9aa54acea929cc98694299480e8888448607da71c69660265458e54a5c454c45c3d634236029a2542ce20a24429e1181921cc1081821"
+    },
+    "36": {
+      "records": 64,
+      "hex": "571911431e101b09504d087022fdcf8af44f12e8ce02e5add4d84d62cdcc0ac1eb98b52bccb02b56a90ac4aca95e8d880c88684286279c7567d07447a061a69468e64c5c65025c44603da3543ce3e221c2d62102ca24229e11819210c1861441"
+    }
+  }
+}
