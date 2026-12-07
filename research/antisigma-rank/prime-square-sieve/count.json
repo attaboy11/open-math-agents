@@ -1,0 +1,13 @@
+{
+  "N": 29886160,
+  "comparisons_unfiltered": 119544640,
+  "comparisons_by_gap": [
+    14952405,
+    13185,
+    3110,
+    996205
+  ],
+  "comparisons_retained": 15964905,
+  "eliminated": 103579735,
+  "removed_percent": 86.645236
+}

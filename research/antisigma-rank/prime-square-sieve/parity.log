@@ -1,0 +1,3 @@
+'AntisigmaSearch.Pruning.gap_two_square_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaSearch.Pruning.gap_one_square_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaSearch.Pruning.gap_three_square_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
