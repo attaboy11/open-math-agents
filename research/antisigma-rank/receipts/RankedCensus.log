@@ -1,0 +1,2 @@
+'AntisigmaCensus.both_upper_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaCensus.both_from_census' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+{
+  "checkpoint_utc": "2026-12-07T11:47:35+00:00",
+  "assigned_target": "oeis-a231364.R1.H1",
+  "computed_claim": "Nat.nth P 8 = 29886159 and Nat.nth P 9 = 29886160",
+  "counted_domain": "1 <= n <= 29886160; all possible mates bounded by 59772320",
+  "computational_proof": "Two independent exhaustive finite C++ methods agree. The multiplicative implementation was also rerun independently from the source.",
+  "exact_finite_hit_indices": [
+    1,
+    2,
+    5,
+    6,
+    8585,
+    8586,
+    16119,
+    16120,
+    29886159,
+    29886160
+  ],
+  "lean_rank_evidence": "Upper bounds are unconditional. Exact rank identities follow in Lean from the finite census completeness proposition.",
+  "lean_bound_evidence": "Universal double-index cutoff and four-neighbor cutoff on the target range verified by pinned Lean.",
+  "exact_external_solve": true,
+  "full_target_upstream_proof_submissions": 0,
+  "full_target_upstream_credited_solves": 0,
+  "closed_review_worker_interval": 255,
+  "review_worker_seconds": 339.507
+}

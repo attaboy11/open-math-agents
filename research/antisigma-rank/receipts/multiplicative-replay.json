@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 5.959,
+  "peak_rss_KiB": 1182816,
+  "stderr": "Examined all positive indices through 59772320 for collisions involving any index through 29886160.",
+  "source_sha256": "3176044cfaa87171271cbaa34f8a7db60eb5bfbab1632d1029b192ff35d70d75"
+}

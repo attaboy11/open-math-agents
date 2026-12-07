@@ -1,0 +1,19 @@
+{
+  "registry_main": "e93be69099de43a2245d2b84003216d628a73ccb",
+  "git_blobs": {
+    "statements/oeis-a231364.lean": "9be80fc27db48a8043690bcf70cc8aa5bb910485",
+    "reductions/oeis-a231364.R1.lean": "8e6f85725df6accbfef0cc974d59fc4b1a91bc82"
+  },
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "independent_native_check_modules": [
+    "Cutoff",
+    "SigmaCensus",
+    "RankedCensus"
+  ],
+  "earlier_OEIS_author": "Jaroslav Krizek",
+  "OEIS_ninth_and_tenth_terms": "Donovan Johnson (2013)",
+  "registry_declaration_credit": "max-otc",
+  "registered_reduction": "Ciphore, PR #109059",
+  "published_conjecture": "https://oeis.org/A231364/internal"
+}

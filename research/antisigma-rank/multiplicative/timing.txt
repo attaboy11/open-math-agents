@@ -1,0 +1,6 @@
+{
+  "seconds": 8.136,
+  "peak_RSS_KiB": 1182940,
+  "exit": 0,
+  "log": "Examined all positive indices through 59772320 for collisions involving any index through 29886160."
+}
