@@ -1,0 +1,3 @@
+'PackedAntisigma.matchMask_eq_bandMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedAntisigma.expected1_full' depends on axioms: [propext, Quot.sound]
+'PackedAntisigma.expected1_eq_legacy' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,2 @@
+'AntisigmaPacked.sigma_pack_nat_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaPacked.sigma_offset_lane' depends on axioms: [propext, Classical.choice, Quot.sound]

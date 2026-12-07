@@ -1,0 +1,2 @@
+'AntisigmaEuler.sigma_sum_eq_lambert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaEuler.product_mul_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
