@@ -1,0 +1,21 @@
+{
+  "status": "accepted",
+  "verdict": "accepted",
+  "ok": true,
+  "scope": "local pinned checker",
+  "submission_path": "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4.lean",
+  "method": "Pinned Lean 4.33.1 -j1 full-source elaboration to .olean against the canonical registered reduction, followed by a separate import of that olean, a fully explicit target type-check and #print axioms OMA.solution.",
+  "sha256": "0e5fb542539676e2275abf7b98da324bf7d71fd5dbcdc82f9b8bcbb40507c0c7",
+  "theorem": "OMA.solution",
+  "target": "OMA.R_Erdos107_erdos_107_R1_H1_R1_H2_R1_H2_R1_H2_R1_H2_R1_H2_R1.H4",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "seconds": 493.7424041539998,
+  "peak_rss_kib": 8092920,
+  "parent_blob": "a6890b804d5ef8a946de184e865a55187843e88d",
+  "utc": "2026-12-07T11:30:14.927862+00:00",
+  "linter": true
+}

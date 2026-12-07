@@ -1,0 +1,20 @@
+{
+  "step": "H4",
+  "source_sha256": "0e5fb542539676e2275abf7b98da324bf7d71fd5dbcdc82f9b8bcbb40507c0c7",
+  "parent_blob": "a6890b804d5ef8a946de184e865a55187843e88d",
+  "original_anchors_truth_assignments": 2048,
+  "matching_anchor_models": 21,
+  "clauses_verified_semantically": {
+    "cap6": 1224,
+    "mixed35": 1599,
+    "cup5": 911,
+    "mixed44": 1367,
+    "packet": 1412,
+    "unit": 6,
+    "assumption": 2
+  },
+  "retained_premises": 6521,
+  "retained_learned_rows": 4605,
+  "single_pivot_resolutions": 67477,
+  "final_clause": []
+}

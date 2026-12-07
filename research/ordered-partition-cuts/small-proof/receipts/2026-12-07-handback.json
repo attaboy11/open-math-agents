@@ -1,0 +1,35 @@
+{
+  "target": "mo-515645.R1.H2.R1.H1",
+  "recorded_utc": "2026-12-07T11:34:13+00:00",
+  "board_note": 1726529,
+  "release": "missing_lemma",
+  "closed_worker_intervals": [
+    {
+      "id": 234,
+      "worker": "ordered-recover-7",
+      "seconds": 1779.376
+    },
+    {
+      "id": 235,
+      "worker": "finite7",
+      "seconds": 1237.388
+    },
+    {
+      "id": 243,
+      "worker": "finite7",
+      "seconds": 302.101
+    },
+    {
+      "id": 247,
+      "worker": "ordered-recover-7",
+      "seconds": 12.576
+    }
+  ],
+  "measured_total_worker_seconds_in_listed_intervals": 3331.441,
+  "ordered_recovery_worker_seconds": 1791.952,
+  "new_assignments": 0,
+  "resumed_target_count": 1,
+  "accepted_upstream_solves": 0,
+  "upstream_proof_submissions": 0,
+  "scope": "December 7 resumed assignment. The registered global target still needs the 32-element case."
+}

@@ -1,0 +1,97 @@
+{
+  "as_of_utc": "2026-12-07T11:34:13+00:00",
+  "upstream_pr": {},
+  "fork_head": "68868f97dfc64139f05060095d0474f718a9aaa4",
+  "fork_branch": "oma/dec7-cups-caps",
+  "fork_signature_verified": true,
+  "intake_status": "permission-denied",
+  "proofs": {
+    "H1": {
+      "target": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+      "source_sha256": "fa5869ce08c073d85dc84f503b9bc0abbb76e0e1d51552d84dd20c7a2995ef16",
+      "git_blob": "3e2d86c0f3477de340a8b9426349ba910ae1dc7a",
+      "local_verdict": "accepted",
+      "kernel_method": "Pinned Lean 4.33.1 -j1 full-source elaboration to .olean against the canonical registered reduction, followed by a separate import of that olean, a fully explicit target type-check and #print axioms OMA.solution.",
+      "recorded_board_note": 1725097,
+      "closed_worker_intervals": [
+        {
+          "id": 238,
+          "worker": "opp7",
+          "seconds": 1201.409
+        },
+        {
+          "id": 240,
+          "worker": "qreview-dec7",
+          "seconds": 53.007
+        }
+      ],
+      "directed_worker_seconds": 1254.416,
+      "unclosed_intervals_excluded": []
+    },
+    "H2": {
+      "target": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2",
+      "source_sha256": "6d5e27d1859e974ba00e6df26725a9c5e7afc878f982fd2dbc31eb5c22a23f97",
+      "git_blob": "e5ce9c08b0f2a19b8e384e7c7316c9f6a2b42a9e",
+      "local_verdict": "accepted",
+      "kernel_method": "Project tools/check.sh with the complete canonical parents, exact target guard and axiom audit.",
+      "recorded_board_note": 1726376,
+      "closed_worker_intervals": [
+        {
+          "id": 241,
+          "worker": "dec7-signcase",
+          "seconds": 694.163
+        },
+        {
+          "id": 246,
+          "worker": "dec7-signcase",
+          "seconds": 7.305
+        }
+      ],
+      "directed_worker_seconds": 701.468,
+      "unclosed_intervals_excluded": []
+    },
+    "H3": {
+      "target": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H3",
+      "source_sha256": "d0edab75cb076edf9345f9bfba6ff61746737704d4984d0828112ca00f713e84",
+      "git_blob": "506a194a8c32e091f5e4abf6e50fec88c34ea46d",
+      "local_verdict": "accepted",
+      "kernel_method": "Project tools/check.sh with the complete canonical parents, exact target guard and axiom audit.",
+      "recorded_board_note": 1726630,
+      "closed_worker_intervals": [
+        {
+          "id": 242,
+          "worker": "qreview-dec7",
+          "seconds": 159.294
+        },
+        {
+          "id": 245,
+          "worker": "qreview-dec7",
+          "seconds": 266.176
+        }
+      ],
+      "directed_worker_seconds": 425.47,
+      "unclosed_intervals_excluded": []
+    },
+    "H4": {
+      "target": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H4",
+      "source_sha256": "0e5fb542539676e2275abf7b98da324bf7d71fd5dbcdc82f9b8bcbb40507c0c7",
+      "git_blob": "df82bd0858c3e9f1f850fb84508d5f2ef159c922",
+      "local_verdict": "accepted",
+      "kernel_method": "Pinned Lean 4.33.1 -j1 full-source elaboration to .olean against the canonical registered reduction, followed by a separate import of that olean, a fully explicit target type-check and #print axioms OMA.solution.",
+      "recorded_board_note": 1726817,
+      "closed_worker_intervals": [
+        {
+          "id": 244,
+          "worker": "opp7",
+          "seconds": 551.5
+        }
+      ],
+      "directed_worker_seconds": 551.5,
+      "unclosed_intervals_excluded": []
+    }
+  },
+  "distinct_assigned_targets": 4,
+  "credited_solves": 0,
+  "measured_directed_seconds": 2932.854,
+  "submission_count": 0
+}

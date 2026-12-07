@@ -1,0 +1,32 @@
+{
+  "upstream_revision_for_parent_files": "0809da9b0acc43ef978f52499f06d33cb5bbf0c7",
+  "parent_blobs": {
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean": "4c9b806d754e6fa0c428144fd5393c5ecf1da8a0",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean": "f415b3f64ff6f88f3c05b0e3c189ffac98b985a3",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.lean": "4aa9ea5ac3a1d47b12cfa777b1766ebb03b7bda7",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.lean": "16c2bcc3ecd538d426874ee92389e00bd2869336",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.lean": "b629ceeeb32fd83794cc09c9fc7c662c962f6c58",
+    "reductions/Erdos107.erdos_107.R1.lean": "450ebf77119b3a46635cdb3ba0c66bdd64a19157",
+    "reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean": "a6890b804d5ef8a946de184e865a55187843e88d"
+  },
+  "upstream_revision_for_standard_checker": "bc4fd93d5990844cbe7197add03d7a847a832db8",
+  "checker_and_catalog_blobs": {
+    "data/placeholders.json": "c7e3a90b0b2fa2534c58799709dbd2416c98ab3a",
+    "data/extra2.json": "f1023327246b38c6ee483d1b18d4270071dc0b2d",
+    "data/extra.json": "59b2553869490d189666e27e2829ef474745ade8",
+    "data/statements.json": "ffda2d2d071e76c82c0c0eca8dfd2f56be7fc277",
+    "data/catalog.json": "9c9b1d20803851094031450fef9edfa7c1ff393a",
+    "data/extra3.json.gz": "7668ef6da2e272c866a4a99fba4a81da7de9c635",
+    "data/status_overrides.json": "41be8c8dbcb8954f83ae1a36462ad249d0b4c0af",
+    "data/fc_files.json.gz": "9fbb2bc2cd03a5e6156aafd1ab9f9d79c1994adf",
+    "tools/check.sh": "e3cc4141ebb9e7fa868aff1ba8fd2e33f6c2a26e",
+    "tools/lint.py": "1de1860775096b64aa201a05483e73a5b8309d61",
+    "tools/oma_stage.lean": "e0e6064c6c70e6e184a9186571a4a4131bfc128b",
+    "tools/oma_audit.lean": "9015b86e89b0de2725b18088f46a3bdc330b3a7b",
+    "tools/proof_checkout.py": "a76434322d636a059bee6892d474ebcd23d03242",
+    "tools/large_proofs.txt": "6b81caa744f8df65222a8262aace22bb90e7dd09"
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "4.33.1"
+}

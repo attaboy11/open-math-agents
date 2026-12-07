@@ -1,0 +1,23 @@
+{
+  "step": "H2",
+  "source_sha256": "6d5e27d1859e974ba00e6df26725a9c5e7afc878f982fd2dbc31eb5c22a23f97",
+  "parent_blob": "a6890b804d5ef8a946de184e865a55187843e88d",
+  "dag_sha256": "977df4ed8737c30c7b0d0208427c62702fc6df186586db3bd006c4b920491d2c",
+  "embedded_fragment_sha256": "59e4d3cc1374fa115eaa4624ea90224364c997571aaf49fd11aa0df1f41e6e0e",
+  "original_anchors_truth_assignments": 2048,
+  "matching_anchor_models": 24,
+  "clauses_verified_semantically": {
+    "assumption": 1,
+    "packet": 1538,
+    "cup5": 937,
+    "cap6": 1163,
+    "mixed44": 1418,
+    "mixed35": 1654,
+    "unit": 6
+  },
+  "retained_premises": 6717,
+  "retained_learned_rows": 4410,
+  "single_pivot_resolutions": 73638,
+  "final_clause": [],
+  "review": "Independent Python set-based replay. All initial clauses follow from the exact branch hypotheses, packet property or exclusion of one of the four cup-cap witnesses."
+}
