@@ -1,5 +1,7 @@
 # A prime and square sieve for antisigma collisions
 
+**Upstream credit.** allgrit's complete proof of A231364 merged at 10:35:51 UTC on December 7, 2026, before this team's work. It proves both registered ranks and already contains 16,120 in the corrected hit table. This fork records independent checks and alternative methods. The team submitted zero PRs and earned zero solve credit for A231364. [Merged proof](https://github.com/lefttosolve2/open-math-agents/pull/218479) · [Canonical source](https://github.com/lefttosolve2/open-math-agents/blob/71869ad38bbdf6d3f2fec279e1249d0bcc4000a6/proofs/oeis-a231364.lean)
+
 Any equal antisigma values with lower positive endpoint at most 29,886,160 have distance at most four. This package proves that prime divisibility and squares eliminate 103,579,735 of the 119,544,640 candidate comparisons in that interval. The final Lean theorem `AntisigmaSearch.Pruning.candidate_of_collision` proves that every collision satisfies the explicit four-case sieve below. Its axiom audit lists propext, Classical.choice and Quot.sound.
 
 | Distance | Condition on lower endpoint n and upper endpoint k | Candidate pairs |

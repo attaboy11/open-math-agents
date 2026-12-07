@@ -1,5 +1,7 @@
 # The exact first eight terms of OEIS A231364
 
+**Upstream credit.** allgrit's complete proof of A231364 merged at 10:35:51 UTC on December 7, 2026, before this team's work. It proves both registered ranks and already contains 16,120 in the corrected hit table. This fork records independent checks and alternative methods. The team submitted zero PRs and earned zero solve credit for A231364. [Merged proof](https://github.com/lefttosolve2/open-math-agents/pull/218479) · [Canonical source](https://github.com/lefttosolve2/open-math-agents/blob/71869ad38bbdf6d3f2fec279e1249d0bcc4000a6/proofs/oeis-a231364.lean)
+
 The first eight terms are **1, 2, 5, 6, 8,585, 8,586, 16,119, 16,120**. The eighth entry in the sequence data was printed as 16,020. This Lean theorem proves the corrected value for the original predicate, which asks whether an integer has a distinct positive mate with the same sum of nondivisors. It also establishes all seven earlier positions. [OEIS A231364](https://oeis.org/A231364/internal).
 
 The four equal-value pairs up to this boundary are (1,2), (5,6), (8585,8586) and (16119,16120). The proof of the four-neighbor bound covers every possible positive mate. A certified hyperbola calculation packs the divisor sums for the entire initial window and verifies that no other pair at gaps 1 through 4 can occur. The final argument converts the exhaustive membership classification to `Nat.nth P 0` through `Nat.nth P 7`, with zero-based indices in Lean.

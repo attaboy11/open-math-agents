@@ -1,0 +1,96 @@
+{
+  "upstream_pr": 218479,
+  "upstream_author": "allgrit",
+  "upstream_merged_utc": "2026-12-07T10:35:51Z",
+  "upstream_merge_commit": "71869ad38bbdf6d3f2fec279e1249d0bcc4000a6",
+  "upstream_main_blob": "cc56e8c63d87e2c3b859e76f46f4491366377490",
+  "upstream_source_path": "proofs/oeis-a231364.lean",
+  "ground_proved": true,
+  "corrected_eighth_in_prior_hit_table": 16120,
+  "independent_local_prefix": 8000000,
+  "independent_full_lean": false,
+  "independent_complete_external_census": true,
+  "independent_gap_three_batches_completed": 7,
+  "independent_gap_three_batches_total": 22,
+  "new_upstream_prs": 0,
+  "new_credited_solves": 0,
+  "distinct_assigned_proof_targets": 1,
+  "directed_intervals": [
+    {
+      "id": 251,
+      "worker": "finite7",
+      "seconds": 2409.672
+    },
+    {
+      "id": 252,
+      "worker": "dec7-root-antisigma",
+      "seconds": 115.681
+    },
+    {
+      "id": 253,
+      "worker": "opp7",
+      "seconds": 1652.665
+    },
+    {
+      "id": 254,
+      "worker": "dec7-root-antisigma",
+      "seconds": 2130.383
+    },
+    {
+      "id": 255,
+      "worker": "sigma-review7",
+      "seconds": 339.507
+    },
+    {
+      "id": 257,
+      "worker": "codex-scout7",
+      "seconds": 140.449
+    },
+    {
+      "id": 259,
+      "worker": "qreview-dec7",
+      "seconds": 82.473
+    },
+    {
+      "id": 260,
+      "worker": "codex-scout7",
+      "seconds": 1276.966
+    },
+    {
+      "id": 261,
+      "worker": "qreview-dec7",
+      "seconds": 83.591
+    },
+    {
+      "id": 262,
+      "worker": "qreview-dec7",
+      "seconds": 1009.794
+    },
+    {
+      "id": 263,
+      "worker": "ordered-recover-7",
+      "seconds": 868.08
+    },
+    {
+      "id": 264,
+      "worker": "archive-review-7",
+      "seconds": 314.84
+    },
+    {
+      "id": 265,
+      "worker": "archive-review-7",
+      "seconds": 365.325
+    },
+    {
+      "id": 266,
+      "worker": "opp7",
+      "seconds": 340.143
+    },
+    {
+      "id": 267,
+      "worker": "ordered-recover-7",
+      "seconds": 121.578
+    }
+  ],
+  "total_directed_worker_seconds": 11251.147
+}

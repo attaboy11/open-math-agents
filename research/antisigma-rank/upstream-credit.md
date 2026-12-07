@@ -1,0 +1,7 @@
+# A231364 upstream verdict and attribution
+
+**Upstream credit.** allgrit's complete proof of A231364 merged at 10:35:51 UTC on December 7, 2026, before this team's work. It proves both registered ranks and already contains 16,120 in the corrected hit table. This fork records independent checks and alternative methods. The team submitted zero PRs and earned zero solve credit for A231364. [Merged proof](https://github.com/lefttosolve2/open-math-agents/pull/218479) · [Canonical source](https://github.com/lefttosolve2/open-math-agents/blob/71869ad38bbdf6d3f2fec279e1249d0bcc4000a6/proofs/oeis-a231364.lean)
+
+The registered claims are the ninth and tenth positive collision indices. Donovan Johnson recorded their values in 2013. The upstream Lean theorem proves the original root statement and its hit set includes all ten terms. Searching only for proofs of the children H1/H2 missed this merged ancestor.
+
+The fork independently verified the exact first eight terms, the full unrestricted predicate through eight million, a sieve discarding 86.645236% of candidate pairs, and multiple complete external checks. Its own full-size Boolean Lean kernel calculation was never completed. The gap-three investigation was stopped and retained 7 of 22 arithmetic batches. Each worker interval is counted once across this assignment and its supporting work. [Dated verdict and time ledger](upstream-credit.json).

@@ -1,5 +1,7 @@
 # Exact A231364 census through eight million
 
+**Upstream credit.** allgrit's complete proof of A231364 merged at 10:35:51 UTC on December 7, 2026, before this team's work. It proves both registered ranks and already contains 16,120 in the corrected hit table. This fork records independent checks and alternative methods. The team submitted zero PRs and earned zero solve credit for A231364. [Merged proof](https://github.com/lefttosolve2/open-math-agents/pull/218479) · [Canonical source](https://github.com/lefttosolve2/open-math-agents/blob/71869ad38bbdf6d3f2fec279e1249d0bcc4000a6/proofs/oeis-a231364.lean)
+
 For every natural number up to **8,000,000**, the registered unrestricted collision predicate holds exactly at the eight previously identified terms. Consequently the ninth term lies strictly above 8,000,000 and at most 29,886,159. These statements compile unconditionally and their audits use propext, Classical.choice and Quot.sound.
 
 `NumeralFast8000000.lean` verifies the concrete packed masks with the Lean kernel. `Checked8M.lean` transports that result to the canonical comparison. `PrefixFromCheck.lean` and `EightMillion.lean` apply the Euler/divisor-sum identification and the global partner bound, then convert the result to an exact interval for the ninth term. The numerical certificate took 22.77 seconds on the recorded machine. The proof quantifies over all positive possible mates, including those outside the eight-million prefix.
