@@ -1,0 +1,8 @@
+{
+  "vertices": 9,
+  "variables": 210,
+  "clauses": 2142,
+  "elapsed_seconds": 0.037,
+  "cnf_sha256": "252ae65e26b1f5cf1e05f555eba3858b7572269f5c0227f4ad8c8dece9b911c0",
+  "solver_status": 20
+}

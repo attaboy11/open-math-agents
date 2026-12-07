@@ -1,0 +1,10 @@
+RowWitness.lean:80:20: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [marked]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ToeplitzRows.exact_cofactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToeplitzRows.permutation_conditions' depends on axioms: [propext, Quot.sound]
+'ToeplitzRows.no_pointwise_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

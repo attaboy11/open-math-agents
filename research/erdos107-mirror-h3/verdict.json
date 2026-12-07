@@ -1,0 +1,21 @@
+{
+  "status": "accepted",
+  "verdict": "accepted",
+  "ok": true,
+  "scope": "Pinned native Lean 4.33.1, byte-identical canonical parent chain, explicit import audit",
+  "submission_path": "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3.lean",
+  "method": "Serialized lean -j1 elaboration to .olean then importing exact compiled file for declaration check and axiom audit",
+  "sha256": "e1d4a13686f7e0fde44957b9408d517f30cb91c2dd51367b9c5b4441afda48c4",
+  "theorem": "OMA.solution",
+  "target": "OMA.R_Erdos107_erdos_107_R1_H1_R1_H2_R1_H2_R1_H1_R1.H3",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "seconds": 639.8628576970004,
+  "peak_rss_kib": 8423480,
+  "utc": "2026-12-07T12:36:27.537644+00:00",
+  "parent_blob": "bbf68921225f11cb14b6ef57171b2ef4841fdd2f",
+  "linter": true
+}

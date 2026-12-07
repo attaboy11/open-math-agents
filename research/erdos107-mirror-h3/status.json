@@ -1,0 +1,26 @@
+{
+  "id": "Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3",
+  "utc": "2026-12-07T12:43:05+00:00",
+  "upstream_merged_credit": 0,
+  "local": "accepted native full canonical chain; exact type and axiom audit",
+  "upstream_status": "Owner coordinating batch; no credited merge verified",
+  "ledger": "Exact local acceptance confirmed; owner coordinating submission. No upstream merge credit recorded.",
+  "recorded_closed_intervals": [
+    {
+      "id": 270,
+      "worker": "ordered-recover-7",
+      "seconds": 121.962
+    },
+    {
+      "id": 272,
+      "worker": "opp7",
+      "seconds": 880.862
+    },
+    {
+      "id": 275,
+      "worker": "geom-mirror-review7",
+      "seconds": 54.003
+    }
+  ],
+  "recorded_directed_seconds": 1056.827
+}

@@ -1,0 +1,11 @@
+{
+  "vertices": 8,
+  "variables": 126,
+  "clauses": 1176,
+  "elapsed_seconds": 0.011,
+  "cnf_sha256": "da29cbb344b3b2c6b5cb0c19475079c1cd7d8aef1aafecd359b8515fcfb6d9aa",
+  "solver_status": 10,
+  "triple_bits_lex": "00001101011111101111101111111111111111110111100000001100",
+  "packet_quadruples": 70,
+  "five_subsets_checked": 56
+}

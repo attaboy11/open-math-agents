@@ -1,0 +1,21 @@
+{
+  "id": "Erdos107.erdos_107.R2.H2.R2.H1",
+  "utc": "2026-12-07T12:43:05+00:00",
+  "upstream_merged_credit": 0,
+  "local": "official full checker accepted",
+  "upstream_status": "Owner coordinating batch; no credited merge verified",
+  "ledger": "Exact local acceptance confirmed; owner coordinating submission. No upstream merge credit recorded.",
+  "recorded_closed_intervals": [
+    {
+      "id": 279,
+      "worker": "finite7",
+      "seconds": 106.641
+    },
+    {
+      "id": 282,
+      "worker": "finite7",
+      "seconds": 60.418
+    }
+  ],
+  "recorded_directed_seconds": 167.059
+}

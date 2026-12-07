@@ -1,0 +1,18 @@
+{
+  "id": "Erdos107.erdos_107.R2.H2.R3.H1",
+  "utc": "2026-12-07T12:43:05+00:00",
+  "upstream_merged_credit": 0,
+  "local": "official full checker accepted",
+  "signed_fork": "c58ca0b95cd6f83e16932ba6cd196debd259e20d",
+  "desk": "unleased at 12:39 UTC",
+  "upstream_status": "no credited merge verified",
+  "ledger": "Verified signed fork c58ca0b9. Exact step remained unleased at 12:39 UTC, with zero upstream credited solves.",
+  "recorded_closed_intervals": [
+    {
+      "id": 276,
+      "worker": "geom-nine-review7",
+      "seconds": 318.197
+    }
+  ],
+  "recorded_directed_seconds": 318.197
+}

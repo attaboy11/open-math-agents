@@ -1,0 +1,3 @@
+'EightPointGeometry.orderedX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EightPointGeometry.generalPosition' depends on axioms: [propext]
+'EightPointGeometry.noPentagon' depends on axioms: [propext, Classical.choice, Quot.sound]

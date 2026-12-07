@@ -1,0 +1,23 @@
+{
+  "id": "oeis-a085807.R1.H2.R1.H1",
+  "utc": "2026-12-07T12:43:05+00:00",
+  "upstream_merged_credit": 0,
+  "local": "independent conditional equivalence, pointwise obstruction and finite exact profile computations",
+  "upstream_prs": 0,
+  "upstream_status": "released as other",
+  "desk_note": 1737199,
+  "ledger": "No PR or upstream credit.",
+  "recorded_closed_intervals": [
+    {
+      "id": 273,
+      "worker": "codex-toeplitz",
+      "seconds": 613.427
+    },
+    {
+      "id": 274,
+      "worker": "dec7-root-toeplitz",
+      "seconds": 583.596
+    }
+  ],
+  "recorded_directed_seconds": 1197.023
+}

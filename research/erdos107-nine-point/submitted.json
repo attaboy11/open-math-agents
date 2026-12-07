@@ -1,0 +1,12 @@
+{
+  "source_sha256": "11bac5635b4b79efd767d099e2e7c0bf3d20a1a43dd41dbb4eca725d018fb97c",
+  "premises": 1452,
+  "categories": {
+    "valid_convex_quadruple": 416,
+    "invalid_packet": 910,
+    "exclude_convex_pentagon": 126
+  },
+  "learned_rows": 2470,
+  "single_pivot_resolutions": 23737,
+  "empty": true
+}

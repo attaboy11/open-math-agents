@@ -1,0 +1,7 @@
+{
+  "revision": "08db28fcd5c34e119dc4505b2efe16e15fa0b543",
+  "parents": {
+    "reductions/Erdos107.erdos_107.R2.lean": "ffe738a8f60329ca906743f0ff1ea3431cedd666",
+    "reductions/Erdos107.erdos_107.R2.H2.R3.lean": "56d09a9f3e8c028ecf6b8ea8c57d5fe0a29f3718"
+  }
+}
