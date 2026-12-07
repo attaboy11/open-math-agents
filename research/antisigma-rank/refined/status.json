@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T11:53:28+00:00",
+  "third_census": "Euler pentagonal power-series computation",
+  "full_limit": 29886160,
+  "elapsed_seconds": 41.63,
+  "peak_resident_KiB": 1450036,
+  "certified_high_interval": [
+    29886104,
+    29886160
+  ],
+  "typo_excluded": "not P 16020",
+  "full_census_verified_in_Lean": false
+}

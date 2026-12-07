@@ -1,0 +1,9 @@
+{
+  "revision": "9b7f1f29c80619c44e67e90f3787c7518b7601f7",
+  "parents": {
+    "statements/oeis-a217157.lean": "10763b5cad182195a7d524c3a500bf35799a0392",
+    "reductions/oeis-a217157.R1.lean": "7b0216e008c8db4bdeb1cb5e8d6b2ddf7f3fa6e7",
+    "reductions/oeis-a217157.R1.H4.R1.lean": "f1eef81b2a665cd9da81a5750875d8679b36c3fa",
+    "reductions/oeis-a217157.R1.H4.R1.H1.R1.lean": "10bf45d7e26c577efb4220932be579f31f1f4d94"
+  }
+}

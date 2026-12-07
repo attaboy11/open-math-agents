@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-07T11:53:28+00:00",
+  "fork_head": "c9c0a20956183790a3d6058e3f883667a01ba839",
+  "branch": "oma/dec7-a217157-tails",
+  "signed": true,
+  "source_sha256": "f7073b458c2c5fc169fc4346c9035921dfc5e7096a262e30da9e2e854fdb47c0",
+  "local_checker": "accepted",
+  "original_proof_target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+  "coverage": "149978 of 150000 arithmetic subprogressions; 7+15 residuals are explicit hypotheses.",
+  "board_done_note": 1729751,
+  "handback": "other",
+  "upstream_prs": 0,
+  "upstream_credited_solves": 0,
+  "upstream_creation": "two submission transports returned HTTP 403",
+  "measured_worker_intervals": [
+    {
+      "id": 248,
+      "worker": "codex-scout7",
+      "seconds": 922.749
+    },
+    {
+      "id": 256,
+      "worker": "codex-scout7",
+      "seconds": 88.728
+    }
+  ],
+  "measured_worker_seconds": 1011.477
+}

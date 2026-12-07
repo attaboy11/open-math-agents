@@ -1,0 +1,2 @@
+'OrderedPartition.Gaps.Rank32.first_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=8.537 rss_kib=6809092 exit=0

@@ -1,0 +1,30 @@
+{
+  "exact_target": "mo-515645.R1.H2.R1.H1",
+  "rank": [
+    32,
+    23
+  ],
+  "date_utc": "2026-12-07",
+  "kernel_checked_modules": {
+    "GapCode": "b1ef341b08526cea13dcf6c74dcf99b360e938d64a2162c7d05f9b6103ffcfee",
+    "GapFibers": "930bc48a4cbbee955ea0c571f369b683074a70805dfd19aff9bcc46d987c1d28",
+    "GapSignatures": "c704f1e5db61057c698679b88e8a5b15753da15af99406ecd0a43c6efbbb50b5",
+    "GapScores": "c41c08c6c3dbc0f8587ed69d742b2e5f96d2e1ec1d8f696be18f94da238cd0ee",
+    "GapDemand": "8218670a0dcfe28226925bc10e77b9160e687d790a39602a962c6a319a6fe29c",
+    "Rank32Examples": "547b10619d8edce527b7dd58758cf52cbf48a7bbe36618a5249f1b0d3081a1a0",
+    "Rank32Sum": "cda0ac4eb8fe04ee05686e9295696d9f21481672db17f24312fe923f3baf7b2e",
+    "Rank32Patterns": "a51e6b5d1cf45e38ae3ffd4f00370ed59547e12ed27bb221ae8f10ba938405be",
+    "Rank32Distinct": "eb947267873904eca35a7d5de0cd4ac126d3915e7acdbc034450d58e686f330e",
+    "Rank32Count": "e5e2d6dc0fcf4f57e275e28bea817431ef0880d307947c475cd4caf8aa982a58"
+  },
+  "proven_distinct_realized_shapes": 25988,
+  "numeric_demand_scope": "Theorem demand_list reduces the original positive-composition list sum of adjacent-merge clipped demands to a duplicate-free compressed list. Overall numerical equality below executed with compiled Lean.",
+  "compiled_lean_aggregate": "110661531594",
+  "kernel_numeric_examples": {
+    "separated_twos_profiles": 715,
+    "interior_ten_profiles": 21,
+    "first_eight_aggregate": "2078320243997550829267215 / 1213729716033831337"
+  },
+  "open": "Full kernel scalar; equality to mask-graph Finset conventions where required; corrected edge positivity at rank (32,23).",
+  "upstream_submission": null
+}

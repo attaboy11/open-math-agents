@@ -1,0 +1,2 @@
+'AntisigmaCensus.last_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaCensus.registered_from_four_audits' depends on axioms: [propext, Classical.choice, Quot.sound]
