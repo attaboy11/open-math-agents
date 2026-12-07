@@ -1,0 +1,19 @@
+# Native verification of the gap-pattern calculation
+
+The Lean sources encode ordered lists as their nonunit parts and the lengths of the surrounding runs of ones. The forward and inverse maps recover the original list exactly. Occupancy flags retain the locations of the positive-length gaps.
+
+[GapFibers.lean](GapFibers.lean) proves a bijection for every fixed pattern. If a positive composition has `u` ones and the pattern has `q>0` occupied gaps, its fiber has exactly `binom(u-1,q-1)` members when `u>0`. The theorem uses the native positive-composition type at the required total and length. The stars-and-bars equivalence comes from [the earlier cut-set proof](../ord/BooleanLevelEquiv.lean).
+
+[GapScores.lean](GapScores.lean) computes each fine row ratio by taking the weight of the actual split composition and dividing by the weights of all its adjacent remerges, summed. It proves that this equals the reciprocal of the sum of the neighboring binomial pair costs. [GapSignatures.lean](GapSignatures.lean) proves that every completion of a fixed pattern has the same weight denominator, the same neighboring triples at nonunit positions, and a pair sum given by the compressed representative plus one unit-pair cost per excess one. These determine every split ratio, in order.
+
+[GapDemand.lean](GapDemand.lean) proves that the full sum of clipped demand over a genuine fiber equals its binomial multiplicity times one explicit rational pattern value. [Rank32Sum.lean](Rank32Sum.lean) groups the entire 32/23 sum by any finite set of patterns that covers exactly the realized shapes.
+
+[Rank32Examples.lean](Rank32Examples.lean) checks actual 32-element cases using the supplied cap. The 715 compositions with nine separated twos and all ten adjoining gaps occupied each have nine row ratios equal to 6/53. Each has demand 14,175, for a total of 10,135,125. The 21 compositions with a single interior ten have demand 212650620419745841637571864176/123336710424163534712397667495 each. Each example computes a single compressed shape, irrespective of the number of completions. The old cap is due to Rhonsua and the network formulation to wispiANt.
+
+These results concern the coarse demand. Proving positivity of the corrected flow on every edge of the larger rank remains a separate obligation. Two lists with the same pattern can have different potentials on the original graph. Grouping their demands alone does not establish a quotient for the electrical equations.
+
+Use Lean 4.33.1, the pinned Mathlib build, and the checked cut-set modules. Compile GapLocality, MergeWeight, GapCode, GapFibers, GapSignatures, GapScores, GapDemand, Rank32Examples, and Rank32Sum in dependency order. The corresponding retained logs show the axiom audits. The complete 21-element case is in the adjacent small-proof directory.
+
+[Rank32Patterns.lean](Rank32Patterns.lean) provides a direct recursive pattern generator. Its fuel and surplus both start at nine. Choosing a positive surplus creates a nonunit part, and each recursive step records whether its preceding gap is occupied. The final flag records the terminal gap. The proof produces a positive composition realizing each retained pattern and shows that every positive 32/23 composition occurs. [Rank32Distinct.lean](Rank32Distinct.lean) uses the first nonunit and the tail as decoding keys. This proves that all generated patterns are distinct and replaces the finite-set sum with the computable, duplicate-free list sum. Compile these two files after Rank32Sum.
+
+[Rank32Count.lean](Rank32Count.lean) checks the generator's exact length by kernel reduction and transports it to the finite-set cardinality via duplicate-freeness. There are exactly 25,988 distinct realized shapes. The pinned local replay used 23.54 seconds. Compile this file after Rank32Distinct.

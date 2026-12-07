@@ -1,0 +1,3 @@
+'OrderedPartition.Gaps.path_compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.denominator_compress' depends on axioms: [propext]
+'OrderedPartition.Gaps.contexts_compress' depends on axioms: [propext, Classical.choice, Quot.sound]

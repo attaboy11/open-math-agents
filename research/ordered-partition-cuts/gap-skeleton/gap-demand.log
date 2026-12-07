@@ -1,0 +1,5 @@
+GapDemand.lean:38:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'OrderedPartition.Gaps.fiber_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.fiber_demand_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

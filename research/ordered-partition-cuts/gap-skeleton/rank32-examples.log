@@ -1,0 +1,6 @@
+'OrderedPartition.Gaps.Rank32.separated_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.separated_ratios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.separated_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.separated_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.interior_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.interior_demand' depends on axioms: [propext, Classical.choice, Quot.sound]
