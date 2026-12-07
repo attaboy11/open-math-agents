@@ -1,6 +1,6 @@
 {
   "id": "Erdos107.erdos_107.R2.H2.R3.H1",
-  "utc": "2026-12-07T12:43:05+00:00",
+  "utc": "2026-12-07T12:49:13+00:00",
   "upstream_merged_credit": 0,
   "local": "official full checker accepted",
   "signed_fork": "c58ca0b95cd6f83e16932ba6cd196debd259e20d",
@@ -14,5 +14,9 @@
       "seconds": 318.197
     }
   ],
-  "recorded_directed_seconds": 318.197
+  "recorded_directed_seconds": 318.197,
+  "earlier_equivalent_proof": "https://github.com/lefttosolve2/open-math-agents/pull/2340",
+  "earlier_author": "marcusbuffett",
+  "prior_merged_at": "2026-11-27T17:47:44Z",
+  "equivalence": "Both directions verified in Lean against the original parents, with three standard axioms."
 }

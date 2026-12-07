@@ -1,10 +1,10 @@
 {
   "id": "Erdos107.erdos_107.R2.H2.R2.H1",
-  "utc": "2026-12-07T12:43:05+00:00",
+  "utc": "2026-12-07T12:49:13+00:00",
   "upstream_merged_credit": 0,
   "local": "official full checker accepted",
-  "upstream_status": "Owner coordinating batch; no credited merge verified",
-  "ledger": "Exact local acceptance confirmed; owner coordinating submission. No upstream merge credit recorded.",
+  "upstream_status": "Both upstream PR transports returned 403; exact batch head returned no PR.",
+  "ledger": "The signed two-file fork has no upstream PR. No upstream merge credit recorded.",
   "recorded_closed_intervals": [
     {
       "id": 279,
@@ -17,5 +17,9 @@
       "seconds": 60.418
     }
   ],
-  "recorded_directed_seconds": 167.059
+  "recorded_directed_seconds": 167.059,
+  "signed_fork": "f535d421d1aa863c4ac95967c311897cfd040004",
+  "upstream_prs": 0,
+  "desk_note": 1738276,
+  "handback": "other"
 }
