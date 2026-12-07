@@ -1,0 +1,7 @@
+PrefixFromCheck.lean:55:63: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PrefixFromCheck.lean:55:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'PackedAntisigma.prefix_from_checked' depends on axioms: [propext, Classical.choice, Quot.sound]

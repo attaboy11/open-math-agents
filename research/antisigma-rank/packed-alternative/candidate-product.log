@@ -1,0 +1,2 @@
+'PackedAntisigma.packed_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedAntisigma.ranks_from_product_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

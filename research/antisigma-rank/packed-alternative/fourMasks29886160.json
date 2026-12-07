@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T12:02:28.352259+00:00",
+  "mode": "fourMasks",
+  "N": 29886160,
+  "seconds": 14.806,
+  "rc": -15,
+  "status": "individual 6 GiB anonymous RSS guard",
+  "rss_KiB": 9392576,
+  "anon_rss_KiB": 6307708,
+  "file_rss_KiB": 3084420,
+  "other_live_workers_possible": true,
+  "group_nonreclaim_max_bytes": 9108713472
+}

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T12:05:18.869305+00:00",
+  "mode": "fullProduct",
+  "N": 29886160,
+  "seconds": 17.39,
+  "rc": 0,
+  "status": "pass",
+  "rss_KiB": 3122872,
+  "anon_rss_KiB": 1580100,
+  "file_rss_KiB": 1484164,
+  "other_live_workers_possible": true,
+  "group_nonreclaim_max_bytes": 5721010176
+}

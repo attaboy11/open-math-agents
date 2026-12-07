@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T12:02:08.597595+00:00",
+  "mode": "oneMask",
+  "N": 29886160,
+  "seconds": 7.953,
+  "rc": 0,
+  "status": "pass",
+  "rss_KiB": 6247652,
+  "anon_rss_KiB": 3112956,
+  "file_rss_KiB": 3094180,
+  "other_live_workers_possible": true,
+  "group_nonreclaim_max_bytes": 8631050240
+}

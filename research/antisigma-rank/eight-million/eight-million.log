@@ -1,0 +1,2 @@
+'AntisigmaPacked.eight_million_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntisigmaPacked.rank_nine_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

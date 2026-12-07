@@ -1,0 +1,2 @@
+'AntisigmaPacked.WindowSlices.closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'closes' depends on axioms: [propext]
