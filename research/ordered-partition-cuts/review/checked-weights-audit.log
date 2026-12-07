@@ -1,0 +1,2 @@
+'ReviewedMask.checked_col_multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.checked_row_multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]

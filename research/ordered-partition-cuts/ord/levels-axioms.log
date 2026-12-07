@@ -1,0 +1,4 @@
+'CutIncidence.exists_unique_parts_of_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.exists_unique_parts_of_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.card_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.merge_iff_mask' depends on axioms: [propext, Classical.choice, Quot.sound]

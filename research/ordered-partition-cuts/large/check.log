@@ -1,0 +1,4 @@
+'OrderedPartitionMass32.exactRatios' does not depend on any axioms
+'OrderedPartitionMass32.censusTotal' does not depend on any axioms
+'OrderedPartitionMass32.massBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed_s=12.561 rss_KiB=1199176 status=0

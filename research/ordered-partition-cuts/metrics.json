@@ -1,0 +1,84 @@
+{
+  "as_of_utc": "2026-12-07T11:01:04Z",
+  "original_run_first_interval_utc": "2026-12-06T23:47:22.245000+00:00",
+  "unique_assigned_targets": [
+    "mo-515645.R1.H2.R1.H1"
+  ],
+  "public_plan_note": 1643084,
+  "upstream_proof_submissions": 0,
+  "confirmed_solved_targets": [],
+  "measured_worker_seconds_in_closed_original_run_intervals": 2118.831,
+  "original_run_intervals": [
+    {
+      "worker": "prior-flow-desk",
+      "interval_id": 224,
+      "status": "closed",
+      "start_utc": "2026-12-06T23:47:22.245000+00:00",
+      "seconds": 113.448
+    },
+    {
+      "worker": "witness-dec6",
+      "interval_id": 225,
+      "status": "closed",
+      "start_utc": "2026-12-06T23:47:38.058000+00:00",
+      "seconds": 712.928
+    },
+    {
+      "worker": "mix-dec6",
+      "interval_id": 226,
+      "status": "closed",
+      "start_utc": "2026-12-06T23:47:51.521000+00:00",
+      "seconds": 767.003
+    },
+    {
+      "worker": "xor-dec6",
+      "interval_id": 227,
+      "status": "open",
+      "start_utc": "2026-12-06T23:47:53.270000+00:00",
+      "seconds": null
+    },
+    {
+      "worker": "root-dec6",
+      "interval_id": 228,
+      "status": "open",
+      "start_utc": "2026-12-06T23:47:56.863000+00:00",
+      "seconds": null
+    },
+    {
+      "worker": "layers-dec6",
+      "interval_id": 229,
+      "status": "closed",
+      "start_utc": "2026-12-06T23:48:27.768000+00:00",
+      "seconds": 353.025
+    },
+    {
+      "worker": "setup-dec6",
+      "interval_id": 230,
+      "status": "closed",
+      "start_utc": "2026-12-06T23:50:58.526000+00:00",
+      "seconds": 172.427
+    },
+    {
+      "worker": "layers-dec6",
+      "interval_id": 231,
+      "status": "open",
+      "start_utc": "2026-12-06T23:56:20.308000+00:00",
+      "seconds": null
+    },
+    {
+      "worker": "setup-dec6",
+      "interval_id": 232,
+      "status": "open",
+      "start_utc": "2026-12-06T23:56:43.481000+00:00",
+      "seconds": null
+    },
+    {
+      "worker": "witness-dec6-large",
+      "interval_id": 233,
+      "status": "open",
+      "start_utc": "2026-12-06T23:59:31.224000+00:00",
+      "seconds": null
+    }
+  ],
+  "accounting": "Only closed intervals from the December 6 assignment are counted. Earlier open intervals have no known endpoint. The December 7 resumption is still active and is excluded from this original-run total."
+}

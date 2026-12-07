@@ -1,0 +1,2 @@
+'CutIncidence.card_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.graph21_level_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
