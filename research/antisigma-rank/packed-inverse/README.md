@@ -1,0 +1,5 @@
+# Power-of-two inverse for packed coefficient recovery
+
+Newton.lean constructs the inverse of an odd natural number modulo every power of two, including modulus one at width zero. The Newton step squares the previous modular error and doubles its known precision. Quotient.lean uses this inverse to recover a packed coefficient stream modulo the truncation when the exact product congruence is supplied. These results provide a verified arithmetic primitive for the Euler series approach to A231364.
+
+With the project’s Lean 4.33.1 and Mathlib on LEAN_PATH, add the current directory to LEAN_PATH. Compile Newton.lean with `lean -j1 -o Newton.olean Newton.lean`, compile Quotient.lean the same way, and run `lean -j1 --run Bench.lean`. Independent source-only replay confirmed the three standard axioms for inverse_modEq, inverse_lt and recover. The executable benchmark checked eight widths through 2,097,152 bits. The formal proof applies to all widths. The Euler product congruence and interpretation of the full sequence scan are separate prerequisites. See the [A231364 evidence and credits](../README.md).

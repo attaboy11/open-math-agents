@@ -1,0 +1,14 @@
+{
+  "classes": 25988,
+  "batch_width": 64,
+  "batches": 407,
+  "verified_batches_at_snapshot": 1,
+  "aggregate_kernel_result": "pending",
+  "independent_resume_test": "reconstructed all 407 batch files and the byte-identical Total32.lean in a fresh checkpoint from the single verified receipt/object",
+  "next_batch": 1,
+  "positivity_open_after_scalar": true,
+  "desk_note": 1730583,
+  "desk_handback": "missing_lemma",
+  "rank32_intervals": [249, 258],
+  "rank32_total_directed_seconds": 1141.478
+}

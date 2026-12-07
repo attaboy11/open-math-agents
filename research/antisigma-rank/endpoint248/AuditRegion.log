@@ -1,0 +1,3 @@
+AntisigmaSearch.Endpoint.wantedInLast248 {n : ℕ} (lo : 29885909 + 4 ≤ n) (hi : n ≤ 29886160) :
+  OMA.S_oeis_a231364.P n ↔ n = 29886159 ∨ n = 29886160
+'AntisigmaSearch.Endpoint.wantedInLast248' depends on axioms: [propext, Classical.choice, Quot.sound]

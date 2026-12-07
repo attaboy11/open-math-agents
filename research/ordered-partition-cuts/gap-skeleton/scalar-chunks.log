@@ -1,0 +1,2 @@
+'OrderedPartition.Gaps.Rank32.chunk_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrderedPartition.Gaps.Rank32.close_total' depends on axioms: [propext, Classical.choice, Quot.sound]

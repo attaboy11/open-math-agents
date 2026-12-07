@@ -1,0 +1,3 @@
+'LowBitInverse.inverse_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBitInverse.inverse_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowBitInverse.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
