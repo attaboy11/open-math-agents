@@ -1,0 +1,10 @@
+{
+  "source_sha256": "1a6d17e5e3f566fedcf2be6010c0352d6c3772ce3dae3640490521256f94833d",
+  "covered_progression_residue": 1552895,
+  "modulus": 2048000,
+  "checked_subprogressions": 500,
+  "min_witness_power": 1,
+  "max_witness_power": 12,
+  "max_digit_position": 15,
+  "digits_indexed_from_units": 0
+}

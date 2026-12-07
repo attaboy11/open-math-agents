@@ -2,14 +2,14 @@
 
 These four Lean files address one finite branch of the Erdős–Szekeres problem. On 16 ordered labels, each increasing triple receives a Boolean sign. Assume the packet condition on every four increasing labels and the fixed signs specified by fastnormal1’s parent. Each file produces one of the parent’s four cup-or-cap witnesses. The four sign cases exhaust that parent’s decision list. The unrestricted Erdős problem and its prize have separate requirements. [Parent reduction #181194](https://github.com/lefttosolve2/open-math-agents/pull/181194)
 
-Let (x) denote the sign of ((1,2,3)), (y) the sign of ((11,12,13)) and (z) the sign of ((4,7,8)). Common hypotheses include positive signs on ((6,7,8)) and ((7,8,9)), a negative sign on ((4,5,6)), and the exclusion of simultaneous negatives on ((4,5,6)) and ((9,10,11)). At least one of the three consecutive triples at each end has positive sign.
+Let $x$ denote the sign of $(1,2,3)$, $y$ the sign of $(11,12,13)$ and $z$ the sign of $(4,7,8)$. Common hypotheses include positive signs on $(6,7,8)$ and $(7,8,9)$, a negative sign on $(4,5,6)$, and the exclusion of simultaneous negatives on $(4,5,6)$ and $(9,10,11)$. At least one of the three consecutive triples at each end has positive sign.
 
 | Case | Additional hypotheses | Initial clauses | Resolution steps |
 | --- | --- | ---: | ---: |
-| H1 | (x) and (y) positive | 7,129 | 91,567 |
-| H2 | (x) positive, (y) negative | 6,717 | 73,638 |
-| H3 | (x) negative, (z) positive | 5,259 | 54,841 |
-| H4 | (x) negative, (z) negative | 6,521 | 67,477 |
+| H1 | $x$ and $y$ positive | 7,129 | 91,567 |
+| H2 | $x$ positive, $y$ negative | 6,717 | 73,638 |
+| H3 | $x$ negative, $z$ positive | 5,259 | 54,841 |
+| H4 | $x$ negative, $z$ negative | 6,521 | 67,477 |
 
 The witnesses are a five-label positive cup, a six-label negative cap, or one of two mixed positive and negative chains with common endpoints. The two chains may share interior vertices whenever the parent permits it. The proof assumes all four witnesses are absent, encodes each allowed exclusion and each orientation packet as a clause, then follows a finite sequence of resolutions to the empty clause. A resolution between two clauses removes one literal and its opposite and retains the alternatives. The empty clause is false under every assignment. [Exact frozen parent](reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean) · [The four Lean sources](proofs/)
 

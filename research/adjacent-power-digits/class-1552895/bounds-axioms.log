@@ -1,0 +1,2 @@
+'A217157ClassBounds.covers_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A217157ClassBounds.at_least_five' depends on axioms: [propext, Classical.choice, Quot.sound]

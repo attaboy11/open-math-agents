@@ -1,0 +1,28 @@
+{
+  "at_utc": "2026-12-07T11:39:18+00:00",
+  "registry_target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+  "merged_reduction_pr": 183097,
+  "reduction_credit": "mushfique-dgist",
+  "original_conjecture_credit": "Chai Wah Wu, OEIS A217157 (2019)",
+  "public_proofs_author": "attaboy11",
+  "scope": "All n with residue 1552895 modulo 2048000",
+  "uniform_cutoff_lower_bound": 5,
+  "uniform_cutoff_upper_bound": 12,
+  "unresolved_residue_classes_of_exact_step": [
+    464895,
+    1488895
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "statement_blob": "10763b5cad182195a7d524c3a500bf35799a0392",
+  "source_sha256": {
+    "Cert": "1a6d17e5e3f566fedcf2be6010c0352d6c3772ce3dae3640490521256f94833d",
+    "AtMostTwelve": "1d1d2b1d96201f35d3bdd77afe7e8ff9c0555f53a2b5770596e210208b452bde",
+    "FifthPower": "2ee85aa4e896ff6b44bc7683433668f5a4bf079e018c8517b1108a4f332425f8",
+    "UniformBounds": "1a46dfeeb1794c5f8b0d08a8da7e7cdb9ceb6cd6310cc83e766b86123bf8d480"
+  },
+  "tracked_strengthening_interval": 250,
+  "tracked_strengthening_seconds": 179.784,
+  "upstream_proof_submissions": 0,
+  "upstream_credited_solves": 0
+}
