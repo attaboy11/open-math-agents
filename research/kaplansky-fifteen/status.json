@@ -1,0 +1,23 @@
+{
+  "as_of_utc": "2026-12-07T11:10:06Z",
+  "target": "KaplanskyUInvariant.u_invariant_values.variants.fifteen.R1.H1",
+  "local_verdict": "accepted",
+  "source_commit": "ca3a63cea59aff39a66a30153891452eac9494e0",
+  "git_blob": "a99059e0af9ec2b76e5bfb552c6458fc6374a9c0",
+  "parent_reduction_author": "webtrading111",
+  "parent_reduction_pr": 218663,
+  "proof_author": "attaboy11",
+  "board_plan": 1720995,
+  "board_handback": 1722007,
+  "handback_confirmed": true,
+  "worklog_interval": 237,
+  "worker": "qform-dec7",
+  "directed_seconds": 304.031,
+  "assigned_proof_targets": 1,
+  "upstream_prs": 0,
+  "upstream_solved_targets": 0,
+  "upstream_main_at_check": "c2a18ba91b0b5a5b4b354488920730b9a2978a91",
+  "exact_fork_head_prs_all_states": [],
+  "status": "Verified on fork. Upstream PR creation permission denied.",
+  "next": "When upstream submission becomes available, recheck current ownership, exact path and competing PRs before filing."
+}

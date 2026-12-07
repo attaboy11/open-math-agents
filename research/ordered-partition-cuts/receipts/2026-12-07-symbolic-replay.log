@@ -1,0 +1,63 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+OMAStatements/S_mo_515645.lean:28:8: warning: declaration uses `sorry`
+'ElectricalFlow.edge_current_le_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.potential_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.verified_voltage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Consequences21.lean:17:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Consequences21.lean:17:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ReviewedMask.weight21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.partProd_of_cut_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.checked_col_multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.checked_row_multinomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reviewed21.pair_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reviewed21.cost_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.normalized_mass21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.coarse_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.fine_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.rowsAt_iff_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.joined_iff_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.joined_iff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.registered_joins_iff_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.registered_H1_iff_cut_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.registered_H1_iff_two_cut_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.tupleParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.vertexMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.sum_over_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.weighted_sum_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.cutEdge_iff_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.neighbor_mass_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.mass_of_mask_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.native_iff_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisteredCuts.registered_H1_iff_two_mask_systems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.ExactCertificate.scaled_positive_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.ExactCertificate.total_positive_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.ExactCertificate.positive_exact_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Bipartite.of_positive_column_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Bipartite.extract_coarse_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Scaling.encoded_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Scaling.encoded_factor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Interval.factor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Interval.ediv_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.Interval.residual_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.supported_iff_mask_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.native_of_mask_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.system_of_column_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricalFlow.SupportExtension.scale_system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaskConnected.from_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check21.sector_of_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.MaskCode.foldBits_delete_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutIncidence.MaskCode.foldBits_insert_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.coarse_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReviewedMask.fine_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

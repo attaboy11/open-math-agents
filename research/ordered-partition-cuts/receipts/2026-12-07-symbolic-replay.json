@@ -1,0 +1,16 @@
+{
+  "completed_utc": "2026-12-07T11:07Z",
+  "source_package_commit": "3909646b3b4d60195467a12f09706585e0006cfd",
+  "script": "replay-symbolic.sh",
+  "environment": "Fresh output directory, compiled pinned Mathlib, Lean 4.33.1, registered parent blob hashes verified",
+  "exit_code": 0,
+  "printed_axiom_audits": 49,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "log_sha256": "b0345aa854bb5a5efc1a731407b4bf0cf1c3606ea430efcabc3cbf9533e472b7",
+  "scope": "Symbolic equivalences, support, packing interface and mask mass. The two full numerical networks have additional finite verification obligations.",
+  "upstream_warning": "Frozen original problem statement has its existing placeholder. None of the audited theorem dependencies contains that placeholder."
+}
