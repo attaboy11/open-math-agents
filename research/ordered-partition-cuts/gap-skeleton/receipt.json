@@ -1,0 +1,10 @@
+{
+  "n": 32,
+  "coarse_parts": 23,
+  "skeletons": 25988,
+  "coarse_profiles": 20160075,
+  "weight_and_ratio_classes": 1725,
+  "ratio_codes": 253,
+  "canonical_histogram_sha256": "3b5d33f8192861f53373a9c870b85fd84938c67940db74bf5ec34f6e093f47b0",
+  "agrees_with_all_published_classes": true
+}

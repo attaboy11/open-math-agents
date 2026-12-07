@@ -1,0 +1,19 @@
+{
+  "as_of_utc": "2026-12-07T11:16:59Z",
+  "target": "mo-136061.R1.H2.R1.H1",
+  "parent_reduction": 218854,
+  "parent_author": "Midvoy",
+  "source_author": "attaboy11",
+  "fork_head": "37426c0e5e949cf4785f4fdcec58af374d396fd1",
+  "source_sha256": "ff9560a23e3b91a9535d3f9dd63b0eefc85efd35c63146db5124e0a3899f1ab5",
+  "source_git_blob": "f70e33cae1b0c8f09622145ebf43020785679341",
+  "local_verdict": "accepted",
+  "exact_fork_head_upstream_prs": [],
+  "assigned_targets": 0,
+  "measured_research_seconds": 297.001,
+  "worklog_interval": 239,
+  "upstream_prs": 0,
+  "credited_solves": 0,
+  "desk_status": "Exact desk request returned not_found_or_solved. No lease acquired at this checkpoint.",
+  "next": "Recheck exact target eligibility, competing claims and accepted ancestors before pursuing an upstream submission."
+}
