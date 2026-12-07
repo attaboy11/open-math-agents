@@ -1,0 +1,37 @@
+{
+  "Squares0": {
+    "src": "66dc1de2863e3523c418fbafafd689ddf275543f3fa006c7f80a6fa51d5ae61c",
+    "olean": "3802b18b1bb7d5a723ef3942ad8a4248a27cc3bb58d87a8afe4d8b120c744967",
+    "seconds": null
+  },
+  "Squares256": {
+    "src": "a8b0898e08fd7dd86cd591a7ae0304ff4877a65849424165981c4185a78a5521",
+    "olean": "4782eecafaca3d453bff58f1c927d7823ef2435c8b0a88bf41d511a9dcf65124",
+    "seconds": 22.636
+  },
+  "Squares512": {
+    "src": "f45cddb0126d853a871ccd46d0dc2c114821fdc67963c60ffc3b766700fcad48",
+    "olean": "e420606cab53f7510733d14f392f66d63af5d753dbf7f778b764379fc76319b4",
+    "seconds": 27.574
+  },
+  "Squares768": {
+    "src": "5f863d31c60aded4a06637a5e6083e4e1365f4fd68ff46cb1e979b7a59d0b3aa",
+    "olean": "c661b85b3c976c5dd5eb3148d812ccaf95d7c4ae0c8acb2f846ae4ec4d21f235",
+    "seconds": 27.788
+  },
+  "Squares1024": {
+    "src": "a340a81c3bd7a3452ce6ddc633b1a2d73c00bcb58495864c941d9da14ad85853",
+    "olean": "05277daf5e1604a83ad2618f838a505328a81386abf229d9c17da8b3862c6ee8",
+    "seconds": 30.003
+  },
+  "Squares1280": {
+    "src": "80f410400926d238e42b90a74dc421136117da6a681940f0502baa8b2e08da78",
+    "olean": "e73575229ec183003cd979b016634c7354c98a51188b5aba709c76277a230565",
+    "seconds": 29.537
+  },
+  "Squares1536": {
+    "src": "7528a5c553b51045d22ce82687d6cf7ec1c9eaa467d41214facccb63f6026dc7",
+    "olean": "6c4e4b4ff2179ed0010424f54432980d731d370a7af9708adacb8dc4660df801",
+    "seconds": 56.958
+  }
+}

@@ -92,5 +92,8 @@
       "seconds": 121.578
     }
   ],
-  "total_directed_worker_seconds": 11251.147
+  "total_directed_worker_seconds": 11251.147,
+  "desk_correction_note": 1734073,
+  "desk_release_reason": "other",
+  "desk_handback_acknowledged": true
 }

@@ -1,0 +1,1 @@
+'WindowNumeric.good_of_test' depends on axioms: [propext, Quot.sound]
