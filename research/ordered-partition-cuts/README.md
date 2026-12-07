@@ -1,5 +1,9 @@
 # Ordered-partition flow certificates for MO 515645
 
+The smaller rank (21,15) now has an unconditional Lean proof. Both the native system and the exact child of nickpon’s proposed split pass the pinned kernel. [Complete source, credit and replay](small-proof/README.md)
+
+The original two-rank investigation follows.
+
 Lean verifies that the registered finite step is equivalent to two weighted cut-set flow problems, at $(n,k)=(21,15)$ and $(32,23)$. The proof interprets an ordered composition as the locations of its interior cuts. Merging two adjacent blocks erases exactly one occupied cut, and the equivalence preserves every weight, clipping condition and flow equation. It also handles the zero-weight tuples outside the positive compositions. [Registered step](https://lefttosolve.com/p/mo-515645.R1.H2.R1.H1) · [Equivalence theorem](bridge/FullMaskEquivalence.lean) · [Axiom audit](bridge/audit.log)
 
 | Case | Evidence | Remaining formal work |

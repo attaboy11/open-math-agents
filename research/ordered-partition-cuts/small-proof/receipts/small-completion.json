@@ -1,0 +1,63 @@
+{
+  "target": "mo-515645.R1.H2.R1.H1",
+  "proved_rank": {
+    "n": 21,
+    "coarse_blocks": 15,
+    "fine_blocks": 16,
+    "fine_masks": 15504,
+    "coarse_masks": 38760,
+    "incidences": 232560
+  },
+  "registered_component": "Ordered21.actual_small_mask",
+  "prospective_child": "Ordered21.actual_small",
+  "exact_proposed_reduction_pr": 159306,
+  "proposed_reduction_git_blob": "1f0e368822a950829c775bc2d0c766a8f89f1d3b",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unresolved_rank": {
+    "n": 32,
+    "coarse_blocks": 23
+  },
+  "checker": "Lean 4.33.1",
+  "last_checked_utc": "2026-12-07T11:25:10Z",
+  "inputs": {
+    "SectorMass.lean": "20060e9b562a93f3f9e24a4a8caa2fa6765f0239da949f719e41444b11928569",
+    "MassBlocks.lean": "ac1cac930009fa5ec6a1669f6f3e2125b9e8780552fe8c1646cefd7cbd691d79",
+    "MassReindex.lean": "b5d886aed22fa64da35110a18d40fe0b0d29bb8a158af6acd2257975b524e269",
+    "MassCombination.lean": "e7e3e139f383f69a45238e3ef78ffb3d51662d16d1a1175923856ab84a4daffa",
+    "MaskMassBalance.lean": "f601b28c8e4db8a615fbef7ddaeca0155c2a8be46b859a81364a5fe455b09cd6",
+    "ProposedStep.lean": "9acb4685bf3778e4676df4d6fceb993f5cb541c5596933a21327ece8473bb7f6",
+    "ActualSmall.lean": "48f6b8b3cdb1bb196be7d03b4bd7d1e3336b911079f3bb969921b8057a3654ef",
+    "SectorCoverage.lean": "06440977d11405393a33acb78ff8dd63f4afe67fd9d85d5bce7342cbe2305422",
+    "Neighbors21.lean": "e79ff260260f73fcf6ec8092b22b0be34a6ce230b26670c962180f96666e34aa",
+    "IncidenceTables.lean": "cb75593d269c4215244bdda120028d7091da51ae499d481b07b3514f03b9348b",
+    "Network21.lean": "72afc0fe9022cb38d9e526197f67852b71a13f5f6ea73e7a593663b5f255f954",
+    "FixedRank21.lean": "73034e937075c18c232b6a309afb7f059d76702ba615ad31dcf34e17f179174b",
+    "CheckedRank21.lean": "fe21581abacceb3caa715c343f952eef0953d124a783d60ed8b352c5385b292a"
+  },
+  "object_sha256": {
+    "SectorMass.olean": "cdab7e355ea8f3564ec183db6b297f3941dea57f2f1a09e38aea8d0ecfdd1c7b",
+    "MassBlocks.olean": "87479c25596fbb4cbb3910de064f8fec989a1b7425b2531ba81c3d6fb89a34bb",
+    "MassReindex.olean": "840b460ef0d13f0a952ad14d889b4d558a5ea3bc765872ab5758bc16fc5de278",
+    "MassCombination.olean": "55cd9ef3e34b2b5bc1c93d5efe5d5ba26cfc9c931fddf815b06943b73d066a3f",
+    "MaskMassBalance.olean": "ae5c25a4b810a4cb5d0787f1767d1a8809addc3d72c4cd925ba91e46ba85b093",
+    "ProposedStep.olean": "965957a8e6cdb582954eea291cb56c0d48f6e80e9b970daa3cb4637ca7ba3445",
+    "ActualSmall.olean": "7e6c572b07af1d677e1a41c2c9c5b9b54248d772113d36919946956888439d5f",
+    "SectorCoverage.olean": "a4e3d87032a312fd2a950cead4e0e4d5053d3cc9ad39f81bcfb3e4b6fce736f9",
+    "Neighbors21.olean": "b858ca635d3152e646f2f64cb73b8172cdfb282da6312f7d725a0dcebea81b97",
+    "IncidenceTables.olean": "a07d975a87627c11cad8544b4c88258d82f8624571de8661915d4868e53b60ec",
+    "Network21.olean": "df36c88d152bdfabf8c4474d68f91e2a43519a366d46e38188fee19d426d3fb6",
+    "FixedRank21.olean": "03c2df783097e559bd048a2ad978fe3ae51cc1b17cb5f2241cde12e3bf316b44",
+    "CheckedRank21.olean": "60d1b9e18359608185137953aa811c5bc33281cd8c1d5d9250552d0fbfc20a82"
+  },
+  "numeric_receipt_sha256": "c9288c498fb8532ce6069b9b5394422c3772ab8119e94077833e59a46d191675",
+  "numeric_modules": 130,
+  "all_numeric_object_hashes_rechecked": true,
+  "numeric_aggregate_axioms": [
+    "propext"
+  ],
+  "audit_log_sha256": "ff21f0a7b3489d906299e055bff5b55d3d3c8b7bcfeda21284f067c7c5397489"
+}

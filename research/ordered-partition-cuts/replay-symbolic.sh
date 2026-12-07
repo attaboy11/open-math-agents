@@ -5,8 +5,13 @@ here=$(cd "$(dirname "$0")" && pwd)
 previous=${NETWORK_DIR:-"$here/../three-targets-dec03/ordered-partitions"}
 compiler=${LEAN_BIN:-lean}
 "$compiler" --version | grep -F 'version 4.33.1'
-work=$(mktemp -d)
-trap 'rm -rf "$work"' EXIT
+if [[ -n "${SYMBOLIC_BUILD_DIR:-}" ]]; then
+    mkdir -p "$SYMBOLIC_BUILD_DIR"
+    work=$(cd "$SYMBOLIC_BUILD_DIR" && pwd)
+else
+    work=$(mktemp -d)
+    trap 'rm -rf "$work"' EXIT
+fi
 cd "$work"
 export LEAN_PATH="$work:${LEAN_PATH:?Set LEAN_PATH to the compiled pinned Mathlib libraries}"
 build() {

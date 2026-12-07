@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-07T11:23:58Z",
+  "as_of_utc": "2026-12-07T11:27:29+00:00",
   "target": "mo-136061.R1.H2.R1.H1",
   "parent_reduction": 218854,
   "parent_author": "Midvoy",
@@ -20,5 +20,13 @@
   "first_published_h1_pr": 180459,
   "first_published_h1_blob": "6e080913cdcc12996b252dc4c6b2f4fbb2fc5872",
   "first_batch_merged_at": "2026-12-06T02:49:00Z",
-  "original_file_verdict": "Rejected at lint because the parent had not yet merged, per issue comment 7450242006."
+  "original_file_verdict": "Rejected at lint because the parent had not yet merged, per issue comment 7450242006.",
+  "original_author_refile": {
+    "pr": 221017,
+    "author": "Midvoy",
+    "file_blob": "6e080913cdcc12996b252dc4c6b2f4fbb2fc5872",
+    "opened_at": "2026-12-07T11:15:53Z",
+    "state": "open",
+    "merged_at": null
+  }
 }

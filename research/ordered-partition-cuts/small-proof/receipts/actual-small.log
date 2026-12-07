@@ -1,0 +1,2 @@
+'Ordered21.actual_small_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ordered21.actual_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+{
+  "lean": "4.33.1",
+  "module": "CheckedRank21",
+  "source_sha256": "fe21581abacceb3caa715c343f952eef0953d124a783d60ed8b352c5385b292a",
+  "olean_sha256": "60d1b9e18359608185137953aa811c5bc33281cd8c1d5d9250552d0fbfc20a82",
+  "compile_utc": "2026-12-07T11:24:09.432907+00:00",
+  "audit": "checked-rank.log",
+  "audit_sha256": "13cbc2e5f42213ec35340337a5bce038311523b7b96370af102e687ef75cc113",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "theorems": [
+    "Ordered21.small_system_of_booleans",
+    "Ordered21.proposed_small_of_booleans"
+  ],
+  "required_booleans": [
+    "Check21.sectorTree 13 0",
+    "Check21.sumTree 10 0",
+    "Check21.massOK",
+    "Check21.sevenOK"
+  ],
+  "upstream_proposed_child": "mo-515645.R1.H2.R1.H1.R1.H1 (#159306)"
+}
