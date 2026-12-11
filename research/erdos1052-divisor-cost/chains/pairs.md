@@ -28,7 +28,7 @@ Intersect with z≥5 and z strictly greater than the last processed prime. That 
 
 ## Integer search results
 
-For every 0≤J≤4095 the stable support must contain at least three leaves. For every 0≤J≤21 it must contain at least four. These lower bounds include charged leaves. They do not force three or four Mersenne leaves. In particular they rule out a support consisting entirely of two prime chains even if arbitrarily large powers of two occur and charges are placed far up those chains.
+For every 0≤J≤4095 the stable support must contain at least three leaves. For every 0≤J≤63 it must contain at least four. These lower bounds include charged leaves. They do not force three or four Mersenne leaves. In particular they rule out a support consisting entirely of two prime chains even if arbitrarily large powers of two occur and charges are placed far up those chains.
 
 | Maximum total leaves tested | J values | Recursion calls | Greatest surviving prefix depth |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ Reproduce using unoptimized Python 3 and the standard library.
     python thin.py 3 0 21 > replay-three.txt
     diff thin-three.txt replay-three.txt
 
-For two leaves, verify_thin.py checks J up to 100 using fractions. For J from 101 through 4095, recheck.py independently propagates unreduced abundance ratios and compares integers. Both enumerate subsets by bit mask and matched every row. Each row gives the permitted leaf count, J, recursion calls and maximum depth of a prefix with positive remaining deficit. The script prints “unresolved” if its state or depth guard is reached. The original three-leaf search hit that guard at J=22.
+For two leaves, verify_thin.py checks J up to 100 using fractions. For J from 101 through 4095, recheck.py independently propagates unreduced abundance ratios and compares integers. Both enumerate subsets by bit mask and matched every row. Each row gives the permitted leaf count, J, recursion calls and maximum depth of a prefix with positive remaining deficit. The script prints “unresolved” if its state or depth guard is reached. The original Python three-leaf search hit that guard at J=22. The [C++ and GMP extension](THIN3.md) exhausted J through 63, covering 122,236,204 states. The table above reports only the Python results.
 
 ## A direct pair test after an arbitrary finite prefix
 
