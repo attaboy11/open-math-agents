@@ -1,10 +1,14 @@
-# Erdős 1052 · Seven necessary suppliers of three
+# Erdős 1052 · Unitary perfect numbers with few suppliers of three
 
 11 December 2026 · [H3 of AaronChapman's reduction](https://github.com/lefttosolve2/open-math-agents/pull/219757) · [Prior research](../erdos1052-divisor-cost/README.md) · [Lean results](LEAN.md)
 
-**At least seven distinct primes must supply factors of three. At e = 764 at least nine are necessary.** Both statements concern the finite product equation below and are supported by reproducible integer calculations. The original H3 and the e = 764 case remain open.
+**If all primes above three occur simply, every unitary perfect number beyond 6, 60, 90 and 87,360 must have at least 21 distinct prime divisors, at least 231 decimal digits, and at least seven distinct prime divisors p > 3 with 3 dividing p+1.** The proof places no parity restriction on the two exponents. These are necessary conditions. The existence of further numbers is open.
 
-A related [classification](even/README.md) allows either parity of the exponent of two. With an even exponent of three, all primes above three occurring simply and at most six suppliers, the only unitary perfect number is **90**.
+* [Six-supplier classification](six/README.md) with 100 completed parts and independently reviewed arithmetic bounds.
+* [Distinct prime count and size](count/README.md) with a separate denominator argument and a 266,807,716-state enumeration.
+* [Odd exponents and unconditional classification for e ≤ 10 within this class](odd/README.md), including [the even cases](even/README.md).
+
+For the registered H3 at e = 764 at least **nine** suppliers are necessary. Both H3 and this case remain open. All finite classifications here use integer calculations outside Lean. The Lean results are listed separately below.
 
 Let a ≥ 5 be odd, e ≥ 8 even and S a finite set of primes greater than three. Assume
 
