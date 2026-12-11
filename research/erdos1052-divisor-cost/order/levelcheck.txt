@@ -1,0 +1,8 @@
+Cost 1 centre 3/2 bits 45 excluded vertices () empty at 33
+Cost 2 centre 9/8 bits 45 excluded vertices () empty at 20
+Cost 3 centre 27/16 bits 64 excluded vertices () empty at 54
+Cost 3 centre 81/64 bits 64 excluded vertices () empty at 52
+Cost 4 centre 81/64 bits 100 excluded vertices (7,) empty at 50
+Cost 5 centre 243/128 bits 64 excluded vertices (5,) empty at 5
+Cost 5 centre 243/128 bits 64 excluded vertices (7,) empty at 5
+Cost 6 centre 729/512 bits 100 excluded vertices (5, 7) empty at 7

@@ -1,0 +1,10 @@
+B=53, b at least 11, total weight 508
+B=53, b at least 17, total weight 482
+B=359, b at least 11, total weight 5653
+B=665, b at least 11, total weight 11423
+B=665, b at least 17, total weight 10249
+B=359, b at least 17, total weight 5140
+B=53, b at least 9, total weight 525
+B=106, b at least 17, total weight 1182
+All price inequalities verified.
+Checked the 25, 27 and 49 obstructions.

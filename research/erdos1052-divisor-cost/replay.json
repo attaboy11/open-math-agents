@@ -1,0 +1,10 @@
+{
+  "source_sha256": "6a3688f10532a64f83bc168d772c23c5a9054cd91294607d8a2d98865619d232",
+  "exit": 0,
+  "wall_seconds": 65.47,
+  "peak_RSS_KiB": 7192684,
+  "audits": 85,
+  "requests": 85,
+  "warnings": 0,
+  "errors": 0
+}
