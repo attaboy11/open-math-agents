@@ -1,0 +1,19 @@
+13530 primes checked including 2 by definition, 13402 Lucas and 127 elliptic steps
+6350 base exclusions
+Gaps among even exponents from 8 through 900: 764
+Covered in 8..900: 446 of 447
+v2 = 1 bases 3412 conditional coverage 87.08876709 percent
+v2 = 2 bases 2926 conditional coverage 86.06849713 percent
+v2 = 3 bases 1 conditional coverage 100.0 percent
+v2 = 4 bases 1 conditional coverage 100.0 percent
+v2 = 5 bases 1 conditional coverage 100.0 percent
+v2 = 6 bases 1 conditional coverage 100.0 percent
+v2 = 7 bases 1 conditional coverage 100.0 percent
+v2 = 8 bases 1 conditional coverage 100.0 percent
+v2 = 9 bases 1 conditional coverage 100.0 percent
+v2 = 10 bases 1 conditional coverage 100.0 percent
+v2 = 11 bases 1 conditional coverage 100.0 percent
+v2 = 15 bases 1 conditional coverage 100.0 percent
+v2 = 19 bases 1 conditional coverage 100.0 percent
+v2 = 21 bases 1 conditional coverage 100.0 percent
+Certified relative density among even exponents: 90.0159698781 percent
