@@ -1,0 +1,4 @@
+Small supplier sets by size [(4, 4), (5, 78), (6, 734)]
+Sets from independent order 816
+Small supplier sets by size [(4, 4), (5, 78), (6, 734)]
+Tests, nodes, maximum depth 5668 1484701 33

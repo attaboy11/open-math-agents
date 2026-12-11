@@ -1,0 +1,6 @@
+650 Lucas proofs, 87 collisions for a from 24 through 110
+a from 1 through 23 and even e >= 8, upper bound 3016210176/1522875341
+small exact solutions (a,e,S,n) [(1, 2, (5,), 90)]
+mode 1 weaker target identical seeds 174 4d04f00fb8b8e3a7937ee973300d25e329be9ba24bb6889b54fe38a5d056b039
+mode 2 weaker target identical seeds 25 9209fe1d105cccc6c6907b86b603467b0a99b9748e472fc0e02009eb2696c61f
+mode 3 weaker target identical seeds 2222 fc8bc472fb819766dc1a978bf12183bf1dfeb04816803f8a61058fade3a93bac

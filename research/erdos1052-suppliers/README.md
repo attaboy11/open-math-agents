@@ -2,7 +2,9 @@
 
 11 December 2026 · [H3 of AaronChapman's reduction](https://github.com/lefttosolve2/open-math-agents/pull/219757) · [Prior research](../erdos1052-divisor-cost/README.md) · [Lean results](LEAN.md)
 
-**At least seven distinct primes must supply factors of three. At e = 764 at least eight are necessary.** Both statements concern the finite product equation below and are supported by reproducible integer calculations. The original H3 and the e = 764 case remain open.
+**At least seven distinct primes must supply factors of three. At e = 764 at least nine are necessary.** Both statements concern the finite product equation below and are supported by reproducible integer calculations. The original H3 and the e = 764 case remain open.
+
+A related [classification](even/README.md) allows either parity of the exponent of two. With an even exponent of three, all primes above three occurring simply and at most six suppliers, the only unitary perfect number is **90**.
 
 Let a ≥ 5 be odd, e ≥ 8 even and S a finite set of primes greater than three. Assume
 
@@ -19,6 +21,8 @@ The valuation at three forces at least one very large supplier if there are at m
 | What can occur through 1000? | [2,421 starting configurations in three cases](supply/SUPPLIERS.md) |
 | Can six or fewer suppliers suffice? | [No extension survives 57,492,022 search states](supply/TAIL.md). [Python cross-check](supply/check_review.md) and [second mode 3 implementation](supply/alternative/README.md) |
 | Can seven suffice at 764? | [2,451 split tests and a separate ordered-prime replay](cost764/README.md), with [independent review](cost764/eight-review.md). This avoids factoring a 363-digit composite. |
+| Can eight suffice at 764? | [No, 5,668 separate target tests](ninth/README.md) with [a second enumeration and review](ninth/nine-review.md). |
+| How large can one ternary contribution be? | [At most 372 at e = 764](branch/TERNARY.md) in the ternary packet. Two further Lean checks accompany the argument. The asymptotic bound using Yu is outside Lean. |
 | Which results passed Lean? | [Finite packet bounds, minimum-cost descent and the growth constraint on several infinite chains](LEAN.md). The integer enumerations above are separate from the 115 Lean axiom checks. |
 
 The finite argument uses the earlier [binary](../erdos1052-divisor-cost/binary/README.md) and [ternary](../erdos1052-divisor-cost/ternary/README.md) exclusions. The source documents give the hypotheses, proof obligations, verification commands and credits. In particular the path comparison builds on work of Graham, Aleksandr Rodionov and the Left to Solve contributors credited in the supplier notes. No priority claim is made.
