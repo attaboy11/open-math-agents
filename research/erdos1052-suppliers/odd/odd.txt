@@ -1,0 +1,7 @@
+Proved primes including 2: 345
+Largest proved prime: 4482722618976860674653013440107317
+Collision bases: 63
+Odd exponents excluded in [9,237]: 112 of 115
+e = 11 closure [7, 17, 67, 83, 331, 661] suppliers [17, 83] cost 3
+e = 13 closure [5, 7, 13, 17, 19, 103, 617, 398581] suppliers [5, 17, 617] cost 4
+e = 19 closure [5, 7, 11, 13, 23, 31, 131, 389, 2851, 101917] suppliers [5, 11, 23, 131, 389] cost 5
