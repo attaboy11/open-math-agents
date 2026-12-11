@@ -1,0 +1,5 @@
+Primes including 2: 351
+Lucas steps: 318 elliptic steps: 32
+Collision bases: 85
+Excluded every even binary exponent from 18 through 354
+Other excluded even exponents: [10, 12, 14]

@@ -1,0 +1,11 @@
+fixed exponent 11 minimum digits 231
+fixed exponent 13 minimum digits 237
+fixed exponent 19 minimum digits 244
+large case minimum digits 441
+registered case minimum digits 1591
+remaining 1 cut 350 projected bits 350
+remaining 2 cut 350 projected bits 350
+remaining 3 cut 174 projected bits 350
+remaining 4 cut 86 projected bits 350
+remaining 5 cut 41 projected bits 343
+remaining 6 cut 19 projected bits 340
