@@ -1,0 +1,3 @@
+Remaining ordinary suppliers beyond 41: [(5, 11, 17, 23), (5, 11, 17, 47), (5, 11, 17, 53)]
+D costs 0 to 3 have empty frontiers at levels [3, 10, 26, 35]
+Surviving splits: []

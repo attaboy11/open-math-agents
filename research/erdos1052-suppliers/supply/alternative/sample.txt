@@ -1,0 +1,2 @@
+extra full seeds 77 samples [0, 1, 2, 3, 4, 5, 6] calls 14910 candidates 92078 rare 0 histogram matched
+case3 full seeds 2145 samples [0, 1, 2, 3, 4, 5, 6, 7] calls 13588 candidates 104254 rare 0 histogram matched
