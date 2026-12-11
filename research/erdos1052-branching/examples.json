@@ -1,0 +1,664 @@
+{
+  "summary": {
+    "exponents": 66,
+    "clean": 65,
+    "collisions": 55,
+    "forests": 10
+  },
+  "cases": [
+    {
+      "a": 5,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 0,
+      "terminal": 1
+    },
+    {
+      "a": 7,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 0,
+      "terminal": 1
+    },
+    {
+      "a": 9,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 0,
+      "terminal": 1
+    },
+    {
+      "a": 11,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 0,
+      "terminal": 1
+    },
+    {
+      "a": 13,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 0,
+      "terminal": 1
+    },
+    {
+      "a": 15,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 0,
+      "splits": 0,
+      "leaves": 1,
+      "terminal": 2
+    },
+    {
+      "a": 17,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 1,
+      "leaves": 1,
+      "terminal": 2
+    },
+    {
+      "a": 19,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 1,
+      "leaves": 1,
+      "terminal": 2
+    },
+    {
+      "a": 21,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 0,
+      "splits": 1,
+      "leaves": 0,
+      "terminal": 3
+    },
+    {
+      "a": 23,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "splits": 2,
+      "leaves": 0,
+      "terminal": 3
+    },
+    {
+      "a": 25,
+      "clean": true,
+      "paid": 3,
+      "floor": 2,
+      "residual": 0,
+      "collision": 13,
+      "source": 1013,
+      "other": 1013
+    },
+    {
+      "a": 27,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 0,
+      "collision": 5,
+      "source": 19,
+      "other": 79
+    },
+    {
+      "a": 29,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 79,
+      "other": 3033169
+    },
+    {
+      "a": 31,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 79,
+      "other": 3033169
+    },
+    {
+      "a": 33,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 149,
+      "other": 149
+    },
+    {
+      "a": 35,
+      "clean": true,
+      "paid": 4,
+      "floor": 3,
+      "residual": 0,
+      "collision": 43,
+      "source": 86171,
+      "other": 0
+    },
+    {
+      "a": 37,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 17,
+      "source": 920753,
+      "other": 920753
+    },
+    {
+      "a": 39,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 0,
+      "collision": 5,
+      "source": 19,
+      "other": 10039
+    },
+    {
+      "a": 41,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 59,
+      "other": 1069
+    },
+    {
+      "a": 43,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 59,
+      "other": 1069
+    },
+    {
+      "a": 45,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 1,
+      "collision": 11,
+      "source": 67759,
+      "other": 67759
+    },
+    {
+      "a": 47,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 0,
+      "collision": 7,
+      "source": 165768537521,
+      "other": 165768537521
+    },
+    {
+      "a": 49,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 19,
+      "source": 4363953127297,
+      "other": 4363953127297
+    },
+    {
+      "a": 51,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 2,
+      "collision": 5,
+      "source": 109,
+      "other": 6529
+    },
+    {
+      "a": 53,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 29,
+      "other": 139
+    },
+    {
+      "a": 55,
+      "clean": false
+    },
+    {
+      "a": 57,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 48479,
+      "other": 160465489
+    },
+    {
+      "a": 59,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 1549,
+      "other": 1549
+    },
+    {
+      "a": 61,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 1549,
+      "other": 1549
+    },
+    {
+      "a": 63,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 1,
+      "collision": 7,
+      "source": 1908451,
+      "other": 1908451
+    },
+    {
+      "a": 65,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 0,
+      "collision": 7,
+      "source": 409891,
+      "other": 251
+    },
+    {
+      "a": 67,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 6713103182899,
+      "other": 6713103182899
+    },
+    {
+      "a": 69,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 12739,
+      "other": 1068037759
+    },
+    {
+      "a": 71,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 145949,
+      "other": 145949
+    },
+    {
+      "a": 73,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 7,
+      "source": 13,
+      "other": 15440966309
+    },
+    {
+      "a": 75,
+      "clean": true,
+      "paid": 4,
+      "floor": 3,
+      "residual": 1,
+      "collision": 7,
+      "source": 811,
+      "other": 566918365201
+    },
+    {
+      "a": 77,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 0,
+      "collision": 5,
+      "source": 35532364099,
+      "other": 35532364099
+    },
+    {
+      "a": 79,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 35532364099,
+      "other": 35532364099
+    },
+    {
+      "a": 81,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 2,
+      "collision": 19,
+      "source": 37,
+      "other": 0
+    },
+    {
+      "a": 83,
+      "clean": true,
+      "paid": 4,
+      "floor": 1,
+      "residual": 1,
+      "collision": 5,
+      "source": 77689,
+      "other": 239
+    },
+    {
+      "a": 85,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 0,
+      "collision": 7,
+      "source": 7069,
+      "other": 167
+    },
+    {
+      "a": 87,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 25219,
+      "other": 504379
+    },
+    {
+      "a": 89,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 2,
+      "collision": 5,
+      "source": 349,
+      "other": 349
+    },
+    {
+      "a": 91,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 0,
+      "collision": 5,
+      "source": 11269499,
+      "other": 11269499
+    },
+    {
+      "a": 93,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 59,
+      "other": 89
+    },
+    {
+      "a": 95,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 1,
+      "collision": 11,
+      "source": 69083079889,
+      "other": 0
+    },
+    {
+      "a": 97,
+      "clean": true,
+      "paid": 4,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 14113795107242099,
+      "other": 14113795107242099
+    },
+    {
+      "a": 99,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 1,
+      "collision": 7,
+      "source": 8646426273071,
+      "other": 242099935645987
+    },
+    {
+      "a": 101,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 7,
+      "source": 8646426273071,
+      "other": 242099935645987
+    },
+    {
+      "a": 103,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 0,
+      "collision": 7,
+      "source": 13,
+      "other": 1091
+    },
+    {
+      "a": 105,
+      "clean": true,
+      "paid": 7,
+      "floor": 6,
+      "residual": 2,
+      "collision": 11,
+      "source": 332221,
+      "other": 0
+    },
+    {
+      "a": 107,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 0,
+      "collision": 5,
+      "source": 3109,
+      "other": 809
+    },
+    {
+      "a": 109,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 1,
+      "collision": 7,
+      "source": 55326151,
+      "other": 2077756847362348863128179
+    },
+    {
+      "a": 111,
+      "clean": true,
+      "paid": 4,
+      "floor": 2,
+      "residual": 1,
+      "collision": 5,
+      "source": 19,
+      "other": 107775231312019
+    },
+    {
+      "a": 113,
+      "clean": true,
+      "paid": 3,
+      "floor": 1,
+      "residual": 1,
+      "collision": 19,
+      "source": 491003369344660409,
+      "other": 491003369344660409
+    },
+    {
+      "a": 115,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 0,
+      "collision": 5,
+      "source": 42169,
+      "other": 38316421229
+    },
+    {
+      "a": 117,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 1,
+      "collision": 7,
+      "source": 13,
+      "other": 1217537
+    },
+    {
+      "a": 119,
+      "clean": true,
+      "paid": 3,
+      "floor": 3,
+      "residual": 1,
+      "collision": 7,
+      "source": 201557,
+      "other": 50792363
+    },
+    {
+      "a": 121,
+      "clean": true,
+      "paid": 3,
+      "floor": 2,
+      "residual": 0,
+      "collision": 5,
+      "source": 19,
+      "other": 796753463329
+    },
+    {
+      "a": 123,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 3,
+      "collision": 11,
+      "source": 235751,
+      "other": 13194317913029593
+    },
+    {
+      "a": 125,
+      "clean": true,
+      "paid": 5,
+      "floor": 3,
+      "residual": 0,
+      "collision": 11,
+      "source": 1379871354584072075813,
+      "other": 1379871354584072075813
+    },
+    {
+      "a": 127,
+      "clean": true,
+      "paid": 1,
+      "floor": 1,
+      "residual": 0,
+      "collision": 11,
+      "source": 1379871354584072075813,
+      "other": 1379871354584072075813
+    },
+    {
+      "a": 129,
+      "clean": true,
+      "paid": 2,
+      "floor": 2,
+      "residual": 2,
+      "collision": 11,
+      "source": 3541,
+      "other": 263
+    },
+    {
+      "a": 131,
+      "clean": true,
+      "paid": 2,
+      "floor": 1,
+      "residual": 1,
+      "collision": 31,
+      "source": 42621163310050789,
+      "other": 42621163310050789
+    },
+    {
+      "a": 133,
+      "clean": true,
+      "paid": 4,
+      "floor": 3,
+      "residual": 0,
+      "collision": 5,
+      "source": 49860712307999,
+      "other": 49860712307999
+    },
+    {
+      "a": 135,
+      "clean": true,
+      "paid": 6,
+      "floor": 4,
+      "residual": 2,
+      "collision": 19,
+      "source": 385838642647891,
+      "other": 0
+    }
+  ]
+}
