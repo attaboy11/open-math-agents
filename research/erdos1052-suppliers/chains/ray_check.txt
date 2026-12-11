@@ -1,0 +1,6 @@
+M 323323 rounds 116 core 39
+cycle words [(3, 3, 7), (7,), (7, 7, 7), (7, 7, 7, 7, 7, 7, 7, 7), (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7)]
+mod 127 period (7,) nonzero vertices at most 126
+mod 8191 period (7, 3, 3) nonzero vertices at most 13128
+maximum run bound in shifts 13359
+tight edges [(2, 3, 1), (3, 3, 2), (3, 7, 5), (4, 3, 3), (5, 3, 4)]

@@ -1,0 +1,5 @@
+'UnitaryCore.Precision.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.Precision.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.Precision.Path.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.Precision.packet_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.Precision.successor_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

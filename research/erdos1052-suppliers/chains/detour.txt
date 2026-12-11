@@ -1,0 +1,6 @@
+Phase residues (275166, 302363, 155642)
+Reachable residues below cost 27 75785
+Potential range 0 153
+Zero-to-zero phase gaps [4711, 6733, 13129]
+Forced primes 1000 70 product bits 520
+Forced primes 1800 106 product bits 870

@@ -1,0 +1,3 @@
+'BinaryChains.product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryChains.merged_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryChains.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
