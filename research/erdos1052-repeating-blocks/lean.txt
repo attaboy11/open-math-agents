@@ -1,0 +1,7 @@
+'UnitaryCore.explicit_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.repeated_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.zeroBound_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.example_440' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.fresh_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.excluded_subprogression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitaryCore.zeroBound_subprogression' depends on axioms: [propext, Classical.choice, Quot.sound]
