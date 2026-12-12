@@ -1,0 +1,4 @@
+'TriangularBound.original_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularBound.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularBound.exact_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularBound.next_index' depends on axioms: [propext, Classical.choice, Quot.sound]

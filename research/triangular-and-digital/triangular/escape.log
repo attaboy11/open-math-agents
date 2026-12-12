@@ -1,0 +1,3 @@
+'TriangularBound.divisor_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularBound.exclude_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangularBound.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]

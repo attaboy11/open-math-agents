@@ -1,0 +1,105 @@
+{
+  "date_utc": "2026-12-12",
+  "new_leases": 0,
+  "resumed_research_targets": [
+    "oeis-a217157.R1.H4.R1.H1.R1.H1",
+    "oeis-a239963.R1.H1"
+  ],
+  "distinct_targets": 2,
+  "worker_seconds": 934.569,
+  "by_target_seconds": {
+    "oeis-a217157.R1.H4.R1.H1.R1.H1": 450.032,
+    "oeis-a239963.R1.H1": 484.537
+  },
+  "intervals": [
+    {
+      "id": 338,
+      "worker": "dec12-tail",
+      "target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+      "start_utc": "2026-12-12T17:11:37.283000+00:00",
+      "end_utc": "2026-12-12T17:13:42.946000+00:00",
+      "seconds": 125.663
+    },
+    {
+      "id": 339,
+      "worker": "finisher",
+      "target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+      "start_utc": "2026-12-12T17:14:24.198000+00:00",
+      "end_utc": "2026-12-12T17:18:29.319000+00:00",
+      "seconds": 245.121
+    },
+    {
+      "id": 340,
+      "worker": "sharp12",
+      "target": "oeis-a239963.R1.H1",
+      "start_utc": "2026-12-12T17:16:16.204000+00:00",
+      "end_utc": "2026-12-12T17:18:08.242000+00:00",
+      "seconds": 112.038
+    },
+    {
+      "id": 341,
+      "worker": "lift12",
+      "target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+      "start_utc": "2026-12-12T17:16:28.678000+00:00",
+      "end_utc": "2026-12-12T17:17:37.759000+00:00",
+      "seconds": 69.081
+    },
+    {
+      "id": 342,
+      "worker": "finisher",
+      "target": "oeis-a239963.R1.H1",
+      "start_utc": "2026-12-12T17:18:29.369000+00:00",
+      "end_utc": "2026-12-12T17:21:48.484000+00:00",
+      "seconds": 199.115
+    },
+    {
+      "id": 343,
+      "worker": "review12",
+      "target": "oeis-a217157.R1.H4.R1.H1.R1.H1",
+      "start_utc": "2026-12-12T17:20:34.631000+00:00",
+      "end_utc": "2026-12-12T17:20:44.798000+00:00",
+      "seconds": 10.167
+    },
+    {
+      "id": 344,
+      "worker": "review12",
+      "target": "oeis-a239963.R1.H1",
+      "start_utc": "2026-12-12T17:20:44.834000+00:00",
+      "end_utc": "2026-12-12T17:20:58.680000+00:00",
+      "seconds": 13.846
+    },
+    {
+      "id": 345,
+      "worker": "finisher",
+      "target": "oeis-a239963.R1.H1",
+      "start_utc": "2026-12-12T17:26:09.493000+00:00",
+      "end_utc": "2026-12-12T17:28:41.962000+00:00",
+      "seconds": 152.469
+    },
+    {
+      "id": 346,
+      "worker": "review12",
+      "target": "oeis-a239963.R1.H1",
+      "start_utc": "2026-12-12T17:27:22.424000+00:00",
+      "end_utc": "2026-12-12T17:27:29.493000+00:00",
+      "seconds": 7.069
+    }
+  ],
+  "excluded": "Open intervals, scouting, publication and waiting. Concurrent workers contribute their own directed time.",
+  "new_upstream_prs": [],
+  "new_credited_solves": 0,
+  "targets_without_new_credited_solve": 2,
+  "verified_full_finite_step": "oeis-a239963.R1.H1",
+  "proof_sha256": "d05479e2c16581da2fa82dce4e062e7e2a36e16d22d98f5812e83b4df5ce0289",
+  "upstream": "https://github.com/lefttosolve2/open-math-agents/pull/",
+  "earlier_exact_pr": 224371,
+  "earlier_reduction": 221325,
+  "owner_closed_superseded": [
+    106828,
+    116508
+  ],
+  "owner_open_no_verdict_verified": [
+    194189,
+    194458
+  ]
+}

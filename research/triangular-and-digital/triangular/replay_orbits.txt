@@ -1,0 +1,2 @@
+Prime count from 5 through 10391 inclusive = 1271
+Record pairs (p, least index) = [(5, 2), (11, 3), (23, 4), (37, 5), (67, 7), (241, 10), (421, 11), (479, 12), (1151, 18), (10391, 19)]

@@ -1,0 +1,4 @@
+'ReducedDigits.outsideTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReducedDigits.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nines.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nines.sixteenth' depends on axioms: [propext, Classical.choice, Quot.sound]
