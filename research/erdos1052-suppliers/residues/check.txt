@@ -1,0 +1,4 @@
+root 2305843009213693951 Mersenne leaves 1
+root 2000720318380900351 Mersenne leaves 3
+root difference 305122690832793600
+shared residue modulo 2^31 2147483647
