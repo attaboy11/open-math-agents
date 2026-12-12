@@ -1,0 +1,65 @@
+{
+  "date_utc": "2026-12-12",
+  "target": "oeis-a268084.R1.H2.R1.H2",
+  "solved": false,
+  "submitted": false,
+  "source_commit": "4ddae9a7d9f578bacbcf0740d5028b0dbf0acdda",
+  "rechecked_main": "7248a2ed41be1356343911ad925c332f2b86feba",
+  "parents": {
+    "OMAStatements/S_oeis_a268084.lean": "efa3fea333db2e7562bbfac7d53dc4d61854d155",
+    "OMAReductions/R_oeis_a268084_R1.lean": "121b12a46701ad23b76efed9b490df1d3702ecbb",
+    "OMAReductions/R_oeis_a268084_R1_H2_R1.lean": "76801d00ec06041799447c4525ebc57f24651500"
+  },
+  "reduction_file_occupied_by": "LRC07 / LTS receipt 86371",
+  "reduction_lint": true,
+  "local_project_tools_commit": "cd84d2c051eebc18dbc431e02e90fea51f4e384f",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_checks": [
+    "four_each, four_equivalence",
+    "alternative conditional reduction with exact root-qualified guard",
+    "exceptional pattern coordinate inequalities",
+    "three-stretch arithmetic only"
+  ],
+  "lean_hashes": {
+    "FamilyGeometry.lean": "a7eec48a59ce7acdb2c51629b5bd996c8928099c7eee115a8bc89804b4c45153",
+    "OMAReductions/R_oeis_a268084_R1.lean": "f2123fbd87ef4e5216bf2033a28f559f0103b88ea5f67ac36bf9b0709dcb9530",
+    "OMAReductions/R_oeis_a268084_R1_H2_R1.lean": "16a373fb1179ad6108298984a21d98db83f4fc4518c82c874156f1568e0544db",
+    "OMAStatements/S_oeis_a268084.lean": "f0a4882d8260a8283ac54eb448cba2e6b0f0d1e88fc2b17fcab08efa65b91e46",
+    "PairBounds.lean": "96854d0ef811c6567932ef042d3acf0683f2c0cbc518e88c799daa14ff2552fb",
+    "StretchArithmetic.lean": "53113d5da24222f03340ba726e4b7457cc7483089ced2fae750c7f28748023b3",
+    "reductions/oeis-a268084.R1.H2.R1.H2.R1.lean": "c2b5a458b7c34d412f16b6b47561baef372981f92043346e6ec3961a53b332d8"
+  },
+  "whole_word_search": {
+    "through_k": 19,
+    "max_length": 79,
+    "methods": [
+      "AVX2 binary DFS",
+      "Python update cross-check through k=8"
+    ]
+  },
+  "compressed_search": {
+    "through_k": 20,
+    "max_word_length": 83,
+    "methods": [
+      "AVX2",
+      "scalar C++",
+      "direct Python unpruned through k=6"
+    ],
+    "visited_including_pruned": 3434856264,
+    "surviving": 420,
+    "unexpected_patterns": 0
+  },
+  "fixed_sign_scope": "QF_LIA UNSAT for 4 defects outside the separately proved family, and for 5 defects, k >= 4. Solver evidence, not Lean.",
+  "remaining": "Prove the single-color and two-color displacement bounds at all k, or use another route to the original H2.",
+  "metrics": {
+    "distinct_assigned_proof_targets": 1,
+    "submissions": 0,
+    "confirmed_solves": 0,
+    "unresolved": 1,
+    "lead_seconds": 1512.743,
+    "worker_seconds": 4010.667,
+    "closed_intervals": 19,
+    "scope": "This run only. Concurrent worker times sum. No open intervals or historical lease time."
+  }
+}

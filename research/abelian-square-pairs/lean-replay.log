@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+OMAStatements/S_oeis_a268084.lean:47:8: warning: declaration uses `sorry`
+'PairCount.three_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.four_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.four_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a268084_R1_H2_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.tent_turn' depends on axioms: [propext, Quot.sound]
+'PairCount.double_tent_cross' depends on axioms: [propext, Quot.sound]
+'PairCount.plateau_cross' depends on axioms: [propext, Quot.sound]
+'PairCount.plateau_one_turn' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,3 @@
+'PairCount.long_tail' depends on axioms: [propext, Quot.sound]
+'PairCount.short_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairCount.gain' depends on axioms: [propext, Quot.sound]
